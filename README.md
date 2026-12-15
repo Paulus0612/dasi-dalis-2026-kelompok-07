@@ -90,6 +90,25 @@ Buka [dashboard](http://localhost:5173) dan biarkan terminal layanan tetap terbu
 
 Skrip menggunakan Python dari `.venv` jika tersedia. Warehouse bawaan dibuat dari CSV hanya jika file belum ada dan `WAREHOUSE_DB` belum ditentukan. Jika model belum tersedia, halaman analitik tetap dapat digunakan.
 
+### Deployment dengan Docker Compose
+
+Docker menjalankan frontend Nginx, API Go, dan service model Python sebagai container terpisah. Ketiganya tetap dapat dikelola bersama dengan Compose. Database SQLite tetap berada di host dan tidak disalin ke image.
+
+Pastikan Docker Engine dan Compose tersedia, serta `data/warehouse.db` sudah ada dan berisi skema warehouse yang benar. Jika perlu, buat database menggunakan langkah [Menyiapkan warehouse](#menyiapkan-warehouse). Kemudian dari root repository:
+
+```powershell
+docker compose config
+docker compose up --build -d
+docker compose ps
+Invoke-RestMethod http://localhost:8080/api/dashboard/status
+```
+
+Dashboard tersedia di [http://localhost:8080](http://localhost:8080). Lihat log dengan `docker compose logs -f`; hentikan layanan dengan `docker compose down`. Data yang dimuat melalui fitur Data Management disimpan ke direktori host yang sama.
+
+Untuk memakai direktori data lain, atur `DATA_DIR` ke direktori yang berisi `warehouse.db` sebelum menjalankan Compose. Untuk mengganti port lokal, atur `WEB_PORT`. Kedua nilai ini hanya mengubah lokasi data dan port web; backend dan model tidak dipublikasikan sebagai port host.
+
+Secara default, port web hanya terikat ke `127.0.0.1`. **Jangan membuka aplikasi langsung ke internet tanpa autentikasi dan pembatasan akses**: API saat ini tidak memiliki autentikasi, termasuk endpoint Data Management yang dapat mengganti isi warehouse. Untuk deployment publik, taruh reverse proxy ber-TLS dan kontrol akses di depan frontend. Data proyek berisi informasi kesehatan; simpan warehouse dan backup di lokasi yang aksesnya dibatasi.
+
 ### Menyiapkan warehouse
 
 Jika `data/warehouse.db` sudah ada, langsung jalankan backend. File ini diabaikan Git. Pada instalasi baru, jalankan perintah berikut dari root proyek untuk membuatnya dari `data/processed/dataset_diare_balita_final_clean.csv`.
