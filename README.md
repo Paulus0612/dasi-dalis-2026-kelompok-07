@@ -1,0 +1,226 @@
+# DA DS 2026 - Kelompok 07
+
+[![CI](https://github.com/bnsrsrg03/da-ds-2026-kelompok-07/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/bnsrsrg03/da-ds-2026-kelompok-07/actions/workflows/ci.yml)
+
+## Analisis Risiko Kejadian Diare Akut pada Balita Berdasarkan Faktor Gizi dan Kesehatan Keluarga
+
+## Deskripsi Proyek
+
+Proyek ini membahas analisis risiko kejadian diare akut pada balita berdasarkan faktor gizi dan kesehatan keluarga. Penelitian ini dilakukan untuk mengetahui hubungan antara faktor-faktor yang berkaitan dengan kondisi gizi balita dan kesehatan keluarga terhadap kejadian diare akut.
+
+Dalam pengembangannya, proyek ini menerapkan pendekatan Data Analytics dan Data Science yang mencakup pengumpulan dan pengolahan data, proses ETL, penyimpanan data pada data warehouse, analisis data, serta pengembangan model untuk membantu mengidentifikasi risiko kejadian diare akut pada balita.
+
+Hasil pengolahan dan analisis data akan disajikan melalui dashboard agar informasi yang diperoleh dapat lebih mudah dipahami.
+
+## Tujuan Proyek
+
+- Mengidentifikasi faktor gizi dan kesehatan keluarga yang berkaitan dengan kejadian diare akut pada balita.
+- Melakukan pengolahan dan analisis data berdasarkan variabel penelitian.
+- Menganalisis pola dan hubungan antarvariabel terhadap kejadian diare akut.
+- Mengembangkan model analisis risiko berdasarkan data yang tersedia.
+- Menyajikan hasil analisis melalui dashboard.
+
+## Anggota Kelompok dan Peran
+
+| No | Nama | NIM | Peran | Tanggung jawab utama |
+|---|---|---|---|---|
+| 1 | Jesica Napitupulu | 41424007 | APP / Deployment Engineer | Aplikasi web/mobile, API model, deployment, pengujian |
+| 2 | Binsar Siregar | 41424038 | ML Engineer | Feature engineering, modelling, tuning, evaluasi, pemilihan model terbaik |
+| 3 | Febri Silaen | 41424040 | Project Manager | Timeline, logbook mingguan, komunikasi dengan dosen, pembagian tugas |
+| 4 | Paulus Manurung | 41424047 | Data Engineer | Akuisisi data, ETL, data warehouse/skema bintang, kualitas data |
+| 5 | Johanna Tampubolon | 41424049 | Data Analyst / Viz Designer | EDA, desain dashboard, visualisasi advance, storytelling |
+
+## Struktur Repository
+
+Repository ini memiliki beberapa direktori utama dengan fungsi sebagai berikut:
+
+- `data/` - Menyimpan sampel data dan tautan ke data lengkap.
+- `etl/` - Menyimpan skrip Extract, Transform, Load (ETL).
+- `warehouse/` - Menyimpan DDL skema bintang dan ERD.
+- `notebooks/` - Menyimpan notebook untuk EDA, baseline, dan eksperimen model.
+- `models/` - Menyimpan model terlatih dan model card.
+- `app/` - Menyimpan service model berbasis Python.
+- `frontend/` - Menyimpan kode dashboard menggunakan React.
+- `backend/` - Menyimpan API Go untuk membaca warehouse SQLite dan menghubungi layanan model.
+- `paper/` - Menyimpan naskah jurnal dan informasi target jurnal.
+- `reports/weekly/` - Menyimpan laporan perkembangan proyek setiap minggu.
+- `docs/` - Menyimpan proposal, data dictionary, dan laporan kualitas data.
+
+## Teknologi yang Digunakan
+
+| Teknologi | Versi |
+|---|---|
+| Python | 3.14.7 (metadata pelatihan model) |
+| Go | 1.26.0 (dideklarasikan di `backend/go.mod`) |
+| Node.js | 22.23.2 |
+| React | 19.3.1 |
+| scikit-learn | 1.10.0 (metadata pelatihan model) |
+| SQLite | 3.54.1 (dibawa oleh `modernc.org/sqlite` v1.64.0) |
+
+## Menjalankan Aplikasi
+
+Dashboard membaca `data/warehouse.db` melalui API Go. Untuk melihat analitik, cukup jalankan Go dan React. Layanan Python diperlukan untuk preprocessing unggahan, prediksi, dan evaluasi model.
+
+### Instalasi Python
+
+Untuk mereproduksi pelatihan model, gunakan Python **3.14.7** sesuai metadata artefak. Di Windows, buat virtual environment dari root proyek dan pasang dependensi runtime.
+
+```powershell
+py -3.14 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python --version
+python -m pip install -r requirements.txt
+```
+
+Untuk pengujian, pelatihan ulang, atau mengerjakan notebook dan naskah, pasang juga dependensi pengembangan.
+
+```powershell
+python -m pip install -r requirements.txt -r requirements-dev.txt
+```
+
+### Mulai cepat di Windows
+
+Setelah dependensi frontend dan Python terpasang, jalankan satu perintah dari folder utama proyek.
+
+```powershell
+.\start-all.bat
+```
+
+Buka [dashboard](http://localhost:5173) dan biarkan terminal layanan tetap terbuka. Skrip memeriksa backend Go di port 8080, Vite di 5173, serta model Python di 8000. Layanan yang sudah aktif digunakan kembali. Jika skrip melaporkan port sedang dipakai, periksa alamat yang ditampilkan sebelum menutup proses apa pun.
+
+Skrip menggunakan Python dari `.venv` jika tersedia. Warehouse bawaan dibuat dari CSV hanya jika file belum ada dan `WAREHOUSE_DB` belum ditentukan. Jika model belum tersedia, halaman analitik tetap dapat digunakan.
+
+### Menyiapkan warehouse
+
+Jika `data/warehouse.db` sudah ada, langsung jalankan backend. File ini diabaikan Git. Pada instalasi baru, jalankan perintah berikut dari root proyek untuk membuatnya dari `data/processed/dataset_diare_balita_final_clean.csv`.
+
+```powershell
+python -m pip install -r requirements.txt
+python etl/load/load.py
+```
+
+Menjalankan loader kembali akan **mengganti isi tabel fakta dan empat dimensi** dari CSV tersebut. Perubahan Excel mentah tidak otomatis masuk ke dashboard. Setelah pemuatan selesai, klik **Muat ulang data** untuk membaca ulang SQLite dengan filter aktif.
+
+### Menjalankan dashboard
+
+Untuk menjalankan layanan secara manual, mulai backend dari root proyek di terminal pertama.
+
+```powershell
+cd backend
+go run .
+```
+
+Di terminal kedua, mulai frontend dari root proyek.
+
+```powershell
+cd frontend
+npm ci
+npm run dev
+```
+
+Buka alamat yang dicetak Vite, biasanya [http://localhost:5173](http://localhost:5173). Indikator **Warehouse terhubung** menampilkan jumlah observasi sesuai filter dan total observasi. Jika koneksi gagal, periksa backend lalu klik **Coba lagi**.
+
+### Upload dan ekspor Data Management
+
+Di **Data Management**, klik **Data Import** untuk membuka pemilih file. Pilih file `.csv` berformat UTF-8 atau workbook `.xlsx`, `.xls`, `.xlsm`, atau `.xlsb` dengan 21 kolom dataset proyek. Klik **Jalankan preprocessing** untuk menampilkan tabel hasil. Tombol **Ekspor CSV** muncul setelah preprocessing berhasil dan mengunduh seluruh hasil. Untuk workbook, sistem memilih sheet `Data Gabungan` jika tersedia, atau sheet pertama jika tidak tersedia.
+
+Unggahan digunakan untuk pratinjau dan ekspor di halaman ini. Jalankan layanan Python dan Go untuk menggunakannya.
+
+### Memeriksa koneksi
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:8080/api/dashboard/status
+```
+
+- `GET /api/dashboard/status` memeriksa skema dan mengembalikan `status`, `recordCount`, serta `duplicateIdCount` untuk seluruh dataset. `duplicateIdCount` menghitung ID berbeda yang muncul lebih dari sekali.
+- `GET /api/dashboard/kpi` mengembalikan ringkasan agregat untuk jumlah observasi, balita unik, ID berulang, tanggal diagnosis lengkap, rata-rata usia dan berat, serta status diare. Filter opsional menggunakan parameter `county`, `district`, `period`, `ageGroup`, `sex`, dan `search` dengan nilai filter Dashboard. `search` memeriksa kabupaten dan kecamatan. Rata-rata dan proporsi bernilai `null` jika penyebutnya kosong.
+- `GET /api/dashboard/data` mengembalikan array `records` dengan 20 kolom per observasi tanpa ID balita. Gunakan hanya di lingkungan internal yang berizin.
+- Ketiga endpoint mengembalikan HTTP 503 saat warehouse tidak tersedia atau skemanya belum sesuai. Backend membuka file dalam mode baca-saja.
+
+Secara bawaan, Go mendengarkan di `127.0.0.1:8080`. Untuk memakai file lain, atur `$env:WAREHOUSE_DB` ke path absolut sebelum menjalankan Go. Konfigurasi ini hanya mengubah file yang dibaca backend. Lokasi penulisan ETL mengikuti `etl/config/config.yaml`. Pengaturan alamat API tersedia di [panduan frontend](frontend/README.md).
+
+### Service Model Python
+
+Aktifkan virtual environment dan pasang dependensi dari root proyek.
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
+
+Kemudian jalankan service model:
+
+```powershell
+uvicorn app.model.main:app --reload --port 8000
+```
+
+Pastikan seluruh dependency yang dibutuhkan sudah terinstal sebelum menjalankan masing-masing komponen.
+
+### Validasi Kualitas Data
+
+Pasang dependency Python:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Jalankan laporan validasi untuk dataset mentah CSV atau Excel:
+
+```powershell
+python etl/validate.py --input data/processed/dataset_diare_balita_final_clean.csv
+```
+
+Laporan hasil validasi disimpan di `etl/reports/laporan_kualitas.json` dan `etl/reports/laporan_kualitas.csv`.
+
+## Hasil utama
+
+- [Model card](models/model_card/model-card.md)
+- [Metrik nested cross-validation](models/metrics/nested_cv.json)
+- [Metrik OOF](models/metrics/metrik_oof.json)
+- [Metadata model](models/metrics/metadata_model.json)
+
+## Menjalankan tes
+
+Pasang dependensi pengembangan sesuai petunjuk instalasi, lalu jalankan perintah berikut dari root repository.
+
+```powershell
+python -m pytest -q
+cd backend
+go test ./...
+cd ../frontend
+npm test
+```
+
+## Reproduksi pelatihan model
+
+Dengan Python 3.14.7 dan dependensi pengembangan terpasang, jalankan perintah berikut dari root repository. Jalankan di salinan kerja terpisah jika artefak asli perlu disimpan karena pelatihan menulis ulang model, metadata, dan tabel eksperimen.
+
+```powershell
+python -m models.kode.latih_model
+```
+
+Bandingkan SHA-256 dataset, model terpilih, dan rerata F1 macro dari pelatihan dengan [metadata model](models/metrics/metadata_model.json). Metadata artefak saat ini mencatat F1 macro **0,8293** untuk Random Forest pada seleksi model.
+
+## Arsitektur
+
+```mermaid
+flowchart LR
+    CSV["data/processed CSV"]
+    LOAD["etl/load/load.py"]
+    DB["data/warehouse.db<br/>Fact_ObservasiBalita + Dim_Balita, Dim_Wilayah, Dim_Waktu, Dim_FaktorKesehatan"]
+    DASHBOARD_API["backend Go<br/>/api/dashboard/*"]
+    REACT["frontend React"]
+    PREDICT_API["backend Go<br/>/api/predict, /api/model-info"]
+    FASTAPI["FastAPI<br/>app/model/main.py"]
+
+    CSV --> LOAD --> DB --> DASHBOARD_API --> REACT
+    REACT --> PREDICT_API --> FASTAPI
+```
+
+## Privasi data
+
+Data dalam repository berisi data kesehatan anak. Repository bersifat privat, dan endpoint data hanya digunakan untuk lingkungan internal.
+
+## Status Proyek
+
+Proyek saat ini berada dalam tahap pengembangan. Pengolahan data, analisis, pengembangan model, dokumentasi, dan implementasi aplikasi dilakukan secara bertahap sesuai dengan pembagian tugas kelompok.
