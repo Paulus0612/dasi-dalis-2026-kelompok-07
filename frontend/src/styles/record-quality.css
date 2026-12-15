@@ -1,0 +1,55 @@
+/* Scope the final three visualizations to analytic pages. */
+.nexa-analytics .nexa-quality-grid { align-items: start; }
+.nexa-analytics .nexa-quality-grid > .nexa-quality-date { grid-column: span 5; }
+.nexa-analytics .nexa-quality-grid > .nexa-quality-columns { grid-column: span 7; }
+.nexa-analytics .nexa-quality-grid > .nexa-quality-factors { grid-column: 1 / -1; }
+.nexa-analytics .nexa-quality-chart { display: grid; gap: 13px; min-width: 0; }
+.nexa-analytics .nexa-quality-legend { display: flex; flex-wrap: wrap; gap: 7px 13px; color: var(--nexa-muted); font-size: 11px; }
+.nexa-analytics .nexa-quality-legend span, .nexa-analytics .nexa-quality-date-counts span { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.nexa-analytics .nexa-quality-legend i, .nexa-analytics .nexa-quality-date-counts i { width: 9px; height: 9px; flex: 0 0 9px; border-radius: 3px; }
+.nexa-analytics .nexa-quality-date-row { display: grid; gap: 8px; }
+.nexa-analytics .nexa-quality-row-label { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 10px; flex-wrap: wrap; color: var(--nexa-text); font-size: 12px; min-width: 0; }
+.nexa-analytics .nexa-quality-row-label strong { overflow-wrap: anywhere; }
+.nexa-analytics .nexa-quality-row-label small { color: var(--nexa-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.nexa-analytics .nexa-quality-stack { display: flex; height: 28px; border-radius: 6px; overflow: hidden; background: #edf2ef; }
+.nexa-analytics .nexa-quality-segment { display: grid; place-items: center; overflow: hidden; font-size: 10px; font-weight: 650; white-space: nowrap; color: #182b26; font-variant-numeric: tabular-nums; }
+.nexa-analytics .nexa-quality-segment.complete { color: #fff; }
+.nexa-analytics .nexa-quality-date-counts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px 8px; color: var(--nexa-muted); font-size: 11px; }
+.nexa-analytics .nexa-quality-date-counts strong { color: var(--nexa-text); }
+.nexa-analytics .nexa-quality-date-counts small { font-size: 10px; }
+.nexa-analytics .nexa-quality-axis { display: flex; justify-content: space-between; gap: 2px; color: var(--nexa-muted); font-size: 10px; font-variant-numeric: tabular-nums; }
+.nexa-analytics .nexa-quality-caption { margin: 0; text-align: center; font-size: 11px; line-height: 1.5; color: var(--nexa-muted); }
+.nexa-analytics .nexa-quality-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; font-size: 11px; color: var(--nexa-muted); }
+.nexa-analytics .nexa-quality-toggle { padding: 6px 10px; color: var(--nexa-primary); background: white; border: 1px solid var(--nexa-border); border-radius: 7px; font: inherit; font-weight: 650; cursor: pointer; }
+.nexa-analytics .nexa-quality-toggle:hover { background: var(--nexa-primary-soft); }
+.nexa-analytics .nexa-quality-column-list { display: grid; gap: 10px; }
+.nexa-analytics .nexa-quality-column-row { display: grid; gap: 4px; min-width: 0; }
+.nexa-analytics .nexa-quality-column-row .nexa-quality-caption { text-align: left; }
+.nexa-analytics .nexa-quality-missing-track { display: flex; background: #edf2ef; height: 12px; border-radius: 4px; overflow: hidden; }
+.nexa-analytics .nexa-quality-missing-track > span { display: block; height: 100%; background: #d4a052; border-radius: 4px; }
+.nexa-analytics .nexa-quality-unavailable { display: grid; place-items: center; min-height: 28px; padding: 3px; border-radius: 5px; color: var(--nexa-muted); background: #f4f7f6; font-size: 11px; }
+.nexa-analytics .nexa-quality-unavailable.suppressed, .nexa-analytics .nexa-quality-missing-track.suppressed { background: repeating-linear-gradient(135deg,#f1f4f3 0 6px,#e3e9e6 6px 9px); }
+.nexa-analytics .nexa-quality-missing-track.empty { background: #f4f7f6; border: 1px dashed var(--nexa-border); }
+.nexa-analytics .nexa-quality-dot-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.nexa-analytics .nexa-quality-dot-panel { display: grid; gap: 10px; align-content: start; min-width: 0; padding: 12px; background: #fafcfb; border: 1px solid var(--nexa-border); border-radius: 10px; }
+.nexa-analytics .nexa-quality-dot-panel h3 { font-size: 13px; margin: 0; line-height: 1.4; color: var(--nexa-text); }
+.nexa-analytics .nexa-quality-dot-rows { display: grid; gap: 10px; }
+.nexa-analytics .nexa-quality-dot-row { display: grid; gap: 3px; }
+.nexa-analytics .nexa-quality-dot-plot { position: relative; height: 40px; margin-inline: 5px; padding-top: 18px; background: repeating-linear-gradient(to right,#e2e8e5 0 1px,transparent 1px 25%); border-right: 1px solid #e2e8e5; border-bottom: 1px solid #cbd5d1; }
+.nexa-analytics .nexa-quality-dot { position: absolute; top: 18px; transform: translate(-50%,-50%); width: 15px; height: 15px; padding: 0; border: 2px solid #b94f40; border-radius: 50%; background: var(--nexa-diare); cursor: pointer; }
+.nexa-analytics .nexa-quality-dot[aria-pressed='true'] { box-shadow: 0 0 0 3px #f9d7cf; }
+.nexa-analytics .nexa-quality-dot-value { position: absolute; right: 3px; bottom: 2px; font-size: 10px; font-weight: 650; color: #9d4839; background: #fafcfb; padding-inline: 3px; font-variant-numeric: tabular-nums; }
+.nexa-analytics .nexa-quality-dot-plot .nexa-quality-unavailable { position: absolute; inset: 3px; }
+.nexa-analytics .nexa-quality-dot-panel .nexa-quality-axis { margin-inline: 5px; }
+.nexa-analytics .nexa-quality-factor-coverage, .nexa-analytics .nexa-quality-detail { margin: 0; color: var(--nexa-muted); font-size: 11px; line-height: 1.55; overflow-wrap: anywhere; }
+.nexa-analytics .nexa-quality-detail { padding: 8px 10px; border: 1px solid var(--nexa-border); border-radius: 7px; background: #f9fbfa; }
+.nexa-analytics .nexa-quality-toggle:focus-visible, .nexa-analytics .nexa-quality-segment:focus-visible, .nexa-analytics .nexa-quality-missing-track:focus-visible, .nexa-analytics .nexa-quality-dot:focus-visible { outline: 2px solid var(--nexa-primary); outline-offset: 2px; }
+@container nexa-content (max-width: 900px) {
+  .nexa-analytics .nexa-quality-grid > .panel { grid-column: 1 / -1; }
+}
+@container nexa-content (max-width: 680px) {
+  .nexa-analytics .nexa-quality-dot-grid { grid-template-columns: minmax(0,1fr); }
+}
+@container nexa-content (max-width: 380px) {
+  .nexa-analytics .nexa-quality-date-counts { grid-template-columns: minmax(0,1fr); }
+}

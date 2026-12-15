@@ -1,0 +1,81 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { mealFrequencyCategory, waterSourceCategory, cookedWaterCategory, summarizeMealFrequency, summarizeWaterSource, summarizeCookedWater, factorCoverage, mealFrequencyInsight, waterSourceInsight, cookedWaterInsight } from '../src/utils/familyHealthDistribution.js'
+
+const rec = (extra = {}) => ({ mealFrequency: '3', waterSource: 'PDAM', waterCooked: 'Ya', diarrheaStatus: 'Diare', ...extra })
+const many = (n, extra) => Array.from({ length: n }, () => rec(extra))
+
+test('Meal frequency validates discrete counts without coercing missing or invalid values to zero', () => {
+  assert.equal(mealFrequencyCategory('0'), '0')
+  assert.equal(mealFrequencyCategory(' 03.0 '), '3')
+  assert.equal(mealFrequencyCategory(4), '4')
+  for (const value of ['', null, '-1', '3.5', 'abc', 'Infinity', '0x10', '1e2']) assert.equal(mealFrequencyCategory(value), null)
+})
+test('Meal frequency sorts numerically and calculates each group denominator independently', () => {
+  const r = summarizeMealFrequency([...many(12), ...many(8, { diarrheaStatus: 'Tidak Diare' }), ...many(5, { mealFrequency: '10' }), ...many(5, { mealFrequency: '2' })])
+  assert.deepEqual(r.rows.map(x => x.label), ['2', '3', '10'])
+  assert.equal(r.rows[1].n, 20)
+  assert.equal(r.rows[1].diarrheaPercent, 60)
+  assert.equal(r.rows[1].nonDiarrheaPercent, 40)
+  assert.equal(r.valid, 30)
+  assert.match(mealFrequencyInsight(r.rows), /3 kali/)
+})
+test('Water source mapping follows the agreed M5 categories only', () => {
+  assert.equal(waterSourceCategory(' PDAM '), 'Air PDAM')
+  assert.equal(waterSourceCategory('Air PDAM'), 'Air PDAM')
+  assert.equal(waterSourceCategory('Sumur'), 'Air sumur')
+  assert.equal(waterSourceCategory('Air sumur terlindungi'), 'Air sumur terlindungi')
+  assert.equal(waterSourceCategory('Air hujan'), 'Air hujan')
+  assert.equal(waterSourceCategory(''), null)
+})
+test('Water source combines approved aliases without merging protected wells', () => {
+  const r = summarizeWaterSource([...many(5), ...many(5, { waterSource: 'Air PDAM', diarrheaStatus: 'Tidak Diare' }), ...many(5, { waterSource: 'Sumur' }), ...many(5, { waterSource: 'Air sumur terlindungi' })])
+  assert.equal(r.rows.length, 3)
+  assert.equal(r.rows[0].label, 'Air PDAM')
+  assert.equal(r.rows[0].n, 10)
+  assert.equal(r.rows[0].diarrheaPercent, 50)
+})
+test('Cooked water accepts Ya/Tidak only and computes percentage point difference', () => {
+  assert.equal(cookedWaterCategory(' YA '), 'Ya')
+  assert.equal(cookedWaterCategory('tidak'), 'Tidak')
+  assert.equal(cookedWaterCategory('Sudah'), null)
+  const r = summarizeCookedWater([...many(5), ...many(15, { diarrheaStatus: 'Tidak Diare' }), ...many(15, { waterCooked: 'Tidak' }), ...many(5, { waterCooked: 'Tidak', diarrheaStatus: 'Tidak Diare' })])
+  assert.deepEqual(r.rows.map(x => x.label), ['Ya', 'Tidak'])
+  assert.deepEqual(r.rows.map(x => x.diarrheaPercent), [25, 75])
+  assert.match(cookedWaterInsight(r.rows), /tidak dimasak.*50 poin/)
+})
+test('Missing and invalid categories and statuses are accounted for once', () => {
+  const r = summarizeMealFrequency([...many(5), rec({ mealFrequency: '' }), rec({ mealFrequency: 'x' }), rec({ diarrheaStatus: '' }), rec({ diarrheaStatus: 'unknown' }), rec({ mealFrequency: '', diarrheaStatus: '' })])
+  assert.deepEqual([r.total, r.valid, r.missingFactor, r.invalidFactor, r.missingStatus, r.invalidStatus], [10, 5, 2, 1, 1, 1])
+  assert.match(factorCoverage(r), /Tidak tercakup: 5/)
+})
+test('Provisional privacy threshold suppresses small nonzero counts but preserves zero', () => {
+  const r = summarizeWaterSource([...many(10), rec({ diarrheaStatus: 'Tidak Diare' }), ...many(4, { waterSource: 'Sumur' }), ...many(5, { waterSource: 'Air hujan' })])
+  assert.equal(r.suppressed, 2)
+  assert.equal(r.rows.length, 1)
+  assert.equal(r.rows[0].nonDiarrhea, 0)
+  assert.equal(r.rows[0].nonDiarrheaPercent, 0)
+  assert.equal(r.valid, 20)
+  assert.equal(r.displayed, 5)
+  assert.match(waterSourceInsight(r.rows), /Air hujan/)
+})
+test('Empty and suppressed groups have no fabricated percentages or conclusions', () => {
+  assert.deepEqual(summarizeCookedWater([]).rows, [])
+  assert.equal(summarizeCookedWater(many(2)).suppressed, 1)
+  assert.match(cookedWaterInsight([]), /belum/)
+  assert.match(mealFrequencyInsight([]), /Belum/)
+})
+test('Summaries follow already-filtered observations without modifying source records', () => {
+  const records = [...many(5), ...many(5, { waterCooked: 'Tidak', diarrheaStatus: 'Tidak Diare' })].map(Object.freeze)
+  assert.equal(summarizeCookedWater(records).rows.length, 2)
+  assert.equal(summarizeCookedWater(records.slice(5)).rows[0].diarrheaPercent, 0)
+  assert.equal(records[0].waterSource, 'PDAM')
+})
+test('Insight handles ties without choosing an arbitrary winner', () => {
+  const meal = summarizeMealFrequency([...many(5), ...many(5, { mealFrequency: '4' })])
+  assert.match(mealFrequencyInsight(meal.rows), /sama/)
+  const source = summarizeWaterSource([...many(5), ...many(5, { waterSource: 'Sumur' })])
+  assert.match(waterSourceInsight(source.rows), /sama/)
+  const water = summarizeCookedWater([...many(5), ...many(5, { waterCooked: 'Tidak' })])
+  assert.match(cookedWaterInsight(water.rows), /sama/)
+})

@@ -1,0 +1,377 @@
+schema_version: "1.2.0"
+supported_extension: ".xlsx"
+supported_destination_dtypes:
+  - "string"
+  - "Int64"
+  - "Float64"
+  - "boolean"
+  - "datetime64[ns]"
+required_sheet: "Data Gabungan"
+required_original_columns:
+  - "ID BALITA"
+  - "Umur (bulan)"
+  - "Jenis Kelamin"
+  - "Kabupaten"
+  - "Kecamatan"
+  - "BB (kg)"
+  - "TB (cm)"
+  - "Jenis makanan dalam 24 jam terakhir"
+  - "Frekuensi makan dalam 24 jam terakhir"
+  - "Sumber Air"
+  - "Pengelolaan Air (Dimasak)"
+  - "Cuci tangan"
+  - "Imunisasi Rotavirus"
+  - "Frekuensi BAB 24 jam"
+  - "Bentuk feses"
+  - "Tgl Diagnosa"
+  - "TD"
+  - "RR"
+  - "Suhu"
+  - "SpO2"
+  - "Status Diare"
+identifier_column: "ID BALITA"
+dtype_overrides:
+  "ID BALITA": "string"
+missing_value_policy:
+  blank_cells: "missing"
+  whitespace_only_strings: "missing"
+  literal_strings: "preserve"
+  unconfigured_placeholders: "preserve"
+attribute_groups:
+  - identifier
+  - discrete_numeric
+  - measurement_numeric
+  - categorical
+  - composite_clinical
+  - temporal
+  - target
+reserved_derived_columns:
+  - tanggal_lengkap
+  - tahun
+  - bulan
+  - presisi_waktu
+  - status_diare
+attributes:
+  - original_name: "ID BALITA"
+    canonical_name: id_balita
+    description: "ID anonim record/balita; bukan bukti identitas biologis unik."
+    semantic_type: identifier
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values: []
+    domain_rules:
+      - "Pertahankan format sumber; uniqueness diperiksa pada tahap integrity."
+    verification_status: verified
+    pending_decisions: []
+  - original_name: "Umur (bulan)"
+    canonical_name: umur_bulan
+    description: "Usia dalam bulan."
+    semantic_type: discrete_numeric
+    expected_destination_dtype: Int64
+    unit: bulan
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values: []
+    domain_rules:
+      - "Integer nonnegatif."
+    verification_status: verified_with_pending_domain
+    pending_decisions:
+      - "Usia tepat 60 bulan berstatus WARNING sampai batas populasi dikonfirmasi."
+  - original_name: "Jenis Kelamin"
+    canonical_name: jenis_kelamin
+    description: "Jenis kelamin."
+    semantic_type: categorical
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values:
+      - "Laki-laki"
+      - "Perempuan"
+    domain_rules: []
+    verification_status: observed_in_official_workbook
+    pending_decisions: []
+  - original_name: "Kabupaten"
+    canonical_name: kabupaten
+    description: "Kabupaten."
+    semantic_type: categorical
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: nullable
+    required_field: false
+    allowed_values:
+      - "Tapanuli Utara"
+      - "Toba"
+    domain_rules:
+      - "Standardisasi hanya menggunakan referensi wilayah resmi yang disetujui."
+    verification_status: observed_in_official_workbook
+    pending_decisions:
+      - "Verifikasi referensi resmi untuk nama wilayah."
+  - original_name: "Kecamatan"
+    canonical_name: kecamatan
+    description: "Kecamatan."
+    semantic_type: categorical
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: nullable
+    required_field: false
+    allowed_values: []
+    domain_rules:
+      - "Standardisasi hanya menggunakan referensi wilayah resmi yang disetujui."
+    verification_status: pending_official_reference
+    pending_decisions:
+      - "Domain ejaan dan nilai kecamatan memerlukan referensi wilayah resmi."
+  - original_name: "BB (kg)"
+    canonical_name: bb_kg
+    description: "Berat badan."
+    semantic_type: measurement_numeric
+    expected_destination_dtype: Float64
+    unit: kg
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values: []
+    domain_rules:
+      - "Nilai positif; batas klinis tidak ditetapkan pada tahap ini."
+    verification_status: technical_rule_with_pending_clinical_limits
+    pending_decisions:
+      - "Batas klinis berat badan belum disetujui."
+  - original_name: "TB (cm)"
+    canonical_name: tb_cm
+    description: "Tinggi badan."
+    semantic_type: measurement_numeric
+    expected_destination_dtype: Float64
+    unit: cm
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values: []
+    domain_rules:
+      - "Nilai positif; batas klinis tidak ditetapkan pada tahap ini."
+    verification_status: technical_rule_with_pending_clinical_limits
+    pending_decisions:
+      - "Batas klinis tinggi badan belum disetujui."
+  - original_name: "Jenis makanan dalam 24 jam terakhir"
+    canonical_name: jenis_makanan_24_jam_terakhir
+    description: "Jenis makanan dalam 24 jam terakhir."
+    semantic_type: categorical
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values:
+      - "ASI + MPASI"
+      - "Nasi lembek + ikan"
+      - "Nasi + sayur bayam"
+      - "Roti + susu formula"
+      - "Nasi tim + sayur"
+      - "Bubur ayam"
+      - "Bubur susu"
+      - "ASI eksklusif"
+      - "Nasi + tempe"
+      - "ASI + pisang"
+      - "Nasi/bubur + lauk"
+      - "Susu formula + MPASI"
+      - "ASI"
+    domain_rules:
+      - "Kategori yang teramati bukan penilaian kecukupan gizi."
+    verification_status: observed_in_official_workbook
+    pending_decisions: []
+  - original_name: "Frekuensi makan dalam 24 jam terakhir"
+    canonical_name: frekuensi_makan_24_jam_terakhir
+    description: "Frekuensi makan dalam 24 jam terakhir."
+    semantic_type: discrete_numeric
+    expected_destination_dtype: Int64
+    unit: kali/24 jam
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values: []
+    domain_rules:
+      - "Integer nonnegatif."
+    verification_status: verified
+    pending_decisions: []
+  - original_name: "Sumber Air"
+    canonical_name: sumber_air
+    description: "Sumber air."
+    semantic_type: categorical
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values:
+      - "Air kemasan"
+      - "Air Sumur"
+      - "Air sumur"
+      - "Air Sumur terlindungi"
+      - "Air sumur terlindungi"
+      - "Air PDAM"
+      - "Sumur"
+      - "PDAM"
+      - "Sumber air lainnya"
+    domain_rules:
+      - "Sumur, Air sumur, dan Air sumur terlindungi digabung menjadi Air Sumur."
+    verification_status: observed_with_approved_mappings
+    pending_decisions: []
+  - original_name: "Pengelolaan Air (Dimasak)"
+    canonical_name: pengelolaan_air_dimasak
+    description: "Status pengelolaan air dengan dimasak."
+    semantic_type: categorical
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values:
+      - "Ya"
+      - "Tidak"
+    domain_rules: []
+    verification_status: observed_in_official_workbook
+    pending_decisions: []
+  - original_name: "Cuci tangan"
+    canonical_name: cuci_tangan
+    description: "Kategori praktik cuci tangan."
+    semantic_type: categorical
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values:
+      - "Ya"
+      - "Tidak"
+    domain_rules: []
+    verification_status: observed_in_official_workbook
+    pending_decisions: []
+  - original_name: "Imunisasi Rotavirus"
+    canonical_name: imunisasi_rotavirus
+    description: "Status imunisasi rotavirus."
+    semantic_type: categorical
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values:
+      - "Sudah"
+      - "Belum"
+      - "Ya"
+      - "Tidak"
+    domain_rules: []
+    verification_status: observed_with_pending_mapping
+    pending_decisions:
+      - "Mapping Ya/Tidak menjadi Sudah/Belum memerlukan konfirmasi arti pertanyaan."
+  - original_name: "Frekuensi BAB 24 jam"
+    canonical_name: frekuensi_bab_24_jam
+    description: "Frekuensi BAB dalam 24 jam."
+    semantic_type: discrete_numeric
+    expected_destination_dtype: Int64
+    unit: kali/24 jam
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values: []
+    domain_rules:
+      - "Integer nonnegatif."
+    verification_status: verified
+    pending_decisions: []
+  - original_name: "Bentuk feses"
+    canonical_name: bentuk_feses
+    description: "Bentuk feses."
+    semantic_type: categorical
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values:
+      - "Cair"
+      - "Lembek"
+      - "Padat"
+    domain_rules: []
+    verification_status: observed_in_official_workbook
+    pending_decisions: []
+  - original_name: "Tgl Diagnosa"
+    canonical_name: tgl_diagnosa
+    description: "Representasi sumber tanggal atau bulan diagnosis."
+    semantic_type: temporal
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: nullable
+    required_field: false
+    allowed_values: []
+    domain_rules:
+      - "Sumber dapat berisi tanggal dd/mm/yyyy, nama bulan, atau missing."
+      - "Tidak melakukan parsing tanggal pada tahap Data Understanding."
+    verification_status: verified_source_representation
+    pending_decisions: []
+  - original_name: "TD"
+    canonical_name: td
+    description: "Tekanan darah dalam representasi klinis majemuk."
+    semantic_type: composite_clinical
+    expected_destination_dtype: string
+    unit: "mmHg (sumber perlu konfirmasi)"
+    nullable_policy: nullable
+    required_field: false
+    allowed_values: []
+    domain_rules:
+      - "Struktur dua komponen angka dipisahkan karakter /."
+    verification_status: pending_source_unit
+    pending_decisions:
+      - "Unit dan aturan klinis tekanan darah perlu konfirmasi."
+  - original_name: "RR"
+    canonical_name: rr
+    description: "Respiratory rate."
+    semantic_type: measurement_numeric
+    expected_destination_dtype: Float64
+    destination_dtype_rule:
+      kind: conditional
+      integer_condition: "all_valid_values_are_integral"
+      fractional_fallback: "pending_schema_decision"
+      rounding: false
+    unit: "napas/menit (perlu konfirmasi)"
+    nullable_policy: nullable
+    required_field: false
+    allowed_values: []
+    domain_rules:
+      - "Nilai positif; kewajaran klinis belum ditetapkan."
+    verification_status: conditional_destination_dtype
+    pending_decisions:
+      - "Konfirmasi tipe tujuan jika ditemukan nilai non-integer."
+      - "Unit dan batas klinis RR perlu konfirmasi."
+  - original_name: "Suhu"
+    canonical_name: suhu
+    description: "Suhu tubuh."
+    semantic_type: measurement_numeric
+    expected_destination_dtype: Float64
+    unit: "Celsius (perlu konfirmasi sumber)"
+    nullable_policy: nullable
+    required_field: false
+    allowed_values: []
+    domain_rules: []
+    verification_status: pending_source_unit
+    pending_decisions:
+      - "Unit dan rentang klinis suhu belum dikonfirmasi."
+  - original_name: "SpO2"
+    canonical_name: spo2
+    description: "Saturasi oksigen."
+    semantic_type: measurement_numeric
+    expected_destination_dtype: Float64
+    unit: "%"
+    nullable_policy: nullable
+    required_field: false
+    allowed_values: []
+    domain_rules:
+      - "Domain teknis awal 0 sampai 100."
+    verification_status: verified_technical_domain
+    pending_decisions: []
+  - original_name: "Status Diare"
+    canonical_name: status_diare_label
+    description: "Label target asli."
+    semantic_type: target
+    expected_destination_dtype: string
+    unit: null
+    nullable_policy: not_nullable
+    required_field: true
+    allowed_values:
+      - "Diare"
+      - "Tidak Diare"
+    domain_rules:
+      - "Label sumber dipertahankan tanpa target encoding pada tahap ini."
+    verification_status: observed_with_pending_clinical_definition
+    pending_decisions:
+      - "Definisi target sebagai diare akut dan kelengkapan label perlu konfirmasi."

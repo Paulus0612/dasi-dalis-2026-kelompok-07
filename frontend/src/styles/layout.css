@@ -1,0 +1,374 @@
+/* Commit 03: layout analitik. Seluruh aturan dibatasi pada halaman analitik. */
+.nexa-analytics.content,
+.nexa-data-content {
+  container-name: nexa-content;
+  container-type: inline-size;
+  padding: 28px 28px 40px;
+}
+
+.nexa-topbar.topbar {
+  height: 68px;
+  gap: 12px;
+  padding: 0 28px;
+  border-bottom-color: #e2e8e5;
+  background: #fff;
+}
+
+.nexa-topbar .search-box {
+  flex: 1 1 320px;
+  max-width: 420px;
+  min-width: 0;
+  height: 42px;
+  border-color: #e2e8e5;
+  border-radius: 8px;
+}
+
+.nexa-topbar .search-box input {
+  font-size: 13px;
+}
+
+.nexa-topbar .search-box input::placeholder { color: #64748b; }
+.nexa-topbar .search-box > svg,
+.nexa-topbar .menu-button,
+.nexa-topbar .topbar-actions { flex: 0 0 auto; }
+.nexa-topbar .topbar-actions { margin-left: auto; }
+.nexa-topbar .export-button {
+  min-height: 42px;
+  border-radius: 8px;
+  background: #192e27;
+  white-space: nowrap;
+}
+
+.nexa-analytics .page-heading,
+.page-heading.nexa-data-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.nexa-analytics .nexa-page-intro { min-width: 0; }
+.nexa-analytics .nexa-page-description {
+  max-width: 75ch;
+  margin: 8px 0 0;
+  color: var(--nexa-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* At this stage keep all existing filters and their event handlers. */
+.nexa-analytics .global-filters {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--nexa-border);
+  border-radius: var(--nexa-radius);
+  background: var(--nexa-card);
+}
+
+.nexa-analytics .filter-control {
+  height: auto;
+  padding: 0;
+  gap: 5px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+}
+
+.nexa-analytics .filter-control span {
+  color: #52635a;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.nexa-analytics .filter-control select {
+  appearance: none;
+  min-height: 40px;
+  padding: 8px 28px 8px 10px;
+  border: 1px solid var(--nexa-border);
+  border-radius: 8px;
+  background: #f9fbfa url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%2352635a' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 8px center;
+  color: var(--nexa-text);
+  font-size: 12px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+}
+
+.nexa-analytics .filter-control:focus-within { outline: none; }
+.nexa-analytics .filter-control select:focus-visible {
+  outline: 2px solid var(--nexa-primary);
+  outline-offset: 2px;
+}
+
+.nexa-analytics .data-warning {
+  margin-bottom: var(--nexa-gap);
+  line-height: 1.5;
+}
+
+/* 12-column layout; adapt to the actual available width, including collapse. */
+.nexa-analytics .metric-grid,
+.nexa-analytics .visual-grid {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.nexa-analytics .metric-grid > .metric-card { grid-column: span 3; }
+.nexa-analytics .visual-grid > .panel { grid-column: span 6; }
+.nexa-analytics .nexa-overview-grid > .trend-panel { grid-column: span 8; }
+.nexa-analytics .nexa-overview-grid > .distribution-panel { grid-column: span 4; }
+
+.nexa-analytics .metric-card {
+  min-height: 136px;
+  padding: 14px 16px;
+}
+
+.nexa-analytics .metric-card .nexa-metric-text {
+  font-size: 19px;
+  line-height: 1.35;
+  letter-spacing: -0.2px;
+  overflow-wrap: break-word;
+}
+
+/* Keep the legacy line chart contained until Analysis 22 replaces it. */
+.nexa-analytics .line-chart {
+  width: auto;
+  transform: none;
+}
+
+@container nexa-content (max-width: 1100px) {
+  .nexa-analytics .global-filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@container nexa-content (max-width: 1000px) {
+  .nexa-analytics .metric-grid > .metric-card { grid-column: span 6; }
+  .nexa-analytics .nexa-overview-grid > .panel { grid-column: span 12; }
+}
+
+@container nexa-content (max-width: 720px) {
+  .nexa-analytics .global-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nexa-analytics .visual-grid > .panel { grid-column: span 12; }
+}
+
+@container nexa-content (max-width: 480px) {
+  .nexa-analytics .metric-grid > .metric-card { grid-column: span 12; }
+  .nexa-analytics .global-filters { padding: 12px; gap: 10px; }
+}
+
+@container nexa-content (max-width: 340px) {
+  .nexa-analytics .global-filters { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 820px) {
+  .nexa-analytics.content,
+  .nexa-data-content { padding: 24px 20px 32px; }
+  .nexa-topbar.topbar { padding: 0 20px; }
+}
+
+@media (max-width: 560px) {
+  .nexa-analytics.content,
+  .nexa-data-content { padding: 20px 14px 28px; }
+  .nexa-topbar.topbar { padding: 0 12px; gap: 8px; }
+  .nexa-topbar .search-box { flex-basis: 0; width: auto; }
+}
+
+/* Area judul analitik: ekspor dekat judul, navigasi mobile tetap tersedia. */
+.nexa-topbar.nexa-analytics-mobilebar {
+  display: none;
+}
+
+.nexa-analytics .nexa-page-intro-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.nexa-analytics .nexa-page-intro-row .nexa-page-intro {
+  flex: 1 1 auto;
+}
+
+.nexa-analytics .nexa-page-actions {
+  flex: 0 0 auto;
+  align-self: center;
+}
+
+.nexa-analytics .nexa-page-actions .export-button {
+  min-height: 42px;
+  border-radius: 8px;
+  background: var(--nexa-brand);
+  white-space: nowrap;
+}
+
+@container nexa-content (max-width: 560px) {
+  .nexa-analytics .nexa-page-intro-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .nexa-analytics .nexa-page-actions {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 820px) {
+  .nexa-topbar.nexa-analytics-mobilebar {
+    display: flex;
+    justify-content: flex-start;
+  }
+  .nexa-mobile-brand {
+    color: #192e27;
+    font-size: 14px;
+    font-weight: 700;
+  }
+}
+
+@media (max-width: 560px) {
+  .nexa-analytics .nexa-page-actions .export-button {
+    width: auto;
+    padding: 0 14px;
+  }
+  .nexa-analytics .nexa-page-actions .export-button span {
+    display: inline;
+  }
+}
+
+/* Header halaman analitik: identitas visual dan hierarki judul. */
+.nexa-analytics .nexa-page-intro-row {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  align-items: center;
+  min-height: 136px;
+  padding: 22px 26px;
+  gap: 24px;
+  border: 1px solid #25493e;
+  border-radius: var(--nexa-radius);
+  background: linear-gradient(110deg, #192e27 0%, #214238 60%, #17574e 100%);
+  box-shadow: 0 5px 16px rgb(25 46 39 / 7%);
+}
+
+/* Motif lingkaran dekoratif; bukan grafik atau representasi data. */
+.nexa-analytics .nexa-page-intro-row::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  right: -76px;
+  width: 290px;
+  height: 290px;
+  transform: translateY(-50%);
+  border: 1px solid rgb(183 235 217 / 22%);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 28px rgb(183 235 217 / 6%),
+    0 0 0 56px rgb(183 235 217 / 4%),
+    0 0 0 84px rgb(183 235 217 / 3%);
+  pointer-events: none;
+}
+
+.nexa-analytics .nexa-page-intro-row .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 9px;
+  color: #b8e6d9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  line-height: 1.4;
+}
+
+.nexa-analytics .nexa-page-intro-row .eyebrow::before {
+  content: '';
+  display: block;
+  flex: 0 0 18px;
+  height: 3px;
+  border-radius: 2px;
+  background: #67d8c1;
+}
+
+.nexa-analytics .nexa-page-intro-row h1 {
+  color: #fff;
+  font-size: clamp(25px, 2.4vw, 34px);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  overflow-wrap: break-word;
+}
+
+.nexa-analytics .nexa-page-intro-row .nexa-page-description {
+  max-width: 76ch;
+  margin-top: 9px;
+  color: #d6e9e2;
+  font-size: 13px;
+  line-height: 1.65;
+  overflow-wrap: break-word;
+}
+
+.nexa-analytics .nexa-page-actions .export-button {
+  min-height: 44px;
+  padding: 0 15px;
+  border: 1px solid #e7f4f0;
+  border-radius: 9px;
+  background: #f4fbf8;
+  color: #192e27;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.nexa-analytics .nexa-page-actions .export-button:hover:not(:disabled) {
+  background: #d9f3eb;
+  border-color: #d9f3eb;
+}
+
+.nexa-analytics .nexa-page-actions .export-button:focus-visible {
+  outline: 2px solid #b8e6d9;
+  outline-offset: 3px;
+}
+
+/* Pertahankan panel filter sebagai ruang interaksi yang tenang. */
+.nexa-analytics .global-filters.nexa-filter-bar {
+  box-shadow: 0 3px 12px rgb(25 46 39 / 3%);
+}
+
+.nexa-analytics .nexa-filter-header h2 {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+@container nexa-content (max-width: 760px) {
+  .nexa-analytics .nexa-page-intro-row {
+    gap: 16px;
+    padding: 20px;
+  }
+}
+
+@container nexa-content (max-width: 560px) {
+  .nexa-analytics .nexa-page-intro-row {
+    align-items: stretch;
+    min-height: 0;
+    padding: 18px;
+  }
+
+  .nexa-analytics .nexa-page-intro-row::before {
+    right: -160px;
+    opacity: 0.6;
+  }
+
+  .nexa-analytics .nexa-page-intro-row h1 {
+    font-size: 25px;
+  }
+
+  .nexa-analytics .nexa-page-actions {
+    align-self: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nexa-analytics .nexa-page-actions .export-button { transition: none; }
+}

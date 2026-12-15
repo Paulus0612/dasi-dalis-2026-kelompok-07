@@ -1,0 +1,110 @@
+/* Nexa Analytics V2 - only active on analytics pages. */
+.nexa-analytics {
+  --nexa-brand: #192e27;
+  --nexa-primary: #008c80;
+  --nexa-primary-soft: #e7f4f0;
+  --nexa-canvas: #f4f7f6;
+  --nexa-card: #ffffff;
+  --nexa-text: #182b26;
+  --nexa-muted: #64748b;
+  --nexa-border: #e2e8e5;
+  --nexa-diare: #ef806e;
+  --nexa-tidak-diare: #20b2a3;
+  --nexa-male: #5b8def;
+  --nexa-female: #a78bda;
+  --nexa-missing: #cbd5e1;
+  --nexa-warning: #e5b454;
+  --nexa-radius: 14px;
+  --nexa-gap: 20px;
+  color: var(--nexa-text);
+}
+
+.nexa-analytics .page-heading h1 {
+  color: var(--nexa-text);
+  font-size: 30px;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.nexa-analytics .eyebrow,
+.nexa-analytics .panel-kicker {
+  color: var(--nexa-muted);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.nexa-analytics .metric-grid,
+.nexa-analytics .visual-grid {
+  gap: var(--nexa-gap);
+  margin-bottom: var(--nexa-gap);
+}
+
+.nexa-analytics .metric-card,
+.nexa-analytics .panel {
+  min-width: 0;
+  border: 1px solid var(--nexa-border);
+  border-radius: var(--nexa-radius);
+  background: var(--nexa-card);
+  box-shadow: none;
+}
+
+.nexa-analytics .panel {
+  padding: 20px;
+}
+
+.nexa-analytics .metric-card {
+  min-height: 136px;
+  padding: 16px;
+}
+
+.nexa-analytics .metric-top {
+  margin-bottom: 12px;
+}
+
+.nexa-analytics .metric-card p {
+  color: var(--nexa-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.nexa-analytics .metric-card h2 {
+  color: var(--nexa-text);
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.nexa-analytics .metric-caption {
+  display: block;
+  color: var(--nexa-muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.nexa-analytics .panel-header h2 {
+  color: var(--nexa-text);
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.nexa-analytics .metric-change {
+  font-size: 10px;
+}
+
+@media (max-width: 820px) {
+  .nexa-analytics {
+    --nexa-gap: 14px;
+  }
+
+  .nexa-analytics .page-heading h1 {
+    font-size: 26px;
+  }
+
+  .nexa-analytics .panel {
+    padding: 16px;
+  }
+}

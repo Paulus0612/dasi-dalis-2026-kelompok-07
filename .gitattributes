@@ -1,0 +1,2 @@
+# Keep the dataset bytes used by the checked-in model hashes consistent across OSes.
+/data/processed/dataset_diare_balita_final_clean.csv text eol=crlf

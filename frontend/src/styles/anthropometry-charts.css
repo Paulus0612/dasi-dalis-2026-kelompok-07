@@ -1,0 +1,46 @@
+/* Analytics only: district rankings and aggregate anthropometry. */
+.nexa-analytics .nexa-profile-grid > .nexa-district-rank,
+.nexa-analytics .nexa-food-legacy-grid > .nexa-food-legacy { grid-column: 1 / -1; }
+.nexa-analytics .nexa-nutrition-grid { align-items: start; }
+.nexa-analytics .nexa-rank-chart, .nexa-analytics .nexa-anthro-chart { display: grid; gap: 12px; min-width: 0; }
+.nexa-analytics .nexa-rank-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; color: var(--nexa-muted); font-size: 11px; }
+.nexa-analytics .nexa-rank-toggle { border: 1px solid var(--nexa-border); background: #f7faf9; color: var(--nexa-primary); padding: 8px 12px; border-radius: 8px; font-size: 12px; font-weight: 600; }
+.nexa-analytics .nexa-rank-toggle:focus-visible, .nexa-analytics .nexa-anthro-point:focus-visible { outline: 2px solid var(--nexa-primary); outline-offset: 3px; }
+.nexa-analytics .nexa-rank-scroll { max-height: 470px; overflow-y: auto; display: grid; gap: 12px; padding: 4px 9px 4px 0; }
+.nexa-analytics .nexa-rank-row, .nexa-analytics .nexa-rank-axis { display: grid; grid-template-columns: minmax(100px, 30%) minmax(0, 1fr) 40px; align-items: center; gap: 12px; }
+.nexa-analytics .nexa-rank-name { display: grid; gap: 3px; overflow-wrap: anywhere; }
+.nexa-analytics .nexa-rank-name strong, .nexa-analytics .nexa-rank-count { font-size: 12px; }
+.nexa-analytics .nexa-rank-name small { color: var(--nexa-muted); font-size: 10px; }
+.nexa-analytics .nexa-rank-count { text-align: right; font-variant-numeric: tabular-nums; }
+.nexa-analytics .nexa-rank-track { height: 2px; background: #edf1ef; position: relative; margin-right: 6px; }
+.nexa-analytics .nexa-rank-track > span { display: block; position: relative; height: 2px; background: var(--nexa-diare); }
+.nexa-analytics .nexa-rank-track i { position: absolute; right: 0; top: 50%; transform: translate(50%, -50%); width: 10px; height: 10px; border-radius: 50%; background: var(--nexa-diare); }
+.nexa-analytics .nexa-rank-axis { padding-right: 9px; font-size: 10px; color: var(--nexa-muted); }
+.nexa-analytics .nexa-rank-axis > div { position: relative; height: 16px; margin-right: 6px; }
+.nexa-analytics .nexa-rank-axis > div > span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.nexa-analytics .nexa-rank-axis > div > span:first-child { transform: none; }
+.nexa-analytics .nexa-rank-axis > div > span:last-child { transform: translateX(-100%); }
+.nexa-analytics .nexa-anthro-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--nexa-muted); font-size: 11px; }
+.nexa-analytics .nexa-anthro-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.nexa-analytics .nexa-sex-mark { width: 9px; height: 9px; display: inline-block; flex: 0 0 9px; }
+.nexa-analytics .nexa-sex-mark.male { border: 2px solid var(--nexa-male); border-radius: 50%; }
+.nexa-analytics .nexa-sex-mark.female { background: var(--nexa-female); transform: rotate(45deg); }
+.nexa-analytics .nexa-anthro-scroll { max-width: 100%; overflow-x: auto; }
+.nexa-analytics .nexa-anthro-scroll svg { width: 100%; min-width: 360px; display: block; }
+.nexa-analytics .nexa-anthro-scroll text { font-size: 11px; fill: var(--nexa-muted); }
+.nexa-analytics .nexa-anthro-gridline { stroke: #e9eeeb; }
+.nexa-analytics .nexa-anthro-axisline { stroke: #cbd5d1; }
+.nexa-analytics .nexa-anthro-point { cursor: pointer; }
+.nexa-analytics .nexa-anthro-point.male { stroke: var(--nexa-male); fill: var(--nexa-male); }
+.nexa-analytics .nexa-anthro-point.female { stroke: var(--nexa-female); fill: var(--nexa-female); }
+.nexa-analytics .nexa-anthro-point .nexa-anthro-median-ring { fill: #fff; stroke-width: 1.7; }
+.nexa-analytics .nexa-anthro-point .nexa-anthro-hit { fill: transparent; stroke: transparent; }
+.nexa-analytics .nexa-anthro-point:hover .nexa-anthro-hit, .nexa-analytics .nexa-anthro-point:focus-visible .nexa-anthro-hit { stroke: var(--nexa-text); stroke-width: 1.2; }
+.nexa-analytics .nexa-anthro-detail { min-height: 45px; border: 1px solid var(--nexa-border); background: #f9fbfa; color: var(--nexa-muted); padding: 9px 11px; border-radius: 8px; font-size: 11px; line-height: 1.5; }
+@container nexa-content (max-width: 900px) {
+  .nexa-analytics .nexa-nutrition-grid > .panel { grid-column: 1 / -1; }
+}
+@container nexa-content (max-width: 420px) {
+  .nexa-analytics .nexa-rank-row, .nexa-analytics .nexa-rank-axis { grid-template-columns: minmax(80px, 43%) minmax(0, 1fr) 28px; gap: 8px; }
+  .nexa-analytics .nexa-rank-axis > div > span:not(:first-child):not(:last-child) { display: none; }
+}

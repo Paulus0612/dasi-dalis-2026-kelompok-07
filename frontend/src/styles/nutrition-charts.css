@@ -1,0 +1,29 @@
+/* Styles scoped to the analytics content; no changes to Prediction. */
+.nexa-analytics .nexa-nutrition-grid > .nexa-nutrition-wide { grid-column: 1 / -1; min-width: 0; }
+.nexa-analytics .nexa-nutrition-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; border-bottom: 1px solid var(--nexa-border); padding-bottom: 12px; }
+.nexa-analytics .nexa-nutrition-controls > span { font-size: 12px; color: var(--nexa-muted); font-weight: 600; margin-right: 4px; }
+.nexa-analytics .nexa-nutrition-controls button { min-height: 32px; border-radius: 7px; border: 1px solid var(--nexa-border); padding: 6px 10px; background: #fff; color: var(--nexa-muted); font-size: 12px; font-weight: 600; cursor: pointer; }
+.nexa-analytics .nexa-nutrition-controls button[aria-pressed='true'] { color: #006b61; background: var(--nexa-primary-soft); border-color: #a8d8ce; }
+.nexa-analytics .nexa-nutrition-controls button:focus-visible, .nexa-analytics .nexa-heat-cell:focus-visible, .nexa-analytics .nexa-box-point:focus-visible { outline: 2px solid var(--nexa-primary); outline-offset: 2px; }
+.nexa-analytics .nexa-nutrition-chart { display: grid; gap: 12px; min-width: 0; }
+.nexa-analytics .nexa-box-scroll, .nexa-analytics .nexa-heat-scroll { max-width: 100%; overflow-x: auto; }
+.nexa-analytics .nexa-box-scroll svg { display: block; width: 100%; min-width: 640px; max-height: 410px; }
+.nexa-analytics .nexa-box-scroll text { font-size: 11px; fill: var(--nexa-muted); }
+.nexa-analytics .nexa-box-gridline { stroke: #e9eeeb; }
+.nexa-analytics .nexa-box-axisline { stroke: #cbd5d1; }
+.nexa-analytics .nexa-box-point { cursor: pointer; }
+.nexa-analytics .nexa-box-point.diarrhea { stroke: var(--nexa-diare); fill: var(--nexa-diare); }
+.nexa-analytics .nexa-box-point.non-diarrhea { stroke: var(--nexa-tidak-diare); fill: var(--nexa-tidak-diare); }
+.nexa-analytics .nexa-box-median { stroke: var(--nexa-text); stroke-width: 2; }
+.nexa-analytics .nexa-box-hit { fill: transparent; stroke: transparent; }
+.nexa-analytics .nexa-box-point:hover .nexa-box-hit, .nexa-analytics .nexa-box-point:focus-visible .nexa-box-hit { stroke: var(--nexa-text); stroke-width: 1; }
+.nexa-analytics .nexa-box-scroll .nexa-box-n { stroke: none; font-size: 9px; }
+.nexa-analytics .nexa-food-heatmap { border-collapse: separate; border-spacing: 5px; width: 100%; min-width: max-content; table-layout: auto; }
+.nexa-analytics .nexa-food-heatmap th, .nexa-analytics .nexa-food-heatmap td { padding: 0; border: 0; background: transparent; text-align: center; }
+.nexa-analytics .nexa-food-heatmap th { max-width: 140px; min-width: 90px; padding: 4px 6px; white-space: normal; overflow-wrap: anywhere; font-size: 11px; font-weight: 600; color: var(--nexa-muted); line-height: 1.45; }
+.nexa-analytics .nexa-food-heatmap th:first-child { position: sticky; left: 0; background: var(--nexa-card); z-index: 1; }
+.nexa-analytics .nexa-heat-cell { display: block; width: 100%; min-width: 72px; min-height: 36px; border: 1px solid rgba(0, 140, 128, .12); border-radius: 5px; font-size: 11px; font-weight: 650; font-variant-numeric: tabular-nums; cursor: pointer; }
+.nexa-analytics .nexa-heat-cell.hidden { background: #e8ebee; color: #52635a; border-color: #d9dfe3; }
+.nexa-analytics .nexa-heat-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 11px; color: var(--nexa-muted); }
+.nexa-analytics .nexa-heat-legend > i { width: 120px; height: 9px; border-radius: 3px; background: linear-gradient(90deg,#e8f5f2,#008c80); }
+.nexa-analytics .nexa-heat-hidden { margin-left: 8px; }

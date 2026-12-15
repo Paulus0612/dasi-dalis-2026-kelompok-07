@@ -1,0 +1,154 @@
+dictionary_version: "1.2.0"
+columns:
+  "Jenis Kelamin":
+    observed_categories:
+      - "Laki-laki"
+      - "Perempuan"
+    approved_categories: []
+    approved_mappings: {}
+    pending_mappings: {}
+    verification_status: observed_in_official_workbook
+    pending_decisions: []
+  "Kabupaten":
+    observed_categories:
+      - "Tapanuli Utara"
+      - "Toba"
+    approved_categories: []
+    approved_mappings: {}
+    pending_mappings: {}
+    verification_status: observed_in_official_workbook
+    pending_decisions:
+      - "Gunakan referensi wilayah resmi yang disetujui sebelum standardisasi."
+  "Kecamatan":
+    observed_categories: []
+    approved_categories: []
+    approved_mappings: {}
+    pending_mappings: {}
+    verification_status: not_catalogued_in_data_dictionary
+    pending_decisions:
+      - "Kategori dan ejaan kecamatan harus diverifikasi terhadap referensi resmi."
+  "Jenis makanan dalam 24 jam terakhir":
+    observed_categories:
+      - "ASI + MPASI"
+      - "ASI + pisang"
+      - "ASI eksklusif"
+      - "ASI"
+      - "Nasi lembek + ikan"
+      - "Nasi + sayur bayam"
+      - "Nasi tim + sayur"
+      - "Bubur ayam"
+      - "Nasi + tempe"
+      - "Nasi/bubur + lauk"
+      - "Roti + susu formula"
+      - "Bubur susu"
+      - "Susu formula + MPASI"
+    approved_categories:
+      - "ASI + MPASI"
+      - "Nasi/bubur + lauk"
+      - "Susu formula + MPASI"
+      - "ASI"
+    approved_mappings:
+      "ASI + pisang": "ASI + MPASI"
+      "Nasi lembek + ikan": "Nasi/bubur + lauk"
+      "Nasi + sayur bayam": "Nasi/bubur + lauk"
+      "Nasi tim + sayur": "Nasi/bubur + lauk"
+      "Bubur ayam": "Nasi/bubur + lauk"
+      "Nasi + tempe": "Nasi/bubur + lauk"
+      "Roti + susu formula": "Susu formula + MPASI"
+      "Bubur susu": "Susu formula + MPASI"
+      "ASI eksklusif": "ASI"
+    pending_mappings: {}
+    verification_status: observed_with_approved_mappings
+    pending_decisions:
+      - "Kategori hasil penggabungan tidak mengubah penilaian kecukupan gizi."
+  "Sumber Air":
+    observed_categories:
+      - "Air kemasan"
+      - "Air Sumur"
+      - "Air sumur"
+      - "Air Sumur terlindungi"
+      - "Air sumur terlindungi"
+      - "Air PDAM"
+      - "Sumur"
+      - "PDAM"
+      - "Sumber air lainnya"
+    approved_categories:
+      - "Air kemasan"
+      - "Air Sumur"
+      - "Air sumur"
+      - "Air sumur terlindungi"
+      - "Air PDAM"
+      - "Sumber air lainnya"
+    approved_mappings:
+      "Sumur": "Air Sumur"
+      "Air sumur": "Air Sumur"
+      "Air sumur terlindungi": "Air Sumur"
+      "Air Sumur terlindungi": "Air Sumur"
+      "PDAM": "Air PDAM"
+    pending_mappings: {}
+    verification_status: observed_with_approved_mappings
+    pending_decisions:
+      - "Sumber air lainnya tetap dipertahankan sebagai kategori terpisah."
+  "Pengelolaan Air (Dimasak)":
+    observed_categories:
+      - "Ya"
+      - "Tidak"
+    approved_categories:
+      - "Ya"
+      - "Tidak"
+    approved_mappings: {}
+    pending_mappings: {}
+    verification_status: observed_in_official_workbook
+    pending_decisions: []
+  "Cuci tangan":
+    observed_categories:
+      - "Ya"
+      - "Tidak"
+    approved_categories:
+      - "Ya"
+      - "Tidak"
+    approved_mappings: {}
+    pending_mappings: {}
+    verification_status: observed_in_official_workbook
+    pending_decisions: []
+  "Imunisasi Rotavirus":
+    observed_categories:
+      - "Sudah"
+      - "Belum"
+      - "Ya"
+      - "Tidak"
+    approved_categories:
+      - "Sudah"
+      - "Belum"
+    approved_mappings: {}
+    pending_mappings:
+      "Ya": "Sudah"
+      "Tidak": "Belum"
+    verification_status: observed_with_pending_mapping
+    pending_decisions:
+      - "Makna pertanyaan sumber harus dikonfirmasi sebelum pemetaan Ya/Tidak."
+  "Bentuk feses":
+    observed_categories:
+      - "Cair"
+      - "Lembek"
+      - "Padat"
+    approved_categories: []
+    approved_mappings: {}
+    pending_mappings: {}
+    verification_status: observed_in_official_workbook
+    pending_decisions: []
+  "Status Diare":
+    observed_categories:
+      - "Diare"
+      - "Tidak Diare"
+    approved_categories:
+      - "Diare"
+      - "Tidak Diare"
+    approved_mappings: {}
+    step08_target_mapping:
+      "Diare": 1
+      "Tidak Diare": 0
+    pending_mappings: {}
+    verification_status: technical_target_mapping_approved
+    pending_decisions:
+      - "Definisi target sebagai diare akut dan kelengkapan label tetap perlu konfirmasi."

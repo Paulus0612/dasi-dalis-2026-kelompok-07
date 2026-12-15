@@ -1,0 +1,108 @@
+{
+  "report_version": "1.0.0",
+  "generated_at_utc": "2026-12-10T23:25:18.926068+00:00",
+  "export_classification": "candidate",
+  "candidate_only": true,
+  "schema_version": "1.2.0",
+  "quality_gate": "WARNING",
+  "source_sha256": "b54264fa1bcf66f56ff6c796bc07bb88a4b42037dab591ebc6276c67d3505c3d",
+  "row_count": 3,
+  "column_count": 26,
+  "candidate_export_eligible": true,
+  "final_export_eligible": false,
+  "retention": {
+    "numerator": 3,
+    "denominator": 3,
+    "percentage": 100.0,
+    "status": "computed"
+  },
+  "before_after_primary_metrics": {
+    "before": {
+      "row_count": 3,
+      "primary_column_count": 21,
+      "primary_missing": 2,
+      "primary_filled": 61,
+      "primary_completeness_percentage": 96.82539682539682,
+      "primary_complete_rows": 2
+    },
+    "after": {
+      "row_count": 3,
+      "primary_column_count": 21,
+      "primary_missing": 3,
+      "primary_filled": 60,
+      "primary_completeness_percentage": 95.23809523809523,
+      "primary_complete_rows": 1
+    }
+  },
+  "completeness_26_columns": {
+    "overall_missing": 8,
+    "overall_filled": 70,
+    "overall_total": 78,
+    "overall_completeness_percentage": 89.74358974358975,
+    "derived_missing": {
+      "tanggal_lengkap": 2,
+      "tahun": 2,
+      "bulan": 1,
+      "presisi_waktu": 0,
+      "status_diare": 0
+    }
+  },
+  "blocking_issue_summary": {
+    "count": 0,
+    "issue_types": []
+  },
+  "warning_issue_summary": {
+    "count": 2,
+    "issue_types": [
+      "geographic_reference_unavailable",
+      "upstream_warnings"
+    ]
+  },
+  "upstream_issue_summary": {
+    "fail_count": 0,
+    "warning_count": 5,
+    "issue_counts_by_type": {
+      "clinical_rule_pending": 2,
+      "geographic_reference_not_verified": 3
+    },
+    "issue_counts_by_source": {
+      "integrity_report": {
+        "geographic_reference_not_verified": 3
+      },
+      "outlier_issues": {
+        "clinical_rule_pending": 2
+      }
+    }
+  },
+  "round_trip": {
+    "csv_shape": true,
+    "csv_column_order": true,
+    "csv_dtypes": true,
+    "csv_missing_mask": true,
+    "csv_identifier_values": true,
+    "csv_row_order": true,
+    "csv_primary_values": true,
+    "csv_derived_values": true,
+    "csv_target_consistency": true,
+    "csv_temporal_consistency": true,
+    "xlsx_shape": true,
+    "xlsx_column_order": true,
+    "xlsx_dtypes": true,
+    "xlsx_missing_mask": true,
+    "xlsx_identifier_values": true,
+    "xlsx_row_order": true,
+    "xlsx_primary_values": true,
+    "xlsx_derived_values": true,
+    "xlsx_target_consistency": true,
+    "xlsx_temporal_consistency": true
+  },
+  "round_trip_by_format": {
+    "csv": true,
+    "xlsx": true
+  },
+  "artifact_sha256": {
+    "csv": "1b8040082637c5bb96fd1871aa9ee510452268b48c4307d23405e02ffd5b5215",
+    "xlsx": "98098d8993ef089e7930279c36f5e437a3216bd5e9d4ef466e287af750068640",
+    "audit": "be211c29b26b3b814d72575a4229f0bf154e679f027527cfda37b6ec41845dee"
+  }
+}

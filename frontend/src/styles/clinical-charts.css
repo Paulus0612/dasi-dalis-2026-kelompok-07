@@ -1,0 +1,45 @@
+/* Clinical visualizations remain isolated from Prediction. */
+.nexa-analytics .nexa-clinical-grid { align-items: start; }
+.nexa-analytics .nexa-clinical-grid > .panel { min-width: 0; }
+.nexa-analytics .nexa-clinical-chart { display: grid; gap: 10px; min-width: 0; }
+.nexa-analytics .nexa-clinical-axis-caption { margin: 0; font-size: 11px; color: var(--nexa-muted); }
+.nexa-analytics .nexa-clinical-scroll { min-width: 0; overflow-x: auto; padding: 18px 4px 6px; }
+.nexa-analytics .nexa-clinical-plot { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 7px; padding: 5px 0 26px; height: 260px; box-sizing: content-box; }
+.nexa-analytics .nexa-clinical-y { position: relative; color: var(--nexa-muted); font-size: 10px; }
+.nexa-analytics .nexa-clinical-y span { position: absolute; right: 0; transform: translateY(50%); white-space: nowrap; }
+.nexa-analytics .nexa-clinical-bars { position: relative; display: grid; border-bottom: 1px solid #cbd5d1; min-width: 0; }
+.nexa-analytics .nexa-clinical-gridline { position: absolute; left: 0; right: 0; border-top: 1px solid #e2e8e5; pointer-events: none; }
+.nexa-analytics .nexa-clinical-slot { position: relative; display: flex; align-items: flex-end; justify-content: center; min-width: 0; min-height: 0; padding-inline: 5px; }
+.nexa-analytics .nexa-clinical-pair { display: flex; align-items: stretch; gap: 3px; width: 100%; max-width: 96px; height: 100%; }
+.nexa-analytics .nexa-clinical-bar-area { display: flex; align-items: flex-end; flex: 1; min-width: 0; position: relative; border-radius: 4px; }
+.nexa-analytics .nexa-clinical-bar { position: relative; width: 100%; min-width: 0; border-radius: 4px 4px 0 0; }
+.nexa-analytics .nexa-clinical-bar.diarrhea { background: var(--nexa-diare); }
+.nexa-analytics .nexa-clinical-bar.non-diarrhea { background: var(--nexa-tidak-diare); }
+.nexa-analytics .nexa-clinical-bar span { position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%); color: var(--nexa-text); font-size: 9px; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nexa-analytics .nexa-clinical-no-value { font-size: 9px; color: var(--nexa-muted); align-self: flex-end; }
+.nexa-analytics .nexa-clinical-hidden { display: grid; place-items: center; height: 100%; width: 80%; color: var(--nexa-muted); border: 1px dashed #ccd8d2; border-radius: 4px; background: repeating-linear-gradient(135deg, #f1f4f3 0 6px, #e3e9e6 6px 9px); }
+.nexa-analytics .nexa-clinical-xlabel { position: absolute; top: calc(100% + 7px); left: 50%; transform: translateX(-50%); color: var(--nexa-muted); font-size: 11px; white-space: nowrap; }
+.nexa-analytics .nexa-clinical-bar-area:focus-visible, .nexa-analytics .nexa-clinical-scroll:focus-visible { outline: 2px solid var(--nexa-primary); outline-offset: 2px; }
+@container nexa-content (max-width: 900px) {
+  .nexa-analytics .nexa-clinical-grid > .panel { grid-column: 1 / -1; }
+}
+
+/* Compact matrix and horizontal box plot, scoped to clinical analytics. */
+.nexa-analytics .nexa-stool-heat-scroll, .nexa-analytics .nexa-clinical-box-scroll { min-width: 0; overflow-x: auto; }
+.nexa-analytics .nexa-stool-heat-table { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 4px; }
+.nexa-analytics .nexa-stool-heat-table th, .nexa-analytics .nexa-stool-heat-table td { height: auto; padding: 0; border: 0; text-transform: none; letter-spacing: 0; }
+.nexa-analytics .nexa-stool-heat-table th { font-size: 11px; line-height: 1.3; text-align: center; color: var(--nexa-muted); overflow-wrap: anywhere; }
+.nexa-analytics .nexa-stool-heat-table thead th { padding: 7px 2px; background: #f4f7f6; border-radius: 5px; }
+.nexa-analytics .nexa-stool-heat-table th:first-child { width: 108px; text-align: left; padding-left: 6px; }
+.nexa-analytics .nexa-stool-heat-cell { display: grid; place-items: center; width: 100%; min-height: 44px; padding: 5px 2px; border: 1px solid #e2e8e5; border-radius: 6px; background: #f6f8f7; color: var(--nexa-muted); line-height: 1.3; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.nexa-analytics .nexa-stool-heat-cell.suppressed { background: repeating-linear-gradient(135deg, #f1f4f3 0 6px, #e3e9e6 6px 9px); }
+.nexa-analytics .nexa-stool-heat-cell[aria-pressed='true'] { box-shadow: inset 0 0 0 2px var(--nexa-primary); }
+.nexa-analytics .nexa-stool-heat-legend { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--nexa-muted); font-size: 11px; }
+.nexa-analytics .nexa-stool-heat-legend i { width: min(120px, 40%); height: 9px; border-radius: 3px; background: linear-gradient(to right, #f6f8f7, #3e639b); }
+.nexa-analytics .nexa-temperature-box { width: 100%; min-width: 385px; display: block; }
+.nexa-analytics .nexa-temperature-box text { font-size: 11px; fill: var(--nexa-muted); font-family: inherit; }
+.nexa-analytics .nexa-advanced-gridline { stroke: #e2e8e5; stroke-width: 1; }
+.nexa-analytics .nexa-advanced-axis { stroke: #cbd5d1; stroke-width: 1; }
+.nexa-analytics .nexa-advanced-point { cursor: pointer; }
+.nexa-analytics .nexa-clinical-detail { min-height: 42px; margin: 0; padding: 9px 10px; border: 1px solid var(--nexa-border); border-radius: 7px; background: #f9fbfa; color: var(--nexa-muted); font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; }
+.nexa-analytics .nexa-stool-heat-cell:focus-visible, .nexa-analytics .nexa-stool-heat-scroll:focus-visible, .nexa-analytics .nexa-clinical-box-scroll:focus-visible, .nexa-analytics .nexa-advanced-point:focus-visible { outline: 2px solid var(--nexa-primary); outline-offset: 2px; }

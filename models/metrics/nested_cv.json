@@ -1,0 +1,518 @@
+{
+  "dataset_sha256": "e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0",
+  "outer_cv": {
+    "splitter": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "inner_cv": {
+    "splitter": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "scoring": [
+      "f1_diare",
+      "f1_macro",
+      "f1_tidak_diare",
+      "precision_diare",
+      "precision_tidak_diare",
+      "recall_diare",
+      "recall_tidak_diare",
+      "roc_auc_diare",
+      "roc_auc_tidak_diare"
+    ],
+    "refit": "f1_macro"
+  },
+  "metrics_by_model": {
+    "LogisticRegression": {
+      "f1_macro": {
+        "mean": 0.8197989291305866,
+        "std": 0.012687457726852185
+      },
+      "Tidak Diare": {
+        "recall": {
+          "mean": 0.9362903225806452,
+          "std": 0.04449391685204428
+        },
+        "precision": {
+          "mean": 0.5749388718698182,
+          "std": 0.019325743332189844
+        },
+        "f1": {
+          "mean": 0.711890577832394,
+          "std": 0.019991940531146758
+        },
+        "roc_auc": {
+          "mean": 0.9514006170877695,
+          "std": 0.009094907844182088
+        },
+        "pr_auc": {
+          "mean": 0.7278983103227027,
+          "std": 0.03609765878242868
+        }
+      },
+      "Diare": {
+        "recall": {
+          "mean": 0.8751198686371101,
+          "std": 0.011917003614741234
+        },
+        "precision": {
+          "mean": 0.9872093632174277,
+          "std": 0.00903540105500749
+        },
+        "f1": {
+          "mean": 0.9277072804287794,
+          "std": 0.0062746670075325495
+        },
+        "roc_auc": {
+          "mean": 0.9514006170877696,
+          "std": 0.0090949078441821
+        }
+      },
+      "outer_folds": [
+        {
+          "fold": 1,
+          "best_params": {
+            "classifier__alpha": 0.1
+          },
+          "metrics": {
+            "f1_macro": 0.832293080054274,
+            "Tidak Diare": {
+              "recall": 0.9032258064516129,
+              "precision": 0.6086956521739131,
+              "f1": 0.7272727272727273,
+              "roc_auc": 0.9542857142857143,
+              "pr_auc": 0.6752479850121627
+            },
+            "Diare": {
+              "recall": 0.8971428571428571,
+              "precision": 0.98125,
+              "f1": 0.9373134328358209,
+              "roc_auc": 0.9542857142857143
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "best_params": {
+            "classifier__alpha": 0.1
+          },
+          "metrics": {
+            "f1_macro": 0.8172949002217295,
+            "Tidak Diare": {
+              "recall": 0.9354838709677419,
+              "precision": 0.5686274509803921,
+              "f1": 0.7073170731707317,
+              "roc_auc": 0.9590783410138249,
+              "pr_auc": 0.7887619223752542
+            },
+            "Diare": {
+              "recall": 0.8742857142857143,
+              "precision": 0.9870967741935484,
+              "f1": 0.9272727272727272,
+              "roc_auc": 0.9590783410138249
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "best_params": {
+            "classifier__alpha": 1.0
+          },
+          "metrics": {
+            "f1_macro": 0.8264913758376973,
+            "Tidak Diare": {
+              "recall": 0.967741935483871,
+              "precision": 0.5769230769230769,
+              "f1": 0.7228915662650602,
+              "roc_auc": 0.9467281105990784,
+              "pr_auc": 0.7241203839714533
+            },
+            "Diare": {
+              "recall": 0.8742857142857143,
+              "precision": 0.9935064935064936,
+              "f1": 0.9300911854103343,
+              "roc_auc": 0.9467281105990785
+            }
+          }
+        },
+        {
+          "fold": 4,
+          "best_params": {
+            "classifier__alpha": 0.1
+          },
+          "metrics": {
+            "f1_macro": 0.8265993265993266,
+            "Tidak Diare": {
+              "recall": 1.0,
+              "precision": 0.5714285714285714,
+              "f1": 0.7272727272727273,
+              "roc_auc": 0.9608477011494253,
+              "pr_auc": 0.7283880165109606
+            },
+            "Diare": {
+              "recall": 0.8620689655172413,
+              "precision": 1.0,
+              "f1": 0.9259259259259259,
+              "roc_auc": 0.9608477011494254
+            }
+          }
+        },
+        {
+          "fold": 5,
+          "best_params": {
+            "classifier__alpha": 10.0
+          },
+          "metrics": {
+            "f1_macro": 0.7963159629399055,
+            "Tidak Diare": {
+              "recall": 0.875,
+              "precision": 0.5490196078431373,
+              "f1": 0.6746987951807228,
+              "roc_auc": 0.9360632183908046,
+              "pr_auc": 0.7229732437436824
+            },
+            "Diare": {
+              "recall": 0.867816091954023,
+              "precision": 0.9741935483870968,
+              "f1": 0.9179331306990881,
+              "roc_auc": 0.9360632183908046
+            }
+          }
+        }
+      ]
+    },
+    "RandomForestClassifier": {
+      "f1_macro": {
+        "mean": 0.8335231296977561,
+        "std": 0.02512091456880891
+      },
+      "Tidak Diare": {
+        "recall": {
+          "mean": 0.7903225806451613,
+          "std": 0.06975922989889874
+        },
+        "precision": {
+          "mean": 0.6673182957393483,
+          "std": 0.03528181190382681
+        },
+        "f1": {
+          "mean": 0.7223683358894627,
+          "std": 0.04256314187587393
+        },
+        "roc_auc": {
+          "mean": 0.9513843721860269,
+          "std": 0.008020790150039281
+        },
+        "pr_auc": {
+          "mean": 0.7466639507806401,
+          "std": 0.03769465309729193
+        }
+      },
+      "Diare": {
+        "recall": {
+          "mean": 0.928991789819376,
+          "std": 0.010528274663729692
+        },
+        "precision": {
+          "mean": 0.961061121941516,
+          "std": 0.012775790105789225
+        },
+        "f1": {
+          "mean": 0.9446779235060496,
+          "std": 0.008007956113715829
+        },
+        "roc_auc": {
+          "mean": 0.9513843721860267,
+          "std": 0.008020790150039318
+        }
+      },
+      "outer_folds": [
+        {
+          "fold": 1,
+          "best_params": {
+            "classifier__max_depth": 10,
+            "classifier__min_samples_leaf": 3,
+            "classifier__n_estimators": 200
+          },
+          "metrics": {
+            "f1_macro": 0.8723720622857378,
+            "Tidak Diare": {
+              "recall": 0.9032258064516129,
+              "precision": 0.7,
+              "f1": 0.7887323943661971,
+              "roc_auc": 0.9470967741935484,
+              "pr_auc": 0.7085346051073238
+            },
+            "Diare": {
+              "recall": 0.9314285714285714,
+              "precision": 0.9819277108433735,
+              "f1": 0.9560117302052786,
+              "roc_auc": 0.9470967741935483
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "best_params": {
+            "classifier__max_depth": null,
+            "classifier__min_samples_leaf": 3,
+            "classifier__n_estimators": 200
+          },
+          "metrics": {
+            "f1_macro": 0.837624802942722,
+            "Tidak Diare": {
+              "recall": 0.7741935483870968,
+              "precision": 0.6857142857142857,
+              "f1": 0.7272727272727273,
+              "roc_auc": 0.9491244239631336,
+              "pr_auc": 0.7587466939556687
+            },
+            "Diare": {
+              "recall": 0.9371428571428572,
+              "precision": 0.9590643274853801,
+              "f1": 0.9479768786127167,
+              "roc_auc": 0.9491244239631336
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "best_params": {
+            "classifier__max_depth": 10,
+            "classifier__min_samples_leaf": 3,
+            "classifier__n_estimators": 200
+          },
+          "metrics": {
+            "f1_macro": 0.8043038288381315,
+            "Tidak Diare": {
+              "recall": 0.7741935483870968,
+              "precision": 0.6,
+              "f1": 0.676056338028169,
+              "roc_auc": 0.943225806451613,
+              "pr_auc": 0.6968697865485945
+            },
+            "Diare": {
+              "recall": 0.9085714285714286,
+              "precision": 0.9578313253012049,
+              "f1": 0.9325513196480938,
+              "roc_auc": 0.9432258064516129
+            }
+          }
+        },
+        {
+          "fold": 4,
+          "best_params": {
+            "classifier__max_depth": 10,
+            "classifier__min_samples_leaf": 1,
+            "classifier__n_estimators": 200
+          },
+          "metrics": {
+            "f1_macro": 0.8451127819548871,
+            "Tidak Diare": {
+              "recall": 0.8125,
+              "precision": 0.6842105263157895,
+              "f1": 0.7428571428571429,
+              "roc_auc": 0.9665948275862069,
+              "pr_auc": 0.7932221850309126
+            },
+            "Diare": {
+              "recall": 0.9310344827586207,
+              "precision": 0.9642857142857143,
+              "f1": 0.9473684210526315,
+              "roc_auc": 0.9665948275862069
+            }
+          }
+        },
+        {
+          "fold": 5,
+          "best_params": {
+            "classifier__max_depth": null,
+            "classifier__min_samples_leaf": 1,
+            "classifier__n_estimators": 200
+          },
+          "metrics": {
+            "f1_macro": 0.8082021724673022,
+            "Tidak Diare": {
+              "recall": 0.6875,
+              "precision": 0.6666666666666666,
+              "f1": 0.676923076923077,
+              "roc_auc": 0.9508800287356323,
+              "pr_auc": 0.7759464832607004
+            },
+            "Diare": {
+              "recall": 0.9367816091954023,
+              "precision": 0.9421965317919075,
+              "f1": 0.9394812680115274,
+              "roc_auc": 0.9508800287356322
+            }
+          }
+        }
+      ]
+    },
+    "HistGradientBoostingClassifier": {
+      "f1_macro": {
+        "mean": 0.7987264004624628,
+        "std": 0.03681594733576202
+      },
+      "Tidak Diare": {
+        "recall": {
+          "mean": 0.623991935483871,
+          "std": 0.05653076248539391
+        },
+        "precision": {
+          "mean": 0.6960328863346105,
+          "std": 0.09509453220949106
+        },
+        "f1": {
+          "mean": 0.6559732428867533,
+          "std": 0.06296565286838246
+        },
+        "roc_auc": {
+          "mean": 0.9337010368663593,
+          "std": 0.011190444416906172
+        },
+        "pr_auc": {
+          "mean": 0.6545080874979263,
+          "std": 0.04418261286677304
+        }
+      },
+      "Diare": {
+        "recall": {
+          "mean": 0.9496354679802955,
+          "std": 0.01707084131604654
+        },
+        "precision": {
+          "mean": 0.9335987364683136,
+          "std": 0.009328781166828639
+        },
+        "f1": {
+          "mean": 0.9414795580381723,
+          "std": 0.010930389251346507
+        },
+        "roc_auc": {
+          "mean": 0.9337010368663595,
+          "std": 0.011190444416906142
+        }
+      },
+      "outer_folds": [
+        {
+          "fold": 1,
+          "best_params": {
+            "classifier__max_iter": 200,
+            "classifier__max_leaf_nodes": 31
+          },
+          "metrics": {
+            "f1_macro": 0.8032473734479465,
+            "Tidak Diare": {
+              "recall": 0.6774193548387096,
+              "precision": 0.65625,
+              "f1": 0.6666666666666666,
+              "roc_auc": 0.9288479262672811,
+              "pr_auc": 0.6509747462579829
+            },
+            "Diare": {
+              "recall": 0.9371428571428572,
+              "precision": 0.9425287356321839,
+              "f1": 0.9398280802292264,
+              "roc_auc": 0.9288479262672811
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "best_params": {
+            "classifier__max_iter": 100,
+            "classifier__max_leaf_nodes": 31
+          },
+          "metrics": {
+            "f1_macro": 0.7979543225444865,
+            "Tidak Diare": {
+              "recall": 0.6451612903225806,
+              "precision": 0.6666666666666666,
+              "f1": 0.6557377049180327,
+              "roc_auc": 0.9227649769585253,
+              "pr_auc": 0.6140088835293996
+            },
+            "Diare": {
+              "recall": 0.9428571428571428,
+              "precision": 0.9375,
+              "f1": 0.9401709401709402,
+              "roc_auc": 0.9227649769585253
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "best_params": {
+            "classifier__max_iter": 200,
+            "classifier__max_leaf_nodes": 15
+          },
+          "metrics": {
+            "f1_macro": 0.7391389051237094,
+            "Tidak Diare": {
+              "recall": 0.5161290322580645,
+              "precision": 0.5925925925925926,
+              "f1": 0.5517241379310345,
+              "roc_auc": 0.9262672811059907,
+              "pr_auc": 0.6047204317003116
+            },
+            "Diare": {
+              "recall": 0.9371428571428572,
+              "precision": 0.9162011173184358,
+              "f1": 0.9265536723163842,
+              "roc_auc": 0.9262672811059909
+            }
+          }
+        },
+        {
+          "fold": 4,
+          "best_params": {
+            "classifier__max_iter": 100,
+            "classifier__max_leaf_nodes": 31
+          },
+          "metrics": {
+            "f1_macro": 0.8553370786516854,
+            "Tidak Diare": {
+              "recall": 0.65625,
+              "precision": 0.875,
+              "f1": 0.75,
+              "roc_auc": 0.9542025862068966,
+              "pr_auc": 0.7261964107786484
+            },
+            "Diare": {
+              "recall": 0.9827586206896551,
+              "precision": 0.9395604395604396,
+              "f1": 0.9606741573033708,
+              "roc_auc": 0.9542025862068966
+            }
+          }
+        },
+        {
+          "fold": 5,
+          "best_params": {
+            "classifier__max_iter": 200,
+            "classifier__max_leaf_nodes": 31
+          },
+          "metrics": {
+            "f1_macro": 0.7979543225444865,
+            "Tidak Diare": {
+              "recall": 0.625,
+              "precision": 0.6896551724137931,
+              "f1": 0.6557377049180327,
+              "roc_auc": 0.9364224137931034,
+              "pr_auc": 0.6766399652232892
+            },
+            "Diare": {
+              "recall": 0.9482758620689655,
+              "precision": 0.9322033898305084,
+              "f1": 0.9401709401709402,
+              "roc_auc": 0.9364224137931034
+            }
+          }
+        }
+      ]
+    }
+  }
+}

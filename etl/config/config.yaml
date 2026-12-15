@@ -1,0 +1,50 @@
+
+project:
+  name: "Analisis Risiko Diare Balita"
+  version: "1.0.0"
+
+source:
+  input: "data/raw/dataset_diare_balita_FINAL_ID_ANK.xlsx"
+  format: "excel"
+  sheet_name: "Data Gabungan"
+
+reports:
+  json: "etl/reports/laporan_kualitas.json"
+  csv: "etl/reports/laporan_kualitas.csv"
+
+output:
+  processed: "data/processed/dataset_diare_balita_final_clean.csv"
+
+warehouse:
+  database: "data/warehouse.db"
+  tables:
+    - "Fact_ObservasiBalita"
+    - "Dim_Balita"
+    - "Dim_Wilayah"
+    - "Dim_Waktu"
+    - "Dim_FaktorKesehatan"
+  load_mode: "replace"
+
+validation:
+  required_columns:
+    - "ID BALITA"
+    - "Umur (bulan)"
+    - "Jenis Kelamin"
+    - "Kabupaten"
+    - "Kecamatan"
+    - "BB (kg)"
+    - "TB (cm)"
+    - "Jenis makanan dalam 24 jam terakhir"
+    - "Frekuensi makan dalam 24 jam terakhir"
+    - "Sumber Air"
+    - "Pengelolaan Air (Dimasak)"
+    - "Cuci tangan"
+    - "Imunisasi Rotavirus"
+    - "Frekuensi BAB 24 jam"
+    - "Bentuk feses"
+    - "Tgl Diagnosa"
+    - "TD"
+    - "RR"
+    - "Suhu"
+    - "SpO2"
+    - "Status Diare"

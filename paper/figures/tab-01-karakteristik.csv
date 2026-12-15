@@ -1,0 +1,20 @@
+jenis_baris,variabel,kategori,jumlah_observasi,penyebut_persentase,persentase,jumlah_missing_values,statistik,nilai_statistik,catatan,sha256_dataset_input,schema_version
+ringkasan,Jumlah observasi,Seluruh pencatatan,1030,1030.0,,,,,"Satu baris adalah satu observasi/pencatatan, bukan bukti individu unik.",e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+validasi_schema,Jumlah kolom aktual,CSV input dibanding schema canonical,21,,,,jumlah_kolom_canonical,26.0,Schema mismatch; kolom aktual dipakai tanpa mengubah preprocessing.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+distribusi_kategori,Status Diare,Diare,873,1030.0,84.75728155339806,0,,,Persentase menggunakan penyebut kategori valid pada variabel.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+distribusi_kategori,Status Diare,Tidak Diare,157,1030.0,15.242718446601941,0,,,Persentase menggunakan penyebut kategori valid pada variabel.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+distribusi_kategori,Jenis Kelamin,Laki-laki,567,1030.0,55.04854368932039,0,,,Persentase menggunakan penyebut kategori valid pada variabel.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+distribusi_kategori,Jenis Kelamin,Perempuan,463,1030.0,44.95145631067961,0,,,Persentase menggunakan penyebut kategori valid pada variabel.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+distribusi_kategori,Kabupaten,Tapanuli Utara,678,1004.0,67.52988047808765,26,,,Persentase menggunakan penyebut kategori valid pada variabel.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+distribusi_kategori,Kabupaten,Toba,326,1004.0,32.47011952191235,26,,,Persentase menggunakan penyebut kategori valid pada variabel.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+distribusi_kelompok_umur,Umur (bulan),Distribusi disembunyikan untuk privasi,,,,SUPPRESSED (privasi),,,Distribusi dan statistik umur disembunyikan karena terdapat nilai di bawah ambang; tidak ada jumlah turunan yang diterbitkan.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+statistik_numerik,Umur (bulan),Statistik disembunyikan untuk privasi,,,,SUPPRESSED (privasi),,,Tidak ada statistik turunan umur yang diterbitkan.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+missing_values,Umur (bulan),Missing,SUPPRESSED (privasi),,,SUPPRESSED (privasi),,,Jumlah missing disembunyikan bersama distribusi terkait.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+missing_values,Jenis Kelamin,Missing,0,,,0,,,Nilai missing ditampilkan hanya jika nol atau memenuhi ambang.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+missing_values,Kabupaten,Missing,26,,,26,,,Nilai missing ditampilkan hanya jika nol atau memenuhi ambang.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+missing_values,Status Diare,Missing,0,,,0,,,Nilai missing ditampilkan hanya jika nol atau memenuhi ambang.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+missing_values,Sumber Air,Missing,0,,,0,,,Nilai missing ditampilkan hanya jika nol atau memenuhi ambang.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+missing_values,Pengelolaan Air (Dimasak),Missing,0,,,0,,,Nilai missing ditampilkan hanya jika nol atau memenuhi ambang.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+missing_values,Cuci tangan,Missing,0,,,0,,,Nilai missing ditampilkan hanya jika nol atau memenuhi ambang.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+missing_values,Imunisasi Rotavirus,Missing,0,,,0,,,Nilai missing ditampilkan hanya jika nol atau memenuhi ambang.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0
+missing_values,Jenis makanan dalam 24 jam terakhir,Missing,0,,,0,,,Nilai missing ditampilkan hanya jika nol atau memenuhi ambang.,e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0,1.2.0

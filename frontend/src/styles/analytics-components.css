@@ -1,0 +1,202 @@
+/* Komponen analitik, tidak berlaku pada formulir atau evaluasi Prediction. */
+.nexa-analytics .global-filters.nexa-filter-bar {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.nexa-analytics .global-filters.nexa-data-filter-bar {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.nexa-analytics .nexa-filter-header {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.nexa-analytics .nexa-filter-header h2 {
+  margin: 0;
+  font-size: 14px;
+  color: var(--nexa-text);
+}
+
+.nexa-analytics .nexa-filter-header p,
+.nexa-analytics .nexa-filter-help {
+  margin: 4px 0 0;
+  color: var(--nexa-muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.nexa-analytics .nexa-filter-help { grid-column: 1 / -1; }
+
+.nexa-analytics .nexa-filter-reset {
+  flex-shrink: 0;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--nexa-border);
+  border-radius: 8px;
+  background: var(--nexa-card);
+  color: var(--nexa-primary);
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.nexa-analytics .nexa-filter-reset:hover:not(:disabled) { background: var(--nexa-primary-soft); }
+.nexa-analytics .nexa-filter-reset:disabled { opacity: .5; cursor: default; }
+.nexa-analytics .nexa-filter-reset:focus-visible,
+.nexa-analytics .nexa-chart-method summary:focus-visible {
+  outline: 2px solid var(--nexa-primary);
+  outline-offset: 3px;
+}
+
+.nexa-analytics .nexa-chart-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.nexa-analytics .nexa-chart-body { min-width: 0; }
+.nexa-analytics .nexa-chart-description,
+.nexa-analytics .nexa-chart-coverage,
+.nexa-analytics .nexa-chart-limitation,
+.nexa-analytics .nexa-chart-method p {
+  margin: 0;
+  color: var(--nexa-muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+.nexa-analytics .nexa-chart-description { margin-top: 5px; }
+.nexa-analytics .nexa-chart-insight {
+  padding: 12px 14px;
+  border: 1px solid var(--nexa-border);
+  border-radius: 8px;
+  background: #f7faf9;
+}
+.nexa-analytics .nexa-chart-insight h3 {
+  margin: 0 0 5px;
+  font-size: 13px;
+  color: var(--nexa-text);
+}
+.nexa-analytics .nexa-chart-insight p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #52635a;
+}
+.nexa-analytics .nexa-chart-method {
+  border-top: 1px solid var(--nexa-border);
+  padding-top: 10px;
+  color: var(--nexa-text);
+  font-size: 12px;
+}
+.nexa-analytics .nexa-chart-method summary { cursor: pointer; font-weight: 600; }
+.nexa-analytics .nexa-chart-method p { margin-top: 8px; }
+.nexa-analytics .nexa-chart-empty {
+  min-height: 160px;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  border: 1px dashed var(--nexa-border);
+  border-radius: 8px;
+  color: var(--nexa-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+@container nexa-content (max-width: 1050px) {
+  .nexa-analytics .global-filters.nexa-filter-bar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@container nexa-content (max-width: 650px) {
+  .nexa-analytics .global-filters.nexa-filter-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container nexa-content (max-width: 350px) {
+  .nexa-analytics .global-filters.nexa-filter-bar:not(.nexa-data-filter-bar) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@container nexa-content (max-width: 340px) {
+  .nexa-analytics .global-filters.nexa-data-filter-bar { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Pencarian wilayah adalah bagian dari filter analitik, bukan pencarian global. */
+.nexa-analytics .nexa-filter-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex: 1 1 360px;
+  max-width: 450px;
+  min-width: 0;
+}
+
+.nexa-analytics .nexa-filter-header > div:first-child {
+  min-width: 0;
+}
+
+.nexa-analytics .nexa-filter-search {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0 10px;
+  gap: 8px;
+  border: 1px solid var(--nexa-border);
+  border-radius: 8px;
+  background: #f9fbfa;
+  color: var(--nexa-muted);
+}
+
+.nexa-analytics .nexa-filter-search svg {
+  flex: 0 0 auto;
+}
+
+.nexa-analytics .nexa-filter-search input {
+  flex: 1 1 auto;
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: var(--nexa-text);
+  font-size: 12px;
+  outline: none;
+}
+
+.nexa-analytics .nexa-filter-search input::placeholder {
+  color: var(--nexa-muted);
+}
+
+.nexa-analytics .nexa-filter-search:focus-within {
+  outline: 2px solid var(--nexa-primary);
+  outline-offset: 2px;
+}
+
+.nexa-analytics .nexa-filter-actions .nexa-filter-reset {
+  min-height: 40px;
+}
+
+@container nexa-content (max-width: 700px) {
+  .nexa-analytics .nexa-filter-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .nexa-analytics .nexa-filter-actions {
+    flex: 0 1 auto;
+    max-width: none;
+    width: 100%;
+  }
+}
+
+@container nexa-content (max-width: 400px) {
+  .nexa-analytics .nexa-filter-actions {
+    flex-wrap: wrap;
+  }
+  .nexa-analytics .nexa-filter-search {
+    flex-basis: 100%;
+  }
+}

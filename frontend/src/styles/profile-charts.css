@@ -1,0 +1,60 @@
+/* Shared analytics styles for Analysis 02-04; no global or Prediction rules. */
+.nexa-analytics .nexa-profile-grid { align-items: start; }
+.nexa-analytics .nexa-profile-grid > .nexa-profile-age { grid-column: 1 / -1; }
+.nexa-analytics .nexa-age-chart, .nexa-analytics .nexa-group-chart { display: grid; gap: 12px; min-width: 0; }
+.nexa-analytics .nexa-age-heading,
+.nexa-analytics .nexa-age-row,
+.nexa-analytics .nexa-age-axis {
+  display: grid;
+  grid-template-columns: minmax(112px, 22%) minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0;
+}
+.nexa-analytics .nexa-age-heading { font-size: 12px; color: var(--nexa-muted); font-weight: 650; }
+.nexa-analytics .nexa-age-heading > :nth-child(2) { justify-self: end; padding-right: 8px; }
+.nexa-analytics .nexa-age-heading > :nth-child(3) { padding-left: 8px; }
+.nexa-analytics .nexa-age-name { display: grid; gap: 2px; padding-right: 10px; overflow-wrap: anywhere; }
+.nexa-analytics .nexa-age-name strong, .nexa-analytics .nexa-group-heading strong { font-size: 12px; color: var(--nexa-text); font-weight: 650; }
+.nexa-analytics .nexa-age-name small, .nexa-analytics .nexa-group-heading small,
+.nexa-analytics .nexa-group-excluded { color: var(--nexa-muted); font-size: 11px; }
+.nexa-analytics .nexa-age-half { display: grid; gap: 4px; min-width: 0; }
+.nexa-analytics .nexa-age-half.non-diarrhea { border-right: 1px solid #c9d7d1; }
+.nexa-analytics .nexa-age-half strong { font-size: 11px; font-variant-numeric: tabular-nums; color: var(--nexa-text); padding: 0 5px; }
+.nexa-analytics .nexa-age-half.non-diarrhea strong { text-align: right; }
+.nexa-analytics .nexa-group-track {
+  height: 20px; background: #edf2ef; display: flex; overflow: hidden;
+  min-width: 0; border-radius: 4px;
+}
+.nexa-analytics .nexa-age-half.non-diarrhea .nexa-group-track { justify-content: flex-end; border-radius: 4px 0 0 4px; }
+.nexa-analytics .nexa-age-half.diarrhea .nexa-group-track { border-radius: 0 4px 4px 0; }
+.nexa-analytics .nexa-group-fill { flex: 0 0 auto; height: 100%; min-width: 0; }
+.nexa-analytics .nexa-group-fill.diarrhea, .nexa-analytics .nexa-group-dot.diarrhea { background: var(--nexa-diare); }
+.nexa-analytics .nexa-group-fill.non-diarrhea, .nexa-analytics .nexa-group-dot.non-diarrhea { background: var(--nexa-tidak-diare); }
+.nexa-analytics .nexa-group-dot { width: 9px; height: 9px; flex: 0 0 9px; border-radius: 3px; }
+.nexa-analytics .nexa-group-label { display: inline-flex; align-items: center; gap: 5px; min-width: 0; }
+.nexa-analytics .nexa-age-axis, .nexa-analytics .nexa-group-axis { color: var(--nexa-muted); font-size: 10px; font-variant-numeric: tabular-nums; }
+.nexa-analytics .nexa-age-axis > :nth-child(2) { display: flex; justify-content: space-between; }
+.nexa-analytics .nexa-age-axis b { font-weight: 500; transform: translateX(50%); }
+.nexa-analytics .nexa-age-axis > :last-child { text-align: right; }
+.nexa-analytics .nexa-group-axis-title { margin: 0; text-align: center; font-size: 11px; color: var(--nexa-muted); }
+.nexa-analytics .nexa-group-legend, .nexa-analytics .nexa-group-values { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 11px; color: var(--nexa-muted); }
+.nexa-analytics .nexa-group-row { display: grid; gap: 7px; }
+.nexa-analytics .nexa-group-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.nexa-analytics .nexa-group-heading strong { overflow-wrap: anywhere; }
+.nexa-analytics .nexa-group-heading small { flex-shrink: 0; font-variant-numeric: tabular-nums; }
+.nexa-analytics .nexa-group-track.stacked { height: 24px; }
+.nexa-analytics .nexa-group-na { padding: 0 6px; align-self: center; font-size: 10px; color: var(--nexa-muted); }
+.nexa-analytics .nexa-group-axis { position: relative; height: 15px; margin-top: 2px; }
+.nexa-analytics .nexa-group-axis span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.nexa-analytics .nexa-group-axis span:first-child { transform: none; }
+.nexa-analytics .nexa-group-axis span:last-child { transform: translateX(-100%); }
+@container nexa-content (max-width: 700px) {
+  .nexa-analytics .nexa-profile-grid > .panel { grid-column: 1 / -1; }
+}
+@container nexa-content (max-width: 420px) {
+  .nexa-analytics .nexa-age-heading, .nexa-analytics .nexa-age-row, .nexa-analytics .nexa-age-axis { grid-template-columns: minmax(78px, 34%) minmax(0, 1fr) minmax(0, 1fr); }
+  .nexa-analytics .nexa-age-heading, .nexa-analytics .nexa-age-name strong { font-size: 10px; }
+  .nexa-analytics .nexa-age-heading .nexa-group-label { flex-wrap: wrap; gap: 3px; }
+  .nexa-analytics .nexa-age-name { padding-right: 6px; }
+  .nexa-analytics .nexa-group-values { gap: 5px 9px; }
+}

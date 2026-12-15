@@ -1,0 +1,14 @@
+/* Dashboard time series; no rules apply to Prediction. */
+.nexa-analytics .nexa-overview-grid { align-items: start; }
+.nexa-analytics .nexa-diagnosis-chart { display: grid; gap: 9px; min-width: 0; }
+.nexa-analytics .nexa-diagnosis-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; align-items: center; color: var(--nexa-muted); font-size: 12px; }
+.nexa-analytics .nexa-diagnosis-header > span { font-weight: 600; }
+.nexa-analytics .nexa-diagnosis-axis-caption { margin: 0; font-size: 11px; color: var(--nexa-muted); }
+.nexa-analytics .nexa-diagnosis-scroll { min-width: 0; overflow-x: auto; }
+.nexa-analytics .nexa-diagnosis-scroll svg { width: 100%; display: block; }
+.nexa-analytics .nexa-diagnosis-scroll text { fill: var(--nexa-muted); font-family: inherit; font-size: 10px; }
+.nexa-analytics .nexa-diagnosis-gridline { stroke: #e2e8e5; stroke-width: 1; }
+.nexa-analytics .nexa-diagnosis-gap { font-size: 11px; }
+.nexa-analytics .nexa-diagnosis-point { cursor: pointer; }
+.nexa-analytics .nexa-diagnosis-point:focus-visible, .nexa-analytics .nexa-diagnosis-scroll:focus-visible { outline: 2px solid var(--nexa-primary); outline-offset: 2px; }
+.nexa-analytics .nexa-diagnosis-detail { min-height: 39px; margin: 0; padding: 9px 10px; border: 1px solid var(--nexa-border); border-radius: 7px; background: #f9fbfa; color: var(--nexa-muted); font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; }

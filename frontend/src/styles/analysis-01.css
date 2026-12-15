@@ -1,0 +1,98 @@
+/* Analisis 01: grafik jumlah observasi, hanya untuk halaman analitik. */
+.nexa-analytics .nexa-status-distribution {
+  min-height: 0;
+}
+
+.nexa-analytics .nexa-status-bars {
+  display: grid;
+  gap: 16px;
+  padding: 8px 0 0;
+  min-width: 0;
+}
+
+.nexa-analytics .nexa-status-row {
+  display: grid;
+  gap: 8px;
+}
+
+.nexa-analytics .nexa-status-label,
+.nexa-analytics .nexa-status-name,
+.nexa-analytics .nexa-status-value {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.nexa-analytics .nexa-status-label {
+  justify-content: space-between;
+  color: var(--nexa-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.nexa-analytics .nexa-status-value {
+  justify-content: flex-end;
+  font-variant-numeric: tabular-nums;
+  color: var(--nexa-muted);
+}
+
+.nexa-analytics .nexa-status-value strong {
+  font-size: 16px;
+  color: var(--nexa-text);
+}
+
+.nexa-analytics .nexa-status-swatch {
+  width: 9px;
+  height: 9px;
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.nexa-analytics .nexa-status-track {
+  height: 25px;
+  overflow: hidden;
+  background: #eff3f1;
+  border-radius: 5px;
+}
+
+.nexa-analytics .nexa-status-fill {
+  height: 100%;
+  border-radius: 5px;
+}
+
+.nexa-analytics .nexa-status-swatch.diarrhea,
+.nexa-analytics .nexa-status-fill.diarrhea { background: var(--nexa-diare); }
+.nexa-analytics .nexa-status-swatch.non-diarrhea,
+.nexa-analytics .nexa-status-fill.non-diarrhea { background: var(--nexa-tidak-diare); }
+
+.nexa-analytics .nexa-status-axis {
+  position: relative;
+  min-height: 22px;
+  border-top: 1px solid var(--nexa-border);
+  color: var(--nexa-muted);
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.nexa-analytics .nexa-status-axis > span {
+  position: absolute;
+  top: 6px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.nexa-analytics .nexa-status-axis > span:first-child { transform: none; }
+.nexa-analytics .nexa-status-axis > span:last-child { transform: translateX(-100%); }
+
+.nexa-analytics .nexa-status-axis-title {
+  margin: -9px 0 0;
+  text-align: center;
+  color: var(--nexa-muted);
+  font-size: 11px;
+}
+
+@container nexa-content (max-width: 400px) {
+  .nexa-analytics .nexa-status-track { height: 21px; }
+  .nexa-analytics .nexa-status-value strong { font-size: 14px; }
+}

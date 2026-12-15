@@ -1,0 +1,37 @@
+{
+  "best_model_name": "RandomForestClassifier",
+  "metrics_per_class": {
+    "Diare": {
+      "recall": 0.9232531500572738,
+      "precision": 0.9595238095238096,
+      "f1": 0.9410391126678342,
+      "roc_auc": 0.9538672561852022,
+      "average_precision": 0.9918262370935244
+    },
+    "Tidak Diare": {
+      "recall": 0.7834394904458599,
+      "precision": 0.6473684210526316,
+      "f1": 0.7089337175792507,
+      "roc_auc": 0.9538672561852022,
+      "average_precision": 0.7337469317610994
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Diare",
+      "Tidak Diare"
+    ],
+    "matrix": [
+      [
+        806,
+        67
+      ],
+      [
+        34,
+        123
+      ]
+    ]
+  },
+  "threshold": 0.5,
+  "dataset_sha256": "e96ed5b9607bffd643df66753b32575a4073c137430b5d2da4fde82c7f954df0"
+}

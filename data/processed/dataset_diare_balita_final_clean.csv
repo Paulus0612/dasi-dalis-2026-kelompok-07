@@ -1,0 +1,1031 @@
+﻿ID BALITA,Umur (bulan),Jenis Kelamin,Kabupaten,Kecamatan,BB (kg),TB (cm),Jenis makanan dalam 24 jam terakhir,Frekuensi makan dalam 24 jam terakhir,Sumber Air,Pengelolaan Air (Dimasak),Cuci tangan,Imunisasi Rotavirus,Frekuensi BAB 24 jam,Bentuk feses,Tgl Diagnosa,TD,RR,Suhu,SpO2,Status Diare
+ANK0001,3,Laki-laki,Tapanuli Utara,Parmonangan,5.0,50.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,9,Cair,21/09/2025,80/60,30,38.2,95,Diare
+ANK0002,4,Laki-laki,Tapanuli Utara,Pangaribuan,5.3,60.0,ASI,5,Air Sumur,Ya,Tidak,Sudah,4,Cair,03/09/2025,90/70,26,39.8,99,Diare
+ANK0003,8,Laki-laki,Tapanuli Utara,Pagaran,7.6,73.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,5,Cair,11/11/2025,100/70,24,37,99,Diare
+ANK0004,11,Laki-laki,Tapanuli Utara,Pangaribuan,7.2,68.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Sudah,5,Cair,12/11/2025,90/60,32,37,99,Diare
+ANK0005,6,Perempuan,Tapanuli Utara,Tarutung,6.1,68.0,Susu formula + MPASI,3,Air PDAM,Ya,Tidak,Sudah,9,Lembek,14/03/2025,100/70,24,37,99,Diare
+ANK0006,16,Perempuan,Tapanuli Utara,Pangaribuan,9.1,76.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,8,Lembek,18/10/2025,100/70,22,36.6,99,Diare
+ANK0007,18,Laki-laki,Tapanuli Utara,Tarutung,6.1,64.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,4,Cair,11/10/2025,90/70,24,41.8,100,Diare
+ANK0008,18,Laki-laki,Tapanuli Utara,Sipahutar,10.0,84.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Tidak,Belum,4,Cair,19/09/2025,90/60,24,41,99,Diare
+ANK0009,16,Perempuan,Tapanuli Utara,Parmonangan,6.7,71.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,5,Lembek,04/06/2025,100/70,22,36,99,Diare
+ANK0010,24,Laki-laki,Tapanuli Utara,Sipoholon,14.0,97.0,Susu formula + MPASI,4,Air Sumur,Ya,Tidak,Sudah,8,Cair,21/09/2025,80/70,22,38.9,100,Diare
+ANK0011,24,Perempuan,Tapanuli Utara,Pagaran,10.0,83.0,Susu formula + MPASI,6,Air kemasan,Ya,Ya,Sudah,9,Cair,07/05/2025,100/70,24,36.8,99,Diare
+ANK0012,23,Perempuan,Tapanuli Utara,Pahae Jae,9.8,78.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,5,Cair,22/04/2025,100/70,22,36.8,99,Diare
+ANK0013,25,Perempuan,Tapanuli Utara,Tarutung,11.5,84.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,8,Cair,19/06/2025,100/60,32,38.5,99,Diare
+ANK0014,28,Laki-laki,Tapanuli Utara,Siatas Barita,10.0,81.0,ASI,3,Air kemasan,Ya,Ya,Belum,10,Lembek,19/06/2025,100/60,28,38.5,99,Diare
+ANK0015,40,Perempuan,Tapanuli Utara,Sipoholon,12.0,88.0,ASI,4,Air kemasan,Ya,Ya,Sudah,10,Cair,14/08/2025,80/70,26,39.8,96,Diare
+ANK0016,46,Perempuan,Tapanuli Utara,Siatas Barita,14.0,103.0,Susu formula + MPASI,6,Air PDAM,Ya,Tidak,Sudah,9,Cair,11/08/2025,80/70,22,38.2,99,Diare
+ANK0017,52,Perempuan,Tapanuli Utara,Tarutung,13.0,105.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,6,Cair,06/10/2025,80/60,21,38.9,100,Diare
+ANK0018,14,Perempuan,Tapanuli Utara,Pahae Julu,10.0,83.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Belum,5,Cair,08/11/2025,90/60,28,37,99,Diare
+ANK0019,60,Laki-laki,Tapanuli Utara,Sipoholon,7.2,76.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,10,Cair,17/09/2025,110/80,22,37,99,Diare
+ANK0020,2,Laki-laki,Tapanuli Utara,Siborongborong,5.3,60.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,4,Cair,01/12/2025,100/60,52,37,99,Diare
+ANK0021,1,Perempuan,Tapanuli Utara,Sipahutar,4.3,51.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,7,Lembek,12/09/2025,100/70,22,36.6,99,Diare
+ANK0022,5,Laki-laki,Tapanuli Utara,Tarutung,6.1,63.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Sudah,6,Cair,26/11/2025,100/70,28,37,99,Diare
+ANK0023,6,Perempuan,Tapanuli Utara,Siborongborong,7.4,75.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Sudah,8,Cair,19/11/2025,100/60,36,37,99,Diare
+ANK0024,4,Perempuan,Tapanuli Utara,Sipahutar,6.4,62.0,Susu formula + MPASI,3,Air PDAM,Ya,Tidak,Sudah,10,Lembek,16/09/2025,100/60,52,37,99,Diare
+ANK0025,6,Perempuan,Tapanuli Utara,Siborongborong,7.2,73.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,9,Lembek,12/11/2025,100/60,40,37,99,Diare
+ANK0026,6,Perempuan,Tapanuli Utara,Siborongborong,8.1,78.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,8,Cair,27/11/2025,100/60,48,37,99,Diare
+ANK0027,7,Perempuan,Tapanuli Utara,Pahae Julu,6.8,69.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Sudah,7,Lembek,04/12/2025,90/60,48,37,99,Diare
+ANK0028,4,Laki-laki,Tapanuli Utara,Siatas Barita,6.0,67.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,8,Cair,29/09/2025,80/70,22,39.8,100,Diare
+ANK0029,5,Laki-laki,Tapanuli Utara,Tarutung,6.8,72.0,Susu formula + MPASI,5,Air Sumur,Ya,Tidak,Sudah,10,Cair,27/10/2025,100/60,48,37.6,99,Diare
+ANK0030,3,Laki-laki,Tapanuli Utara,Tarutung,6.5,66.0,Susu formula + MPASI,4,Air Sumur,Ya,Tidak,Sudah,8,Cair,21/07/2025,100/70,22,36.9,99,Diare
+ANK0031,3,Laki-laki,Tapanuli Utara,Tarutung,6.0,65.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,9,Cair,22/07/2025,100/60,24,37,98,Diare
+ANK0032,4,Laki-laki,Tapanuli Utara,Siborongborong,7.0,62.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Belum,4,Cair,15/08/2025,100/60,36,37,99,Diare
+ANK0033,6,Laki-laki,Tapanuli Utara,Tarutung,7.5,72.0,ASI,5,Air kemasan,Ya,Ya,Belum,10,Lembek,16/10/2025,100/70,22,37,99,Diare
+ANK0034,8,Perempuan,Tapanuli Utara,Adian Koting,7.2,75.0,ASI,4,Air kemasan,Ya,Ya,Sudah,4,Cair,31/12/2025,90/70,24,39.8,100,Diare
+ANK0035,6,Laki-laki,Tapanuli Utara,Garoga,8.0,77.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,10,Lembek,27/10/2025,90/60,40,37,99,Diare
+ANK0036,3,Laki-laki,Tapanuli Utara,Tarutung,6.7,71.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Belum,7,Cair,04/07/2025,90/60,22,36.9,99,Diare
+ANK0037,7,Laki-laki,Tapanuli Utara,Siborongborong,7.0,73.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,7,Lembek,29/10/2025,100/70,24,37,99,Diare
+ANK0038,7,Laki-laki,Tapanuli Utara,Pahae Julu,5.7,63.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,5,Cair,06/10/2025,100/70,48,37,99,Diare
+ANK0039,7,Laki-laki,Tapanuli Utara,Pahae Julu,5.7,58.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Sudah,6,Cair,06/10/2025,100/70,48,37,99,Diare
+ANK0040,6,Laki-laki,Tapanuli Utara,Tarutung,7.0,70.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Ya,Sudah,9,Cair,23/09/2025,100/70,24,37,99,Diare
+ANK0041,2,Laki-laki,Tapanuli Utara,Tarutung,5.0,60.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,9,Cair,22/05/2025,90/60,22,36.9,99,Diare
+ANK0042,7,Laki-laki,Tapanuli Utara,Muara,7.0,40.0,Susu formula + MPASI,4,Air kemasan,Tidak,Ya,Sudah,8,Cair,23/09/2025,110/80,36,40.1,99,Diare
+ANK0043,10,Perempuan,Tapanuli Utara,Pagaran,7.0,66.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,8,Lembek,18/12/2025,100/60,32,37,99,Diare
+ANK0044,10,Perempuan,Tapanuli Utara,Pagaran,6.2,63.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,5,Cair,10/12/2025,100/70,24,37.9,99,Diare
+ANK0045,3,Laki-laki,Tapanuli Utara,Tarutung,6.1,64.0,ASI,5,Air kemasan,Ya,Ya,Sudah,7,Cair,28/05/2025,100/60,48,38.6,99,Diare
+ANK0046,8,Laki-laki,Tapanuli Utara,Tarutung,9.4,69.0,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Sudah,9,Cair,28/10/2025,100/60,24,37,98,Diare
+ANK0047,8,Laki-laki,Tapanuli Utara,Tarutung,8.9,70.0,Susu formula + MPASI,3,Air Sumur,Tidak,Ya,Sudah,10,Cair,14/10/2025,100/60,24,37,98,Diare
+ANK0048,2,Laki-laki,Tapanuli Utara,Pahae Jae,4.4,58.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Sudah,5,Cair,22/03/2025,100/60,52,37,98,Diare
+ANK0049,7,Laki-laki,Tapanuli Utara,Pangaribuan,6.9,63.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Tidak,Sudah,10,Cair,08/08/2025,100/70,22,36.9,99,Diare
+ANK0050,11,Perempuan,Tapanuli Utara,Tarutung,10.0,82.0,Susu formula + MPASI,5,Air PDAM,Ya,Ya,Sudah,7,Cair,08/12/2025,100/60,48,37.2,99,Diare
+ANK0051,9,Perempuan,Tapanuli Utara,Tarutung,9.0,85.0,ASI,4,Air Sumur,Ya,Ya,Sudah,4,Lembek,15/10/2025,100/70,48,37,99,Diare
+ANK0052,11,Laki-laki,Tapanuli Utara,Adian Koting,9.0,79.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,8,Lembek,29/12/2025,100/60,28,37,99,Diare
+ANK0053,9,Perempuan,Tapanuli Utara,Adian Koting,8.7,56.0,Susu formula + MPASI,6,Air kemasan,Ya,Ya,Belum,5,Cair,13/09/2025,100/60,40,36.8,98,Diare
+ANK0054,3,Perempuan,Tapanuli Utara,Adian Koting,8.7,83.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Tidak,Sudah,7,Cair,15/03/2025,100/60,40,36.8,98,Diare
+ANK0055,8,Laki-laki,Tapanuli Utara,Sipoholon,7.2,70.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Sudah,5,Cair,01/08/2025,90/60,22,36.9,99,Diare
+ANK0056,9,Laki-laki,Tapanuli Utara,Pahae Jae,7.2,82.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Sudah,5,Lembek,21/09/2025,100/60,32,37,99,Diare
+ANK0057,9,Laki-laki,Tapanuli Utara,Pahae Jae,7.2,88.0,ASI + MPASI,5,Air kemasan,Ya,Ya,Sudah,9,Cair,22/09/2025,100/60,32,37,99,Diare
+ANK0058,4,Laki-laki,Tapanuli Utara,Pagaran,6.0,62.0,Susu formula + MPASI,6,Air kemasan,Tidak,Ya,Sudah,9,Cair,26/04/2025,100/70,32,37,99,Diare
+ANK0059,6,Laki-laki,Tapanuli Utara,Sipahutar,8.5,67.0,ASI,4,Air Sumur,Ya,Ya,Belum,6,Cair,29/06/2025,100/60,24,37,98,Diare
+ANK0060,7,Laki-laki,Tapanuli Utara,Sipahutar,7.0,73.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Belum,5,Cair,01/07/2025,110/70,22,36,99,Diare
+ANK0061,7,Laki-laki,Tapanuli Utara,Sipahutar,7.0,73.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,4,Lembek,07/07/2025,90/60,22,37,99,Diare
+ANK0062,5,Laki-laki,Tapanuli Utara,Siborongborong,4.4,62.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,10,Cair,06/05/2025,100/70,22,36.9,99,Diare
+ANK0063,8,Perempuan,Tapanuli Utara,Pahae Julu,8.4,65.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,9,Cair,15/08/2025,100/70,22,36.9,99,Diare
+ANK0064,8,Perempuan,Tapanuli Utara,Pahae Julu,8.2,70.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Sudah,9,Cair,11/08/2025,100/60,28,37,99,Diare
+ANK0065,11,Laki-laki,Tapanuli Utara,Tarutung,8.0,77.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Sudah,4,Lembek,20/10/2025,110/70,48,37,98,Diare
+ANK0066,8,Laki-laki,Tapanuli Utara,Tarutung,8.4,67.0,ASI + MPASI,5,Air PDAM,Ya,Ya,Sudah,8,Cair,04/07/2025,100/60,24,37,98,Diare
+ANK0067,6,Laki-laki,Tapanuli Utara,Tarutung,10.3,84.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,8,Cair,23/05/2025,100/60,24,37,99,Diare
+ANK0068,2,Laki-laki,Tapanuli Utara,Tarutung,6.0,64.0,Susu formula + MPASI,3,Air Sumur,Ya,Tidak,Belum,9,Cair,16/01/2025,100/70,22,37,99,Diare
+ANK0069,5,Laki-laki,Tapanuli Utara,Tarutung,8.1,74.0,ASI + MPASI,5,Air Sumur,Ya,Tidak,Belum,9,Cair,09/04/2025,100/60,27,37.4,98,Diare
+ANK0070,9,Laki-laki,Tapanuli Utara,Tarutung,9.1,78.0,ASI + MPASI,5,Air kemasan,Ya,Ya,Sudah,10,Cair,14/07/2025,100/60,24,36.8,99,Diare
+ANK0071,3,Laki-laki,Tapanuli Utara,Tarutung,7.0,76.0,Nasi/bubur + lauk,5,Air kemasan,Tidak,Ya,Sudah,4,Cair,18/01/2025,100/70,24,37,99,Diare
+ANK0072,9,Laki-laki,Tapanuli Utara,Tarutung,9.0,83.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Belum,7,Cair,07/07/2025,100/60,32,37,98,Diare
+ANK0073,8,Perempuan,Tapanuli Utara,Tarutung,6.0,65.0,Susu formula + MPASI,3,Air kemasan,Tidak,Ya,Sudah,7,Cair,04/06/2025,100/70,22,36,99,Diare
+ANK0074,8,Perempuan,Tapanuli Utara,Tarutung,11.0,85.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,9,Cair,11/06/2025,100/60,24,37,99,Diare
+ANK0075,14,Perempuan,Tapanuli Utara,Tarutung,9.5,83.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Belum,8,Lembek,15/12/2025,90/60,24,37,98,Diare
+ANK0076,12,Laki-laki,Tapanuli Utara,Tarutung,9.0,81.0,Nasi/bubur + lauk,3,Air kemasan,Tidak,Ya,Sudah,8,Cair,30/10/2025,100/70,32,37,99,Diare
+ANK0077,11,Laki-laki,Tapanuli Utara,Tarutung,9.9,81.0,Susu formula + MPASI,5,Air Sumur,Tidak,Ya,Belum,10,Cair,17/09/2025,100/60,32,38.9,99,Diare
+ANK0078,10,Perempuan,Tapanuli Utara,Sipoholon,8.1,74.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,10,Cair,27/08/2025,100/60,27,37.4,98,Diare
+ANK0079,12,Laki-laki,Tapanuli Utara,Tarutung,4.6,58.0,ASI + MPASI,5,Air Sumur,Tidak,Ya,Sudah,5,Cair,07/10/2025,100/60,24,36.8,99,Diare
+ANK0080,11,Perempuan,Tapanuli Utara,Pahae Jae,8.1,74.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Sudah,10,Cair,30/08/2025,100/60,27,37.4,98,Diare
+ANK0081,13,Perempuan,Tapanuli Utara,Tarutung,9.1,78.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,8,Cair,30/10/2025,100/70,26,36.8,99,Diare
+ANK0082,12,Laki-laki,Tapanuli Utara,Tarutung,7.9,73.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Tidak,Sudah,8,Lembek,06/09/2025,90/60,22,36.6,99,Diare
+ANK0083,4,Perempuan,Tapanuli Utara,Tarutung,8.1,74.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,7,Lembek,20/01/2025,100/60,27,37.4,98,Diare
+ANK0084,9,Laki-laki,Tapanuli Utara,Tarutung,8.4,75.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,4,Cair,06/05/2025,90/60,28,37,99,Diare
+ANK0085,6,Perempuan,Tapanuli Utara,Tarutung,10.0,80.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,10,Cair,20/02/2025,100/60,32,37,99,Diare
+ANK0086,5,Perempuan,Tapanuli Utara,Tarutung,5.4,62.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,5,Lembek,15/01/2025,100/60,28,37,99,Diare
+ANK0087,13,Laki-laki,Tapanuli Utara,Tarutung,7.0,69.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Belum,5,Cair,03/09/2025,100/70,24,36.8,99,Diare
+ANK0088,7,Laki-laki,Tapanuli Utara,Tarutung,7.0,69.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Belum,4,Cair,11/03/2025,100/70,24,36.8,99,Diare
+ANK0089,12,Laki-laki,Tapanuli Utara,Tarutung,7.0,69.0,ASI,3,Air PDAM,Tidak,Ya,Sudah,10,Lembek,27/08/2025,100/70,24,36.8,99,Diare
+ANK0090,7,Perempuan,Tapanuli Utara,Tarutung,13.0,100.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,10,Cair,26/03/2025,100/70,22,39.6,97,Diare
+ANK0091,12,Perempuan,Tapanuli Utara,Tarutung,11.0,88.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Tidak,Belum,5,Cair,22/07/2025,100/60,32,36.8,99,Diare
+ANK0092,14,Perempuan,Tapanuli Utara,Tarutung,11.0,86.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,8,Cair,09/09/2025,100/60,32,36.8,99,Diare
+ANK0093,14,Laki-laki,Tapanuli Utara,Tarutung,8.6,76.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,6,Lembek,09/09/2025,100/60,28,37,99,Diare
+ANK0094,7,Laki-laki,Tapanuli Utara,Tarutung,8.6,76.0,ASI + MPASI,4,Air PDAM,Tidak,Ya,Sudah,5,Cair,15/02/2025,100/60,28,37,99,Diare
+ANK0095,11,Perempuan,Tapanuli Utara,Tarutung,6.7,68.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,9,Lembek,25/06/2025,110/80,18,37.8,99,Diare
+ANK0096,16,Perempuan,Tapanuli Utara,Pahae Jae,12.0,75.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,7,Cair,30/10/2025,100/60,32,37,99,Diare
+ANK0097,11,Perempuan,Tapanuli Utara,Siborongborong,10.2,83.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,7,Cair,02/05/2025,100/70,40,36.6,99,Diare
+ANK0098,11,Perempuan,Tapanuli Utara,Siborongborong,10.2,85.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Tidak,Sudah,4,Cair,09/05/2025,100/60,36,36.6,98,Diare
+ANK0099,16,Perempuan,Tapanuli Utara,Sipahutar,9.0,78.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,5,Cair,22/10/2025,100/70,22,37,99,Diare
+ANK0100,13,Laki-laki,Tapanuli Utara,Siborongborong,6.8,70.0,Susu formula + MPASI,3,Air Sumur,Tidak,Ya,Belum,6,Cair,10/06/2025,100/60,28,37,99,Diare
+ANK0101,15,Laki-laki,Tapanuli Utara,Sipahutar,11.0,77.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,8,Cair,19/08/2025,100/60,32,37,99,Diare
+ANK0102,12,Perempuan,Tapanuli Utara,Sipoholon,6.9,66.0,Nasi/bubur + lauk,4,Air kemasan,Tidak,Tidak,Belum,8,Cair,06/05/2025,90/60,22,36.9,99,Diare
+ANK0103,15,Perempuan,Tapanuli Utara,Tarutung,7.5,68.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Belum,4,Cair,01/08/2025,100/60,32,37,99,Diare
+ANK0104,12,Laki-laki,Tapanuli Utara,Siborongborong,11.0,87.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Tidak,Belum,9,Cair,03/05/2025,90/60,22,39.5,98,Diare
+ANK0105,17,Perempuan,Tapanuli Utara,Siatas Barita,9.0,60.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Belum,5,Cair,17/09/2025,100/60,22,37.8,99,Diare
+ANK0106,19,Laki-laki,Tapanuli Utara,Pahae Julu,13.0,100.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,4,Cair,10/11/2025,100/70,24,37,99,Diare
+ANK0107,10,Laki-laki,Tapanuli Utara,Pahae Julu,8.4,74.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,6,Cair,13/02/2025,100/60,24,37,98,Diare
+ANK0108,11,Perempuan,Tapanuli Utara,Tarutung,7.2,72.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Belum,5,Cair,15/02/2025,100/70,24,37,99,Diare
+ANK0109,10,Laki-laki,Tapanuli Utara,Garoga,8.8,75.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Belum,9,Cair,15/01/2025,90/60,22,37,98,Diare
+ANK0110,18,Laki-laki,Tapanuli Utara,Purba Tua,11.0,85.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Tidak,Sudah,5,Lembek,15/09/2025,100/70,22,36.6,99,Diare
+ANK0111,18,Laki-laki,Tapanuli Utara,Sipahutar,10.0,82.0,ASI + MPASI,6,Air PDAM,Ya,Ya,Belum,10,Cair,18/09/2025,90/60,24,41,99,Diare
+ANK0112,15,Laki-laki,Tapanuli Utara,Pangaribuan,10.0,110.0,ASI + MPASI,3,Air Sumur,Tidak,Tidak,Sudah,5,Cair,18/06/2025,80/70,24,38.6,100,Diare
+ANK0113,19,Perempuan,Tapanuli Utara,Purba Tua,10.0,82.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Sudah,4,Lembek,23/09/2025,100/70,42,37,99,Diare
+ANK0114,12,Perempuan,Tapanuli Utara,Parmonangan,9.3,76.0,Susu formula + MPASI,3,Air Sumur,Ya,Tidak,Belum,7,Cair,07/02/2025,100/70,24,36.8,99,Diare
+ANK0115,12,Perempuan,Tapanuli Utara,Sipoholon,9.0,77.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Belum,9,Cair,18/02/2025,90/60,24,36.8,99,Diare
+ANK0116,15,Perempuan,Tapanuli Utara,Siatas Barita,10.0,72.0,Susu formula + MPASI,6,Air PDAM,Ya,Tidak,Sudah,4,Cair,22/05/2025,,28,37,99,Diare
+ANK0117,15,Perempuan,Tapanuli Utara,Parmonangan,7.0,71.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Sudah,9,Cair,27/05/2025,100/70,22,36,99,Diare
+ANK0118,17,Perempuan,Tapanuli Utara,Sipoholon,9.8,80.0,ASI,3,Air kemasan,Ya,Ya,Sudah,10,Lembek,21/07/2025,100/60,28,36.8,99,Diare
+ANK0119,18,Laki-laki,Tapanuli Utara,Tarutung,9.7,77.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,5,Cair,14/07/2025,90/60,32,37,99,Diare
+ANK0120,18,Laki-laki,Tapanuli Utara,Tarutung,9.7,77.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,5,Cair,21/07/2025,100/70,22,36.9,99,Diare
+ANK0121,21,Laki-laki,Tapanuli Utara,Sipoholon,11.0,86.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,5,Cair,31/10/2025,100/60,32,37,99,Diare
+ANK0122,22,Laki-laki,Tapanuli Utara,Sipoholon,11.0,73.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,5,Cair,07/11/2025,100/70,24,37,99,Diare
+ANK0123,18,Perempuan,Tapanuli Utara,Tarutung,11.0,80.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Belum,7,Lembek,02/07/2025,100/70,22,36.9,99,Diare
+ANK0124,15,Perempuan,Tapanuli Utara,Tarutung,8.5,72.0,ASI + MPASI,3,Air kemasan,Ya,Ya,Sudah,10,Cair,16/04/2025,100/70,24,36.8,99,Diare
+ANK0125,16,Perempuan,Tapanuli Utara,Siborongborong,10.0,76.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,7,Cair,19/05/2025,90/60,28,36.6,98,Diare
+ANK0126,21,Perempuan,Tapanuli Utara,Sipoholon,8.5,83.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,4,Cair,18/09/2025,100/60,32,37,99,Diare
+ANK0127,21,Perempuan,Tapanuli Utara,Tarutung,14.0,85.0,ASI + MPASI,4,Air Sumur,Tidak,Ya,Belum,4,Cair,18/09/2025,100/70,32,37,99,Diare
+ANK0128,17,Laki-laki,Tapanuli Utara,Adian Koting,10.0,78.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Tidak,Sudah,5,Cair,21/05/2025,100/70,24,36.8,99,Diare
+ANK0129,17,Laki-laki,Tapanuli Utara,Adian Koting,9.5,78.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,7,Cair,14/05/2025,100/60,24,36.8,99,Diare
+ANK0130,24,Perempuan,Tapanuli Utara,Parmonangan,12.0,94.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Belum,5,Cair,22/12/2025,100/70,22,36.5,98,Diare
+ANK0131,24,Perempuan,Tapanuli Utara,Parmonangan,10.0,77.0,ASI,4,Air Sumur,Ya,Tidak,Sudah,4,Cair,23/12/2025,90/60,32,37.6,98,Diare
+ANK0132,21,Perempuan,Tapanuli Utara,Tarutung,11.2,82.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,6,Lembek,11/09/2025,100/60,24,39,98,Diare
+ANK0133,17,Laki-laki,Tapanuli Utara,Sipoholon,10.0,74.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Belum,6,Cair,08/04/2025,100/70,32,36.6,99,Diare
+ANK0134,19,Laki-laki,Tapanuli Utara,Purba Tua,11.5,80.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,9,Cair,28/06/2025,100/70,22,37,99,Diare
+ANK0135,20,Laki-laki,Tapanuli Utara,Adian Koting,11.0,76.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Belum,5,Lembek,02/07/2025,100/60,32,37,99,Diare
+ANK0136,25,Laki-laki,Tapanuli Utara,Tarutung,11.9,84.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Tidak,Sudah,8,Lembek,19/12/2025,100/60,24,37,98,Diare
+ANK0137,24,Laki-laki,Tapanuli Utara,Sipoholon,12.0,87.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,9,Cair,21/10/2025,100/70,22,36.6,99,Diare
+ANK0138,19,Perempuan,Tapanuli Utara,Tarutung,11.5,88.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Belum,4,Cair,28/05/2025,100/60,32,36.9,99,Diare
+ANK0139,19,Laki-laki,Tapanuli Utara,Tarutung,15.0,110.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Belum,8,Cair,07/05/2025,120/80,22,39,99,Diare
+ANK0140,18,Perempuan,Tapanuli Utara,Siatas Barita,10.0,76.0,Nasi/bubur + lauk,4,Air kemasan,Tidak,Ya,Sudah,8,Cair,16/04/2025,100/60,32,37,99,Diare
+ANK0141,18,Perempuan,Tapanuli Utara,Siatas Barita,9.5,76.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Tidak,Sudah,4,Cair,12/04/2025,100/70,24,36.9,99,Diare
+ANK0142,17,Laki-laki,Tapanuli Utara,Sipahutar,8.3,74.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,10,Cair,10/03/2025,90/60,22,36.8,99,Diare
+ANK0143,17,Laki-laki,Tapanuli Utara,Sipahutar,8.0,74.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Tidak,Sudah,4,Cair,03/03/2025,100/60,28,36.9,99,Diare
+ANK0144,19,Laki-laki,Tapanuli Utara,Tarutung,12.0,94.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Belum,9,Cair,28/05/2025,100/70,28,36.9,99,Diare
+ANK0145,20,Laki-laki,Tapanuli Utara,Tarutung,12.0,69.0,Susu formula + MPASI,3,Air Sumur,Tidak,Ya,Sudah,7,Cair,04/06/2025,100/60,28,37,99,Diare
+ANK0146,18,Perempuan,Tapanuli Utara,Pahae Jae,10.0,79.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Tidak,Sudah,8,Cair,07/03/2025,100/60,28,37,99,Diare
+ANK0147,18,Perempuan,Tapanuli Utara,Pangaribuan,8.0,74.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Belum,8,Cair,17/03/2025,100/70,24,36.6,99,Diare
+ANK0148,16,Laki-laki,Tapanuli Utara,Tarutung,13.0,94.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,8,Cair,20/01/2025,100/70,26,36.6,99,Diare
+ANK0149,25,Perempuan,Tapanuli Utara,Siborongborong,12.2,88.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Sudah,8,Lembek,14/10/2025,90/60,24,38,97,Diare
+ANK0150,24,Laki-laki,Tapanuli Utara,Simangumban,11.0,83.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,6,Cair,01/08/2025,100/60,28,37,99,Diare
+ANK0151,22,Laki-laki,Tapanuli Utara,Tarutung,11.0,88.0,ASI + MPASI,5,Air Sumur,Ya,Tidak,Belum,9,Lembek,30/06/2025,110/70,22,36,99,Diare
+ANK0152,25,Laki-laki,Tapanuli Utara,Tarutung,11.5,88.0,ASI,5,Air PDAM,Ya,Ya,Sudah,5,Cair,16/09/2025,100/60,28,37,99,Diare
+ANK0153,26,Perempuan,Tapanuli Utara,Sipahutar,12.0,84.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Tidak,Belum,7,Cair,29/09/2025,100/60,32,36.8,99,Diare
+ANK0154,23,Laki-laki,Tapanuli Utara,Tarutung,11.2,85.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,9,Lembek,26/06/2025,100/60,24,36,100,Diare
+ANK0155,27,Perempuan,Tapanuli Utara,Sipoholon,13.5,86.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Belum,7,Cair,12/09/2025,90/60,32,37,99,Diare
+ANK0156,27,Perempuan,Tapanuli Utara,Sipoholon,13.0,100.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,10,Cair,07/09/2025,90/60,26,36.7,99,Diare
+ANK0157,27,Perempuan,Tapanuli Utara,Tarutung,12.0,95.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,4,Cair,09/09/2025,100/70,22,36.6,99,Diare
+ANK0158,22,Laki-laki,Tapanuli Utara,Tarutung,12.1,88.0,ASI + MPASI,3,Air kemasan,Ya,Ya,Sudah,4,Cair,17/03/2025,110/80,20,36,97,Diare
+ANK0159,26,Laki-laki,Tapanuli Utara,Tarutung,12.7,88.0,ASI + MPASI,4,Air PDAM,Tidak,Ya,Sudah,6,Cair,28/06/2025,110/80,24,37,98,Diare
+ANK0160,30,Laki-laki,Tapanuli Utara,Pahae Jae,11.0,85.0,ASI + MPASI,3,Air Sumur,Ya,Tidak,Belum,6,Cair,06/09/2025,100/70,24,37,99,Diare
+ANK0161,30,Laki-laki,Tapanuli Utara,Tarutung,12.5,91.0,ASI + MPASI,5,Air PDAM,Ya,Tidak,Sudah,5,Cair,29/09/2025,90/60,32,36.8,99,Diare
+ANK0162,26,Perempuan,Tapanuli Utara,Pagaran,11.0,85.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,6,Cair,14/04/2025,100/70,28,37,98,Diare
+ANK0163,24,Laki-laki,Tapanuli Utara,Tarutung,13.0,86.0,Susu formula + MPASI,5,Air Sumur,Tidak,Ya,Sudah,7,Cair,19/02/2025,100/70,28,37,98,Diare
+ANK0164,31,Laki-laki,Tapanuli Utara,Pahae Julu,11.0,83.0,ASI,3,Air Sumur,Ya,Ya,Sudah,8,Cair,20/09/2025,100/60,36,37,99,Diare
+ANK0165,26,Laki-laki,Tapanuli Utara,Tarutung,13.0,88.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,6,Cair,11/04/2025,100/60,22,36,98,Diare
+ANK0166,31,Perempuan,Tapanuli Utara,Sipoholon,14.7,93.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,6,Cair,13/09/2025,100/60,24,37,98,Diare
+ANK0167,32,Perempuan,Tapanuli Utara,Siatas Barita,13.0,96.0,Susu formula + MPASI,4,Air PDAM,Ya,Ya,Belum,4,Cair,23/09/2025,80/60,22,38.2,100,Diare
+ANK0168,32,Perempuan,Tapanuli Utara,Siatas Barita,12.5,89.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Ya,Sudah,6,Lembek,26/09/2025,100/70,22,36.6,99,Diare
+ANK0169,34,Laki-laki,Tapanuli Utara,Tarutung,17.0,97.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Sudah,8,Cair,01/10/2025,100/70,28,37,99,Diare
+ANK0170,37,Perempuan,Tapanuli Utara,Tarutung,9.0,83.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Ya,Belum,9,Cair,29/12/2025,100/70,25,38,97,Diare
+ANK0171,35,Laki-laki,Tapanuli Utara,Tarutung,11.0,87.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Tidak,Belum,5,Cair,20/10/2025,90/60,40,37,99,Diare
+ANK0172,26,Laki-laki,Tapanuli Utara,Parmonangan,11.0,90.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Belum,8,Cair,16/01/2025,100/70,22,37,98,Diare
+ANK0173,34,Laki-laki,Tapanuli Utara,Pahae Jae,15.0,96.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Belum,6,Cair,28/08/2025,100/60,48,37,99,Diare
+ANK0174,35,Perempuan,Tapanuli Utara,Pahae Julu,15.0,90.0,ASI + MPASI,6,Air kemasan,Tidak,Ya,Sudah,4,Cair,24/09/2025,100/60,24,37,95,Diare
+ANK0175,31,Laki-laki,Tapanuli Utara,Tarutung,14.4,92.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,4,Cair,31/05/2025,90/60,22,36.9,99,Diare
+ANK0176,31,Perempuan,Tapanuli Utara,Tarutung,13.0,89.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Sudah,10,Cair,31/05/2025,90/60,22,36.9,99,Diare
+ANK0177,31,Perempuan,Tapanuli Utara,Tarutung,13.0,89.0,Susu formula + MPASI,5,Air Sumur,Tidak,Tidak,Belum,9,Lembek,31/05/2025,90/60,22,36.9,99,Diare
+ANK0178,29,Perempuan,Tapanuli Utara,Sipoholon,11.0,87.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,5,Cair,17/01/2025,90/60,40,37,99,Diare
+ANK0179,37,Laki-laki,Tapanuli Utara,Tarutung,22.0,96.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Sudah,9,Cair,08/09/2025,100/70,32,36.8,99,Diare
+ANK0180,29,Perempuan,Tapanuli Utara,Tarutung,13.0,89.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,8,Lembek,13/01/2025,90/60,22,36.9,99,Diare
+ANK0181,30,Perempuan,Tapanuli Utara,Tarutung,11.0,84.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,4,Cair,25/02/2025,100/60,28,38,98,Diare
+ANK0182,37,Laki-laki,Tapanuli Utara,Siatas Barita,11.0,85.0,ASI + MPASI,4,Air kemasan,Ya,Ya,Sudah,9,Cair,22/09/2025,100/60,24,38,99,Diare
+ANK0183,37,Laki-laki,Tapanuli Utara,Tarutung,16.5,100.0,ASI + MPASI,3,Air kemasan,Ya,Ya,Sudah,8,Cair,01/07/2025,110/70,22,36,99,Diare
+ANK0184,36,Laki-laki,Tapanuli Utara,Sipoholon,14.0,92.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Belum,10,Cair,31/05/2025,100/60,28,37,99,Diare
+ANK0185,41,Laki-laki,Tapanuli Utara,Sipahutar,13.5,96.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Belum,8,Lembek,13/10/2025,100/70,22,36.6,99,Diare
+ANK0186,40,Perempuan,Tapanuli Utara,Sipoholon,12.0,92.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,7,Cair,20/08/2025,80/70,26,39.8,96,Diare
+ANK0187,37,Laki-laki,Tapanuli Utara,Adian Koting,13.2,94.0,Susu formula + MPASI,3,Air PDAM,Tidak,Ya,Sudah,10,Lembek,02/05/2025,90/60,24,37,98,Diare
+ANK0188,44,Laki-laki,Tapanuli Utara,Tarutung,15.5,100.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,6,Cair,24/11/2025,100/70,32,37,99,Diare
+ANK0189,39,Laki-laki,Tapanuli Utara,Tarutung,14.0,97.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Sudah,9,Cair,23/06/2025,100/60,32,37,99,Diare
+ANK0190,37,Perempuan,Tapanuli Utara,Tarutung,14.0,97.0,ASI,5,Air Sumur,Ya,Tidak,Sudah,4,Cair,16/04/2025,100/70,32,37,99,Diare
+ANK0191,43,Laki-laki,Tapanuli Utara,Tarutung,12.0,92.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,10,Cair,25/09/2025,100/70,22,36.6,99,Diare
+ANK0192,41,Laki-laki,Tapanuli Utara,Tarutung,15.0,96.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Tidak,Sudah,9,Cair,24/06/2025,120/80,22,36,98,Diare
+ANK0193,46,Perempuan,Tapanuli Utara,Tarutung,18.5,104.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,5,Cair,22/07/2025,100/70,24,37,99,Diare
+ANK0194,46,Perempuan,Tapanuli Utara,Tarutung,14.5,97.0,ASI + MPASI,4,Air Sumur,Ya,Tidak,Sudah,10,Cair,21/07/2025,100/70,22,36.9,99,Diare
+ANK0195,46,Perempuan,Tapanuli Utara,Tarutung,17.2,99.0,Susu formula + MPASI,5,Air PDAM,Ya,Tidak,Belum,5,Cair,14/07/2025,100/60,24,37,98,Diare
+ANK0196,42,Laki-laki,Tapanuli Utara,Tarutung,15.0,98.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Belum,10,Cair,19/02/2025,90/60,24,36.7,99,Diare
+ANK0197,49,Perempuan,Tapanuli Utara,Siborongborong,13.0,97.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,10,Cair,22/09/2025,80/60,22,38.2,100,Diare
+ANK0198,50,Perempuan,Tapanuli Utara,Tarutung,20.0,100.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,6,Cair,08/08/2025,100/60,28,37,99,Diare
+ANK0199,49,Laki-laki,Tapanuli Utara,Tarutung,16.0,105.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Belum,9,Cair,15/06/2025,90/70,24,38.9,100,Diare
+ANK0200,45,Perempuan,Tapanuli Utara,Tarutung,15.4,99.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,10,Cair,21/01/2025,110/80,24,37,98,Diare
+ANK0201,46,Perempuan,Tapanuli Utara,Tarutung,16.0,105.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,5,Lembek,17/02/2025,100/70,24,37,98,Diare
+ANK0202,45,Perempuan,Tapanuli Utara,Tarutung,16.8,102.0,Susu formula + MPASI,5,Air PDAM,Ya,Ya,Sudah,6,Cair,30/01/2025,100/70,24,36.8,98,Diare
+ANK0203,53,Laki-laki,Tapanuli Utara,Garoga,15.0,90.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Belum,10,Cair,19/09/2025,100/60,22,36.5,98,Diare
+ANK0204,58,Perempuan,Tapanuli Utara,Tarutung,18.0,100.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Sudah,5,Cair,15/09/2025,100/60,22,36.5,98,Diare
+ANK0205,52,Laki-laki,Tapanuli Utara,Muara,17.0,104.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Sudah,9,Cair,03/11/2025,100/70,32,37,99,Diare
+ANK0206,9,Perempuan,Tapanuli Utara,Tarutung,9.0,80.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Sudah,7,Cair,17/11/2025,100/60,48,37,99,Diare
+ANK0207,58,Laki-laki,Tapanuli Utara,Tarutung,20.0,118.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Sudah,6,Cair,28/04/2025,100/70,32,36.9,99,Diare
+ANK0208,52,Laki-laki,Tapanuli Utara,Sipahutar,17.0,107.0,ASI + MPASI,5,Air kemasan,Tidak,Ya,Belum,10,Cair,03/09/2025,100/70,24,37,99,Diare
+ANK0209,58,Perempuan,Tapanuli Utara,Tarutung,18.0,111.0,ASI + MPASI,6,Air Sumur,Tidak,Tidak,Sudah,6,Lembek,08/12/2025,100/60,28,37,99,Diare
+ANK0210,46,Perempuan,Tapanuli Utara,Tarutung,16.0,108.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,9,Cair,17/11/2025,100/60,20,36,99,Diare
+ANK0211,60,Perempuan,Tapanuli Utara,Tarutung,19.0,120.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,4,Cair,12/12/2025,100/60,24,36,98,Diare
+ANK0212,52,Laki-laki,Tapanuli Utara,Tarutung,17.0,111.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Belum,6,Lembek,03/12/2025,100/60,32,37,99,Diare
+ANK0213,52,Laki-laki,Tapanuli Utara,Tarutung,17.0,111.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,8,Cair,10/12/2025,100/70,22,37.5,99,Diare
+ANK0214,1,Perempuan,Tapanuli Utara,Siborongborong,7.4,70.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Tidak,Sudah,4,Cair,05/11/2026,100/70,48,36.8,99,Diare
+ANK0215,1,Laki-laki,Tapanuli Utara,Pahae Jae,5.3,62.0,ASI,6,Air Sumur,Ya,Tidak,Sudah,8,Cair,02/11/2026,100/60,36,40.1,99,Diare
+ANK0216,5,Perempuan,Tapanuli Utara,Garoga,14.0,99.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,6,Lembek,03/12/2026,90/60,32,36.8,99,Diare
+ANK0217,4,Laki-laki,Tapanuli Utara,Siborongborong,11.3,89.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Sudah,7,Cair,17/11/2026,100/70,24,36,99,Diare
+ANK0218,4,Laki-laki,Tapanuli Utara,Garoga,6.0,71.0,ASI,4,Air Sumur,Ya,Ya,Belum,7,Cair,24/11/2026,100/60,22,37,99,Diare
+ANK0219,4,Perempuan,Tapanuli Utara,Pahae Jae,6.0,67.0,Nasi/bubur + lauk,3,Air PDAM,Tidak,Ya,Sudah,6,Lembek,18/11/2026,110/70,24,41,99,Diare
+ANK0220,2,Laki-laki,Tapanuli Utara,Pahae Julu,9.9,80.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Belum,9,Cair,15/09/2026,90/60,32,37,99,Diare
+ANK0221,4,Perempuan,Tapanuli Utara,Siatas Barita,6.5,69.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Sudah,4,Lembek,25/11/2026,100/70,24,37,99,Diare
+ANK0222,2,Perempuan,Tapanuli Utara,Pagaran,13.5,96.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,6,Lembek,08/09/2026,100/70,24,36.6,98,Diare
+ANK0223,3,Laki-laki,Tapanuli Utara,Pahae Julu,9.3,79.0,Susu formula + MPASI,5,Air Sumur,Ya,Tidak,Sudah,4,Cair,11/08/2026,100/60,24,36.9,99,Diare
+ANK0224,5,Laki-laki,Tapanuli Utara,Siborongborong,6.2,69.0,Susu formula + MPASI,5,Air Sumur,Ya,Tidak,Sudah,8,Cair,07/10/2026,100/60,24,36.8,99,Diare
+ANK0225,1,Laki-laki,Tapanuli Utara,Pahae Julu,10.0,83.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,9,Cair,27/06/2026,90/60,22,37,99,Diare
+ANK0226,6,Perempuan,Tapanuli Utara,Siborongborong,6.3,68.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,9,Cair,10/11/2026,90/70,32,37,98,Diare
+ANK0227,5,Laki-laki,Tapanuli Utara,Pangaribuan,6.2,63.0,ASI,5,Air kemasan,Ya,Ya,Belum,8,Lembek,23/09/2026,100/70,32,37,99,Diare
+ANK0228,2,Perempuan,Tapanuli Utara,Pahae Jae,9.3,83.0,ASI,6,Air kemasan,Ya,Ya,Sudah,9,Cair,12/05/2026,100/60,24,38.2,98,Diare
+ANK0229,7,Perempuan,Tapanuli Utara,Purba Tua,7.0,70.0,Susu formula + MPASI,6,Air PDAM,Ya,Tidak,Sudah,6,Cair,19/10/2026,90/70,22,37,99,Diare
+ANK0230,2,Laki-laki,Tapanuli Utara,Sipoholon,6.5,66.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Belum,9,Cair,29/05/2026,100/70,24,37,99,Diare
+ANK0231,3,Laki-laki,Tapanuli Utara,Pahae Julu,10.5,82.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,8,Lembek,28/06/2026,100/70,24,37,99,Diare
+ANK0232,0,Laki-laki,Tapanuli Utara,Siborongborong,10.2,86.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,5,Cair,30/03/2026,100/70,24,36.9,99,Diare
+ANK0233,8,Laki-laki,Tapanuli Utara,Pahae Jae,6.2,62.0,ASI + MPASI,6,Air PDAM,Ya,Ya,Sudah,9,Cair,26/10/2026,100/70,27,36.9,99,Diare
+ANK0234,8,Laki-laki,Tapanuli Utara,Siatas Barita,5.0,65.0,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Sudah,9,Cair,06/09/2026,100/60,24,39.8,99,Diare
+ANK0235,2,Laki-laki,Tapanuli Utara,Purba Tua,6.8,66.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,8,Cair,11/03/2026,100/70,22,37,99,Diare
+ANK0236,7,Perempuan,Tapanuli Utara,Pahae Julu,7.2,75.0,ASI,3,Air kemasan,Ya,Ya,Belum,7,Cair,20/08/2026,100/60,28,37,99,Diare
+ANK0237,2,Laki-laki,Tapanuli Utara,Siborongborong,6.8,66.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Belum,6,Cair,01/12/2025,100/70,28,39.6,99,Diare
+ANK0238,1,Perempuan,Tapanuli Utara,Pangaribuan,7.5,75.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,5,Cair,12/09/2025,100/60,22,37,99,Diare
+ANK0239,5,Laki-laki,Tapanuli Utara,Parmonangan,8.0,75.0,ASI,5,Air kemasan,Ya,Ya,Sudah,10,Cair,26/11/2025,100/70,48,36.8,98,Diare
+ANK0240,6,Perempuan,Tapanuli Utara,Pahae Jae,9.9,82.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,7,Cair,12/11/2025,100/70,32,38,98,Diare
+ANK0241,6,Perempuan,Tapanuli Utara,Siborongborong,7.0,70.0,ASI + MPASI,4,Air kemasan,Tidak,Ya,Belum,7,Cair,19/11/2025,90/60,24,37,99,Diare
+ANK0242,6,Perempuan,Tapanuli Utara,Siborongborong,14.0,104.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Belum,8,Cair,27/11/2025,100/60,28,37,98,Diare
+ANK0243,4,Perempuan,Tapanuli Utara,Siborongborong,10.1,82.0,ASI,4,Air PDAM,Ya,Ya,Belum,10,Cair,16/09/2025,100/60,22,36.6,99,Diare
+ANK0244,7,Perempuan,Tapanuli Utara,Siborongborong,14.0,101.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Sudah,9,Cair,04/12/2025,100/70,28,36.9,99,Diare
+ANK0245,4,Laki-laki,Tapanuli Utara,Sipoholon,6.8,63.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,6,Cair,29/09/2025,100/70,24,38,99,Diare
+ANK0246,5,Laki-laki,Tapanuli Utara,Tarutung,6.1,70.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,4,Lembek,27/10/2025,100/60,22,36,99,Diare
+ANK0247,3,Laki-laki,Tapanuli Utara,Siborongborong,14.5,98.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Sudah,9,Cair,22/07/2025,90/70,32,37,97,Diare
+ANK0248,3,Laki-laki,Tapanuli Utara,Purba Tua,9.5,77.0,ASI + MPASI,4,Air Sumur,Tidak,Tidak,Belum,5,Cair,21/07/2025,100/60,22,36.6,99,Diare
+ANK0249,4,Laki-laki,Tapanuli Utara,Pagaran,7.4,73.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Sudah,5,Cair,15/08/2025,100/60,27,36.6,99,Diare
+ANK0250,6,Laki-laki,Tapanuli Utara,Siborongborong,15.0,98.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Sudah,4,Lembek,16/10/2025,90/60,24,39.8,99,Diare
+ANK0251,6,Laki-laki,Tapanuli Utara,Siborongborong,14.0,102.0,ASI + MPASI,3,Air kemasan,Ya,Ya,Sudah,7,Cair,27/10/2025,90/60,22,36.6,99,Diare
+ANK0252,8,Perempuan,Tapanuli Utara,Garoga,7.5,70.0,ASI + MPASI,6,Air PDAM,Ya,Ya,Sudah,7,Cair,31/12/2025,100/60,28,37,99,Diare
+ANK0253,3,Laki-laki,Tapanuli Utara,Garoga,7.4,70.0,ASI,4,Air Sumur,Ya,Ya,Belum,9,Cair,04/07/2025,100/60,24,36.9,99,Diare
+ANK0254,7,Laki-laki,Tapanuli Utara,Siborongborong,9.9,81.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Belum,9,Cair,29/10/2025,90/60,22,37,99,Diare
+ANK0255,7,Laki-laki,Tapanuli Utara,Parmonangan,8.3,79.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,7,Lembek,06/10/2025,100/60,32,36.6,98,Diare
+ANK0256,7,Laki-laki,Tapanuli Utara,Siborongborong,5.0,61.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,5,Cair,06/10/2025,100/60,32,36.9,99,Diare
+ANK0257,6,Laki-laki,Tapanuli Utara,Pagaran,6.2,63.0,Nasi/bubur + lauk,3,Air kemasan,Tidak,Ya,Sudah,9,Lembek,23/09/2025,100/70,48,36.6,98,Diare
+ANK0258,2,Laki-laki,Tapanuli Utara,Siborongborong,11.5,86.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Sudah,10,Cair,22/05/2025,100/70,36,37,99,Diare
+ANK0259,7,Laki-laki,Tapanuli Utara,Pahae Julu,6.0,71.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Sudah,10,Lembek,23/09/2025,100/60,32,37,99,Diare
+ANK0260,10,Perempuan,Tapanuli Utara,Purba Tua,8.0,73.0,ASI,4,Air Sumur,Ya,Ya,Sudah,5,Lembek,10/12/2025,100/60,24,37,99,Diare
+ANK0261,10,Perempuan,Tapanuli Utara,Siatas Barita,11.3,86.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,10,Cair,18/12/2025,100/70,24,36.6,98,Diare
+ANK0262,3,Laki-laki,Tapanuli Utara,Pangaribuan,12.0,88.0,Susu formula + MPASI,4,Air Sumur,Ya,Tidak,Belum,4,Cair,28/05/2025,100/60,24,37,99,Diare
+ANK0263,8,Laki-laki,Tapanuli Utara,Pahae Jae,8.1,80.0,ASI + MPASI,3,Air Sumur,Ya,Tidak,Belum,10,Cair,28/10/2025,90/70,22,37,99,Diare
+ANK0264,8,Laki-laki,Tapanuli Utara,Siborongborong,6.5,65.0,ASI + MPASI,4,Air kemasan,Ya,Ya,Sudah,7,Cair,14/10/2025,100/70,24,37,99,Diare
+ANK0265,2,Laki-laki,Tapanuli Utara,Siborongborong,10.1,84.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Sudah,10,Cair,22/03/2025,100/70,24,37,99,Diare
+ANK0266,7,Laki-laki,Tapanuli Utara,Pahae Julu,8.0,77.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Belum,9,Cair,08/08/2025,100/60,24,37,99,Diare
+ANK0267,11,Perempuan,Tapanuli Utara,Pahae Jae,7.2,74.0,Susu formula + MPASI,6,Air kemasan,Tidak,Ya,Sudah,10,Cair,08/12/2025,100/70,22,37,98,Diare
+ANK0268,9,Perempuan,Tapanuli Utara,Sipahutar,11.5,88.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,8,Cair,15/10/2025,100/70,22,36,98,Diare
+ANK0269,11,Laki-laki,Tapanuli Utara,Siborongborong,6.1,68.0,ASI + MPASI,6,Air kemasan,Ya,Ya,Belum,10,Cair,29/12/2025,100/70,22,36.6,99,Diare
+ANK0270,2,Perempuan,Tapanuli Utara,Pahae Julu,5.5,58.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,5,Cair,20/08/2024,100/70,24,36.6,97,Diare
+ANK0271,3,Laki-laki,Tapanuli Utara,Siborongborong,7.7,76.0,Susu formula + MPASI,5,Air Sumur,Tidak,Ya,Belum,7,Cair,26/08/2024,100/70,32,36.8,99,Diare
+ANK0272,1,Laki-laki,Tapanuli Utara,Siborongborong,10.1,84.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Belum,10,Lembek,09/04/2024,100/70,28,36.8,99,Diare
+ANK0273,7,Laki-laki,Tapanuli Utara,Siatas Barita,13.0,92.0,ASI + MPASI,5,Air Sumur,Tidak,Ya,Sudah,10,Cair,03/10/2024,100/60,22,38,99,Diare
+ANK0274,6,Perempuan,Tapanuli Utara,Siborongborong,10.3,87.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,10,Cair,06/08/2024,100/60,36,37,98,Diare
+ANK0275,1,Laki-laki,Tapanuli Utara,Siatas Barita,5.5,64.0,ASI + MPASI,4,Air Sumur,Ya,Tidak,Belum,9,Cair,02/03/2024,100/60,22,37,100,Diare
+ANK0276,7,Laki-laki,Tapanuli Utara,Pahae Jae,13.0,93.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Tidak,Sudah,6,Lembek,15/09/2024,100/60,24,36,100,Diare
+ANK0277,3,Laki-laki,Tapanuli Utara,Siborongborong,5.5,60.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,4,Lembek,17/04/2024,100/70,32,38,99,Diare
+ANK0278,4,Perempuan,Tapanuli Utara,Siborongborong,8.8,74.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,5,Cair,18/05/2024,100/70,32,39,99,Diare
+ANK0279,8,Laki-laki,Tapanuli Utara,Purba Tua,9.9,77.0,ASI + MPASI,5,Air PDAM,Ya,Ya,Sudah,6,Cair,14/08/2026,100/70,32,36.8,99,Diare
+ANK0280,3,Laki-laki,Tapanuli Utara,Pahae Jae,9.8,84.0,ASI + MPASI,3,Air PDAM,Ya,Ya,Sudah,8,Lembek,11/03/2026,100/70,32,36.6,99,Diare
+ANK0281,5,Laki-laki,Tapanuli Utara,Siborongborong,7.4,75.0,Susu formula + MPASI,4,Air PDAM,Ya,Ya,Belum,5,Cair,22/04/2026,100/60,36,37.6,99,Diare
+ANK0282,3,Laki-laki,Tapanuli Utara,Siborongborong,9.8,76.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Belum,5,Cair,03/02/2026,100/60,28,36.9,99,Diare
+ANK0283,6,Laki-laki,Tapanuli Utara,Pahae Jae,13.2,99.0,ASI,4,Air PDAM,Tidak,Ya,Sudah,9,Lembek,12/05/2026,100/70,24,37,99,Diare
+ANK0284,6,Laki-laki,Tapanuli Utara,Siborongborong,10.1,86.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,9,Lembek,19/05/2026,90/60,24,37,98,Diare
+ANK0285,8,Perempuan,Tapanuli Utara,Pahae Julu,6.8,70.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Tidak,Belum,4,Cair,04/06/2026,90/60,48,36.8,99,Diare
+ANK0286,10,Perempuan,Tapanuli Utara,Siborongborong,9.2,83.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,7,Cair,18/08/2026,100/70,22,37,97,Diare
+ANK0287,6,Perempuan,Tapanuli Utara,Pahae Julu,7.3,70.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,8,Cair,07/04/2026,100/60,32,37.6,99,Diare
+ANK0288,11,Perempuan,Tapanuli Utara,Parmonangan,8.8,74.0,ASI,3,Air Sumur,Ya,Tidak,Sudah,7,Cair,22/09/2026,100/60,32,37.4,99,Diare
+ANK0289,8,Laki-laki,Tapanuli Utara,Garoga,7.3,68.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Belum,5,Lembek,03/06/2026,100/70,24,37,99,Diare
+ANK0290,4,Perempuan,Tapanuli Utara,Siborongborong,9.5,79.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,7,Cair,27/02/2026,100/60,32,37,99,Diare
+ANK0291,12,Perempuan,Tapanuli Utara,Siborongborong,12.2,90.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,10,Cair,07/10/2026,100/60,48,36.9,99,Diare
+ANK0292,5,Perempuan,Tapanuli Utara,Pangaribuan,11.5,87.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Tidak,Sudah,7,Cair,13/03/2026,100/70,24,37,98,Diare
+ANK0293,12,Laki-laki,Tapanuli Utara,Siatas Barita,8.5,80.0,ASI + MPASI,5,Air kemasan,Ya,Tidak,Sudah,6,Lembek,12/10/2026,90/60,28,37,99,Diare
+ANK0294,12,Laki-laki,Tapanuli Utara,Siborongborong,7.5,69.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Belum,10,Cair,02/10/2026,90/60,24,37,99,Diare
+ANK0295,12,Laki-laki,Tapanuli Utara,Sipahutar,5.5,59.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,10,Cair,05/10/2026,100/70,24,37,99,Diare
+ANK0296,12,Laki-laki,Tapanuli Utara,Siatas Barita,8.8,78.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,8,Cair,16/10/2026,100/60,24,37,96,Diare
+ANK0297,13,Laki-laki,Tapanuli Utara,Garoga,10.0,85.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,7,Cair,21/10/2026,100/70,36,36.8,99,Diare
+ANK0298,5,Laki-laki,Tapanuli Utara,Tarutung,6.4,66.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Tidak,Belum,6,Cair,19/02/2026,100/60,22,36.6,100,Diare
+ANK0299,4,Laki-laki,Tapanuli Utara,Pagaran,7.0,70.0,ASI + MPASI,3,Air PDAM,Tidak,Ya,Belum,7,Cair,20/01/2026,100/70,32,38.9,99,Diare
+ANK0300,14,Laki-laki,Tapanuli Utara,Siatas Barita,5.0,62.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,7,Cair,03/11/2026,100/60,22,37,99,Diare
+ANK0301,13,Laki-laki,Tapanuli Utara,Siatas Barita,6.3,69.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,9,Cair,31/10/2026,100/60,28,37,99,Diare
+ANK0302,12,Laki-laki,Tapanuli Utara,Siborongborong,7.0,71.0,Susu formula + MPASI,4,Air Sumur,Tidak,Tidak,Sudah,9,Cair,22/09/2026,120/80,32,37,99,Diare
+ANK0303,5,Laki-laki,Tapanuli Utara,Siborongborong,9.9,83.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Belum,10,Cair,18/01/2026,100/70,22,37,99,Diare
+ANK0304,12,Perempuan,Tapanuli Utara,Adian Koting,8.3,77.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,5,Cair,06/08/2026,80/70,32,36.6,100,Diare
+ANK0305,13,Perempuan,Tapanuli Utara,Siborongborong,12.3,95.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,7,Cair,18/09/2026,100/60,48,37,99,Diare
+ANK0306,12,Laki-laki,Tapanuli Utara,Tarutung,8.1,77.0,ASI + MPASI,6,Air Sumur,Tidak,Tidak,Sudah,4,Cair,28/08/2026,100/60,32,36.5,99,Diare
+ANK0307,12,Laki-laki,Tapanuli Utara,Garoga,9.5,82.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,5,Cair,03/08/2026,100/70,24,37,99,Diare
+ANK0308,7,Laki-laki,Tapanuli Utara,Pahae Jae,6.5,64.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Belum,5,Lembek,28/02/2026,100/60,22,37,99,Diare
+ANK0309,6,Laki-laki,Tapanuli Utara,Siborongborong,9.2,81.0,Susu formula + MPASI,6,Air kemasan,Ya,Ya,Sudah,6,Cair,26/01/2026,100/70,22,37,99,Diare
+ANK0310,17,Laki-laki,Tapanuli Utara,Siborongborong,15.0,102.0,Susu formula + MPASI,4,Air PDAM,Tidak,Ya,Sudah,6,Cair,01/12/2026,100/70,40,36.8,100,Diare
+ANK0311,16,Laki-laki,Tapanuli Utara,Pagaran,13.0,99.0,ASI + MPASI,5,Air kemasan,Tidak,Ya,Belum,7,Cair,24/11/2026,100/70,22,36.6,99,Diare
+ANK0312,9,Laki-laki,Tapanuli Utara,Sipahutar,8.0,74.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,6,Cair,25/04/2026,90/60,22,36.9,99,Diare
+ANK0313,8,Laki-laki,Tapanuli Utara,Pahae Jae,14.5,103.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,6,Cair,09/03/2026,100/70,24,37,99,Diare
+ANK0314,9,Perempuan,Tapanuli Utara,Parmonangan,10.2,84.0,ASI + MPASI,3,Air kemasan,Tidak,Ya,Belum,6,Cair,08/04/2026,100/70,26,37.4,99,Diare
+ANK0315,12,Laki-laki,Tapanuli Utara,Siborongborong,11.5,88.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,7,Cair,18/06/2026,100/60,22,36.8,99,Diare
+ANK0316,8,Laki-laki,Tapanuli Utara,Siborongborong,9.9,77.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,9,Cair,18/02/2026,100/60,22,37,99,Diare
+ANK0317,12,Laki-laki,Tapanuli Utara,Tarutung,9.9,81.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,6,Cair,30/06/2026,100/60,32,36.9,98,Diare
+ANK0318,11,Perempuan,Tapanuli Utara,Pahae Jae,6.1,70.0,ASI + MPASI,3,Air kemasan,Ya,Ya,Sudah,9,Cair,25/05/2026,100/60,22,37,99,Diare
+ANK0319,13,Laki-laki,Tapanuli Utara,Purba Tua,6.3,65.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,10,Cair,07/07/2026,90/60,22,37,95,Diare
+ANK0320,15,Laki-laki,Tapanuli Utara,Siborongborong,6.7,62.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Sudah,10,Cair,17/08/2026,100/70,36,36.9,98,Diare
+ANK0321,17,Perempuan,Tapanuli Utara,Purba Tua,10.8,85.0,ASI + MPASI,4,Air Sumur,Tidak,Ya,Belum,5,Cair,12/10/2026,100/60,27,36.6,98,Diare
+ANK0322,12,Laki-laki,Tapanuli Utara,Siborongborong,10.5,83.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Tidak,Sudah,10,Cair,19/05/2026,100/60,22,36.6,99,Diare
+ANK0323,13,Laki-laki,Tapanuli Utara,Simangumban,13.5,94.0,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Sudah,8,Cair,03/06/2026,100/60,22,36.9,99,Diare
+ANK0324,10,Perempuan,Tapanuli Utara,Pangaribuan,11.0,87.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Belum,5,Cair,25/02/2026,100/70,24,36.9,97,Diare
+ANK0325,18,Laki-laki,Tapanuli Utara,Siborongborong,8.8,78.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,7,Cair,08/10/2026,90/60,32,36.8,99,Diare
+ANK0326,18,Laki-laki,Tapanuli Utara,Siborongborong,12.2,91.0,Susu formula + MPASI,4,Air PDAM,Ya,Ya,Sudah,8,Cair,20/10/2026,100/70,24,37,99,Diare
+ANK0327,16,Laki-laki,Tapanuli Utara,Siborongborong,9.3,84.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Belum,7,Cair,13/08/2026,100/70,32,37,99,Diare
+ANK0328,13,Laki-laki,Tapanuli Utara,Sipoholon,10.5,80.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,10,Cair,19/05/2026,100/60,42,36.8,99,Diare
+ANK0329,12,Perempuan,Tapanuli Utara,Purba Tua,6.4,67.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Belum,5,Cair,27/04/2026,100/70,48,37,99,Diare
+ANK0330,12,Perempuan,Tapanuli Utara,Parmonangan,9.9,80.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Belum,10,Cair,23/04/2026,90/60,27,37,99,Diare
+ANK0331,11,Perempuan,Tapanuli Utara,Pahae Jae,14.5,100.0,Susu formula + MPASI,3,Air Sumur,Tidak,Tidak,Belum,6,Lembek,20/02/2026,90/60,28,37,99,Diare
+ANK0332,17,Perempuan,Tapanuli Utara,Sipoholon,15.0,104.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Belum,8,Cair,26/08/2026,100/70,28,36,99,Diare
+ANK0333,18,Perempuan,Tapanuli Utara,Tarutung,10.0,87.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Sudah,6,Cair,10/09/2026,90/60,24,37,99,Diare
+ANK0334,10,Laki-laki,Tapanuli Utara,Pahae Jae,10.2,87.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,7,Cair,27/01/2026,90/60,22,36.6,99,Diare
+ANK0335,19,Perempuan,Tapanuli Utara,Pahae Julu,10.2,82.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Tidak,Sudah,4,Cair,02/10/2026,100/70,26,37,98,Diare
+ANK0336,21,Laki-laki,Tapanuli Utara,Purba Tua,7.7,70.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,4,Cair,04/12/2026,100/60,32,37.2,97,Diare
+ANK0337,12,Perempuan,Tapanuli Utara,Sipoholon,11.0,89.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,10,Lembek,03/02/2026,100/70,32,37,99,Diare
+ANK0338,13,Laki-laki,Tapanuli Utara,Pahae Julu,10.2,81.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Belum,10,Cair,27/03/2026,100/70,36,37.6,99,Diare
+ANK0339,16,Laki-laki,Tapanuli Utara,Tarutung,7.4,70.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Sudah,6,Cair,08/06/2026,100/60,24,37,98,Diare
+ANK0340,12,Laki-laki,Tapanuli Utara,Garoga,12.5,89.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Sudah,9,Lembek,26/02/2026,100/70,32,36,98,Diare
+ANK0341,15,Laki-laki,Tapanuli Utara,Siborongborong,7.3,71.0,ASI,5,Air kemasan,Tidak,Tidak,Belum,4,Cair,18/05/2026,100/60,22,39.6,99,Diare
+ANK0342,15,Laki-laki,Tapanuli Utara,Siborongborong,11.3,86.0,Susu formula + MPASI,6,Air kemasan,Ya,Ya,Sudah,4,Cair,09/04/2026,110/80,22,37,99,Diare
+ANK0343,15,Laki-laki,Tapanuli Utara,Muara,9.8,79.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Tidak,Sudah,10,Cair,20/04/2026,90/70,22,37,99,Diare
+ANK0344,15,Laki-laki,Tapanuli Utara,Parmonangan,9.8,76.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,4,Cair,27/04/2026,100/60,32,36.8,99,Diare
+ANK0345,9,Perempuan,Tapanuli Utara,Muara,9.2,83.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,6,Cair,13/09/2025,90/60,32,38.2,99,Diare
+ANK0346,3,Perempuan,Tapanuli Utara,Pahae Jae,10.3,80.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Sudah,9,Cair,15/03/2025,100/60,27,37,99,Diare
+ANK0347,8,Laki-laki,Tapanuli Utara,Pagaran,9.2,80.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,7,Lembek,01/08/2025,100/60,28,36.6,98,Diare
+ANK0348,9,Laki-laki,Tapanuli Utara,Pahae Julu,8.1,78.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,9,Lembek,21/09/2025,100/60,40,37.4,99,Diare
+ANK0349,9,Laki-laki,Tapanuli Utara,Muara,12.5,94.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Belum,8,Cair,22/09/2025,90/60,24,36.8,99,Diare
+ANK0350,4,Laki-laki,Tapanuli Utara,Siatas Barita,9.3,81.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Tidak,Sudah,7,Cair,26/04/2025,100/70,22,37,99,Diare
+ANK0351,7,Laki-laki,Tapanuli Utara,Garoga,11.0,86.0,ASI + MPASI,5,Air kemasan,Ya,Ya,Belum,10,Lembek,01/07/2025,100/60,28,36.8,99,Diare
+ANK0352,7,Laki-laki,Tapanuli Utara,Siatas Barita,11.0,84.0,ASI + MPASI,4,Air kemasan,Ya,Ya,Sudah,6,Cair,07/07/2025,90/60,28,36.8,98,Diare
+ANK0353,6,Laki-laki,Tapanuli Utara,Pahae Jae,9.9,81.0,ASI + MPASI,3,Air PDAM,Tidak,Ya,Sudah,10,Cair,29/06/2025,90/60,22,36.9,99,Diare
+ANK0354,5,Laki-laki,Tapanuli Utara,Pagaran,12.3,89.0,ASI + MPASI,6,Air Sumur,Ya,Tidak,Belum,6,Cair,06/05/2025,100/60,40,37.4,99,Diare
+ANK0355,8,Perempuan,Tapanuli Utara,Parmonangan,6.5,72.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Sudah,5,Cair,11/08/2025,100/60,32,37,99,Diare
+ANK0356,8,Perempuan,Tapanuli Utara,Siatas Barita,5.3,64.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,8,Cair,15/08/2025,100/70,32,36.5,99,Diare
+ANK0357,8,Laki-laki,Tapanuli Utara,Pahae Jae,13.5,97.0,Susu formula + MPASI,3,Air Sumur,Tidak,Ya,Sudah,6,Cair,04/07/2025,110/70,36,37,99,Diare
+ANK0358,11,Laki-laki,Tapanuli Utara,Siborongborong,8.8,75.0,ASI,5,Air Sumur,Ya,Ya,Sudah,7,Cair,20/10/2025,100/60,27,37,99,Diare
+ANK0359,6,Laki-laki,Tapanuli Utara,Parmonangan,6.9,62.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,5,Cair,23/05/2025,100/70,22,37,99,Diare
+ANK0360,2,Laki-laki,Tapanuli Utara,Pangaribuan,8.3,74.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Belum,5,Cair,16/01/2025,100/60,22,37,99,Diare
+ANK0361,5,Laki-laki,Tapanuli Utara,Garoga,8.5,78.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,10,Cair,09/04/2025,100/60,32,37.2,99,Diare
+ANK0362,3,Laki-laki,Tapanuli Utara,Pangaribuan,7.6,74.0,ASI,5,Air PDAM,Ya,Ya,Sudah,6,Cair,18/01/2025,110/70,28,36.8,98,Diare
+ANK0363,9,Laki-laki,Tapanuli Utara,Muara,7.5,75.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,8,Cair,14/07/2025,120/80,22,36.6,99,Diare
+ANK0364,9,Laki-laki,Tapanuli Utara,Pahae Julu,5.3,63.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,8,Cair,07/07/2025,90/60,48,37,98,Diare
+ANK0365,8,Perempuan,Tapanuli Utara,Siborongborong,8.8,74.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Belum,8,Cair,04/06/2025,80/60,22,37.4,99,Diare
+ANK0366,8,Perempuan,Tapanuli Utara,Siborongborong,12.2,96.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Sudah,4,Cair,11/06/2025,110/70,24,39,98,Diare
+ANK0367,14,Perempuan,Tapanuli Utara,Siborongborong,11.2,84.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Belum,9,Lembek,15/12/2025,100/70,26,37.8,99,Diare
+ANK0368,12,Laki-laki,Tapanuli Utara,Purba Tua,7.0,75.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,7,Cair,30/10/2025,90/60,24,36.8,99,Diare
+ANK0369,10,Perempuan,Tapanuli Utara,Adian Koting,6.7,64.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Belum,9,Cair,27/08/2025,100/70,24,37,99,Diare
+ANK0370,11,Laki-laki,Tapanuli Utara,Pahae Julu,9.9,77.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,9,Cair,17/09/2025,100/60,32,39.6,99,Diare
+ANK0371,12,Laki-laki,Tapanuli Utara,Siborongborong,10.5,86.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,7,Lembek,07/10/2025,100/70,40,38,99,Diare
+ANK0372,11,Perempuan,Tapanuli Utara,Purba Tua,6.8,68.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,4,Cair,30/08/2025,100/60,22,37,99,Diare
+ANK0373,13,Perempuan,Tapanuli Utara,Siborongborong,12.2,95.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,5,Cair,30/10/2025,90/60,28,37,99,Diare
+ANK0374,12,Laki-laki,Tapanuli Utara,Sipahutar,6.2,68.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,9,Cair,06/09/2025,100/60,22,37,99,Diare
+ANK0375,4,Perempuan,Tapanuli Utara,Sipahutar,13.5,97.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Sudah,6,Cair,20/01/2025,110/80,22,37,100,Diare
+ANK0376,9,Laki-laki,Tapanuli Utara,Pangaribuan,9.5,84.0,ASI + MPASI,5,Air kemasan,Ya,Ya,Sudah,7,Cair,06/05/2025,90/60,28,36.9,97,Diare
+ANK0377,6,Perempuan,Tapanuli Utara,Siborongborong,6.0,68.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Sudah,7,Lembek,20/02/2025,100/60,22,37,99,Diare
+ANK0378,5,Perempuan,Tapanuli Utara,Simangumban,7.4,69.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,6,Lembek,15/01/2025,100/60,42,36.8,99,Diare
+ANK0379,7,Laki-laki,Tapanuli Utara,Sipahutar,6.3,68.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Belum,6,Lembek,11/03/2025,100/60,24,36.8,98,Diare
+ANK0380,12,Laki-laki,Tapanuli Utara,Siborongborong,13.2,100.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Tidak,Sudah,6,Lembek,27/08/2025,80/60,22,37.6,99,Diare
+ANK0381,13,Laki-laki,Tapanuli Utara,Siborongborong,8.8,76.0,Susu formula + MPASI,4,Air PDAM,Tidak,Ya,Sudah,4,Lembek,03/09/2025,100/60,22,37,99,Diare
+ANK0382,7,Perempuan,Tapanuli Utara,Siborongborong,9.0,77.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,6,Cair,26/03/2025,100/60,28,36.8,98,Diare
+ANK0383,12,Perempuan,Tapanuli Utara,Pangaribuan,8.5,72.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,9,Lembek,22/07/2025,110/80,22,36,98,Diare
+ANK0384,14,Perempuan,Tapanuli Utara,Muara,6.6,67.0,ASI,4,Air Sumur,Ya,Tidak,Sudah,5,Cair,09/09/2025,100/70,22,36,98,Diare
+ANK0385,14,Laki-laki,Tapanuli Utara,Siatas Barita,9.0,81.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,9,Cair,09/09/2025,100/60,26,37,99,Diare
+ANK0386,11,Perempuan,Tapanuli Utara,Parmonangan,11.3,85.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Sudah,6,Lembek,25/06/2025,110/70,28,36,99,Diare
+ANK0387,7,Laki-laki,Tapanuli Utara,Siborongborong,12.3,92.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,4,Cair,15/02/2025,100/70,32,36.8,99,Diare
+ANK0388,16,Perempuan,Tapanuli Utara,Pangaribuan,7.6,73.0,ASI + MPASI,4,Air Sumur,Ya,Tidak,Sudah,6,Cair,30/10/2025,100/60,24,36,99,Diare
+ANK0389,11,Perempuan,Tapanuli Utara,Siatas Barita,12.2,92.0,Susu formula + MPASI,4,Air PDAM,Ya,Tidak,Belum,6,Cair,09/05/2025,100/60,22,36.6,99,Diare
+ANK0390,11,Perempuan,Tapanuli Utara,Siatas Barita,6.6,69.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Belum,6,Cair,02/05/2025,100/70,24,36.8,99,Diare
+ANK0391,16,Perempuan,Tapanuli Utara,Pahae Julu,8.3,79.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,9,Cair,22/10/2025,100/60,32,36.5,100,Diare
+ANK0392,13,Laki-laki,Tapanuli Utara,Siborongborong,7.6,75.0,ASI,3,Air Sumur,Ya,Ya,Belum,6,Cair,10/06/2025,90/60,52,37,99,Diare
+ANK0393,15,Laki-laki,Tapanuli Utara,Purba Tua,11.2,88.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Belum,4,Cair,19/08/2025,90/60,24,37,99,Diare
+ANK0394,12,Perempuan,Tapanuli Utara,Adian Koting,9.9,79.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,9,Cair,06/05/2025,100/70,24,37,99,Diare
+ANK0395,15,Perempuan,Tapanuli Utara,Siborongborong,11.0,91.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,9,Lembek,01/08/2025,100/70,22,37.4,99,Diare
+ANK0396,12,Laki-laki,Tapanuli Utara,Siborongborong,11.0,86.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,4,Lembek,03/05/2025,90/60,22,37,99,Diare
+ANK0397,17,Perempuan,Tapanuli Utara,Sipahutar,8.5,74.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,8,Lembek,17/09/2025,100/70,24,36,99,Diare
+ANK0398,19,Laki-laki,Tapanuli Utara,Parmonangan,10.3,87.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,7,Cair,10/11/2025,100/60,28,36.9,99,Diare
+ANK0399,10,Laki-laki,Tapanuli Utara,Pahae Jae,5.0,62.0,ASI + MPASI,5,Air PDAM,Ya,Ya,Sudah,7,Cair,13/02/2025,100/60,24,37,99,Diare
+ANK0400,11,Perempuan,Tapanuli Utara,Siborongborong,6.1,64.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,5,Cair,15/02/2025,100/70,24,37,99,Diare
+ANK0401,10,Laki-laki,Tapanuli Utara,Muara,11.0,88.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,6,Cair,15/01/2025,100/70,22,36.5,99,Diare
+ANK0402,18,Laki-laki,Tapanuli Utara,Purba Tua,10.3,84.0,ASI + MPASI,3,Air kemasan,Tidak,Ya,Belum,4,Cair,15/09/2025,100/70,32,37,99,Diare
+ANK0403,18,Laki-laki,Tapanuli Utara,Pahae Jae,10.2,86.0,ASI,6,Air kemasan,Ya,Ya,Sudah,7,Cair,18/09/2025,100/60,48,37,99,Diare
+ANK0404,15,Laki-laki,Tapanuli Utara,Siborongborong,8.0,74.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,4,Cair,18/06/2025,100/60,27,37,98,Diare
+ANK0405,19,Perempuan,Tapanuli Utara,Purba Tua,8.1,77.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,5,Cair,23/09/2025,100/70,48,36.6,99,Diare
+ANK0406,12,Perempuan,Tapanuli Utara,Purba Tua,10.8,84.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Sudah,10,Cair,07/02/2025,90/60,24,39.8,98,Diare
+ANK0407,12,Perempuan,Tapanuli Utara,Pahae Julu,10.0,88.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,4,Lembek,18/02/2025,100/60,28,37,98,Diare
+ANK0408,15,Perempuan,Tapanuli Utara,Pahae Jae,8.5,75.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,4,Cair,22/05/2025,100/60,28,37,99,Diare
+ANK0409,15,Perempuan,Tapanuli Utara,Parmonangan,7.6,70.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Belum,8,Cair,27/05/2025,80/70,27,36,99,Diare
+ANK0410,17,Perempuan,Tapanuli Utara,Garoga,6.4,69.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Belum,10,Cair,21/07/2025,100/70,24,36.9,99,Diare
+ANK0411,18,Laki-laki,Tapanuli Utara,Garoga,6.4,69.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,7,Cair,21/07/2025,100/60,24,37,99,Diare
+ANK0412,18,Laki-laki,Tapanuli Utara,Siborongborong,7.0,70.0,ASI + MPASI,6,Air kemasan,Tidak,Tidak,Belum,6,Cair,14/07/2025,100/70,36,37,99,Diare
+ANK0413,21,Laki-laki,Tapanuli Utara,Pahae Julu,7.6,74.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,6,Cair,31/10/2025,90/60,32,37,99,Diare
+ANK0414,22,Laki-laki,Tapanuli Utara,Sipoholon,14.5,100.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Tidak,Sudah,8,Cair,07/11/2025,100/70,24,37,98,Diare
+ANK0415,18,Perempuan,Tapanuli Utara,Siborongborong,7.0,70.0,ASI + MPASI,4,Air kemasan,Ya,Ya,Belum,10,Cair,02/07/2025,100/60,22,36.6,99,Diare
+ANK0416,15,Perempuan,Tapanuli Utara,Purba Tua,6.9,65.0,ASI,4,Air kemasan,Ya,Tidak,Sudah,9,Cair,16/04/2025,100/60,28,36,99,Diare
+ANK0417,16,Perempuan,Tapanuli Utara,Siatas Barita,6.5,65.0,ASI + MPASI,3,Air Sumur,Tidak,Ya,Sudah,6,Cair,19/05/2025,100/60,24,37.4,99,Diare
+ANK0418,6,Laki-laki,Tapanuli Utara,Siborongborong,13.0,94.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Tidak,Sudah,5,Cair,06/05/2024,100/60,32,36.9,98,Diare
+ANK0419,9,Laki-laki,Tapanuli Utara,Siborongborong,7.7,75.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,5,Cair,06/08/2024,100/70,26,36.6,99,Diare
+ANK0420,6,Perempuan,Tapanuli Utara,Pahae Jae,6.2,71.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Sudah,5,Lembek,13/04/2024,100/60,24,36,98,Diare
+ANK0421,9,Perempuan,Tapanuli Utara,Pagaran,8.0,76.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Belum,7,Lembek,08/06/2024,100/60,22,37,99,Diare
+ANK0422,13,Laki-laki,Tapanuli Utara,Sipoholon,8.5,74.0,ASI + MPASI,6,Air kemasan,Ya,Ya,Sudah,9,Cair,08/10/2024,100/60,24,37,99,Diare
+ANK0423,7,Laki-laki,Tapanuli Utara,Siborongborong,7.5,76.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,6,Cair,18/02/2024,100/70,40,36.6,99,Diare
+ANK0424,8,Perempuan,Tapanuli Utara,Pahae Julu,6.4,70.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,5,Cair,23/03/2024,100/70,24,38.9,100,Diare
+ANK0425,14,Laki-laki,Tapanuli Utara,Pagaran,11.0,85.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,9,Lembek,01/07/2024,100/70,32,36.6,99,Diare
+ANK0426,16,Perempuan,Tapanuli Utara,Simangumban,6.3,62.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,9,Cair,10/09/2024,100/70,28,37,100,Diare
+ANK0427,10,Laki-laki,Tapanuli Utara,Siborongborong,9.3,80.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,4,Lembek,23/02/2024,100/70,32,37,100,Diare
+ANK0428,19,Laki-laki,Tapanuli Utara,Sipahutar,6.1,72.0,Susu formula + MPASI,4,Air Sumur,Ya,Tidak,Belum,6,Cair,10/11/2024,100/60,22,37,99,Diare
+ANK0429,15,Perempuan,Tapanuli Utara,Siborongborong,13.0,98.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,7,Cair,12/06/2024,90/60,22,37,99,Diare
+ANK0430,12,Perempuan,Tapanuli Utara,Parmonangan,14.5,104.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,8,Cair,22/03/2024,100/70,24,37.6,99,Diare
+ANK0431,12,Laki-laki,Tapanuli Utara,Garoga,12.2,92.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Belum,9,Cair,14/03/2024,100/70,22,37,98,Diare
+ANK0432,16,Perempuan,Tapanuli Utara,Sipoholon,10.2,82.0,ASI + MPASI,4,Air Sumur,Tidak,Ya,Belum,6,Cair,21/07/2024,100/70,22,37,98,Diare
+ANK0433,18,Perempuan,Tapanuli Utara,Pahae Jae,10.0,82.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Belum,4,Cair,21/08/2024,100/60,24,38.6,99,Diare
+ANK0434,14,Laki-laki,Tapanuli Utara,Adian Koting,5.7,62.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,5,Lembek,14/04/2024,100/60,24,36.8,99,Diare
+ANK0435,12,Laki-laki,Tapanuli Utara,Siborongborong,11.2,86.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Tidak,Belum,8,Cair,29/02/2024,90/60,48,37,99,Diare
+ANK0436,13,Perempuan,Tapanuli Utara,Siborongborong,7.5,73.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,7,Cair,17/02/2024,100/70,40,36.6,99,Diare
+ANK0437,14,Perempuan,Tapanuli Utara,Siborongborong,7.4,69.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Ya,Belum,7,Cair,21/03/2024,100/70,32,37,99,Diare
+ANK0438,23,Perempuan,Tapanuli Utara,Siborongborong,6.8,62.0,ASI,6,Air Sumur,Tidak,Ya,Sudah,9,Cair,06/11/2026,90/60,36,37,99,Diare
+ANK0439,17,Laki-laki,Tapanuli Utara,Sipoholon,10.3,85.0,ASI + MPASI,6,Air kemasan,Tidak,Ya,Sudah,6,Cair,22/05/2026,90/60,24,37,98,Diare
+ANK0440,22,Perempuan,Tapanuli Utara,Tarutung,5.5,60.0,ASI,3,Air PDAM,Ya,Ya,Belum,7,Cair,30/10/2026,100/70,32,37,99,Diare
+ANK0441,17,Laki-laki,Tapanuli Utara,Tarutung,10.3,87.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,8,Lembek,17/04/2026,100/60,28,37,99,Diare
+ANK0442,17,Laki-laki,Tapanuli Utara,Siborongborong,6.3,64.0,Susu formula + MPASI,5,Air PDAM,Ya,Tidak,Sudah,7,Cair,10/04/2026,100/60,36,36.8,99,Diare
+ANK0443,23,Laki-laki,Tapanuli Utara,Sipahutar,13.2,98.0,ASI,5,Air Sumur,Ya,Ya,Sudah,8,Cair,07/10/2026,100/60,24,37,99,Diare
+ANK0444,20,Laki-laki,Tapanuli Utara,Pahae Jae,9.9,82.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Sudah,4,Cair,14/06/2026,90/60,22,37,99,Diare
+ANK0445,21,Perempuan,Tapanuli Utara,Siborongborong,10.0,81.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Tidak,Sudah,5,Cair,20/07/2026,110/80,24,39,99,Diare
+ANK0446,17,Laki-laki,Tapanuli Utara,Garoga,8.8,73.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,10,Cair,29/03/2026,100/70,22,36,99,Diare
+ANK0447,15,Laki-laki,Tapanuli Utara,Pahae Julu,6.6,63.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,8,Cair,14/01/2026,90/60,28,37,99,Diare
+ANK0448,16,Perempuan,Tapanuli Utara,Siborongborong,6.8,70.0,Susu formula + MPASI,4,Air Sumur,Tidak,Ya,Sudah,10,Cair,14/01/2026,110/70,22,37,99,Diare
+ANK0449,22,Laki-laki,Tapanuli Utara,Parmonangan,10.1,87.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,7,Lembek,08/07/2026,100/60,28,36.8,96,Diare
+ANK0450,22,Laki-laki,Tapanuli Utara,Tarutung,10.2,81.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Belum,6,Cair,16/07/2026,80/60,24,37,99,Diare
+ANK0451,20,Perempuan,Tapanuli Utara,Sipahutar,10.3,83.0,Susu formula + MPASI,6,Air kemasan,Ya,Ya,Sudah,8,Cair,15/04/2026,90/60,22,37,99,Diare
+ANK0452,18,Laki-laki,Tapanuli Utara,Pahae Julu,11.5,88.0,ASI + MPASI,6,Air kemasan,Ya,Ya,Sudah,9,Cair,20/01/2026,100/70,22,37,99,Diare
+ANK0453,18,Laki-laki,Tapanuli Utara,Sipoholon,6.1,68.0,ASI,6,Air PDAM,Ya,Ya,Sudah,4,Cair,23/01/2026,100/60,27,36.8,99,Diare
+ANK0454,22,Laki-laki,Tapanuli Utara,Siatas Barita,10.1,83.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Tidak,Belum,6,Lembek,12/05/2026,100/70,24,37,99,Diare
+ANK0455,19,Laki-laki,Tapanuli Utara,Sipahutar,5.3,59.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,6,Lembek,12/02/2026,100/70,24,37,99,Diare
+ANK0456,21,Laki-laki,Tapanuli Utara,Pagaran,14.0,106.0,ASI + MPASI,3,Air Sumur,Tidak,Ya,Sudah,9,Cair,27/04/2026,90/60,22,37.9,99,Diare
+ANK0457,28,Laki-laki,Tapanuli Utara,Pahae Julu,13.5,92.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Belum,10,Lembek,15/10/2026,100/70,22,36.6,99,Diare
+ANK0458,24,Perempuan,Tapanuli Utara,Siborongborong,10.8,84.0,Susu formula + MPASI,6,Air PDAM,Ya,Ya,Sudah,6,Cair,05/05/2026,100/70,24,36.7,99,Diare
+ANK0459,23,Perempuan,Tapanuli Utara,Sipoholon,7.6,70.0,ASI,6,Air kemasan,Ya,Ya,Sudah,9,Cair,28/04/2026,100/70,32,36.9,99,Diare
+ANK0460,22,Perempuan,Tapanuli Utara,Pahae Jae,10.0,85.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Sudah,6,Cair,06/03/2026,90/60,24,36.9,99,Diare
+ANK0461,25,Laki-laki,Tapanuli Utara,Pahae Jae,6.1,67.0,ASI,3,Air PDAM,Tidak,Ya,Belum,10,Cair,24/06/2026,100/60,22,36.8,99,Diare
+ANK0462,26,Laki-laki,Tapanuli Utara,Muara,8.5,75.0,ASI + MPASI,3,Air kemasan,Ya,Ya,Sudah,7,Cair,26/07/2026,100/60,32,36.6,96,Diare
+ANK0463,26,Laki-laki,Tapanuli Utara,Siborongborong,6.8,65.0,ASI,5,Air kemasan,Ya,Ya,Sudah,6,Cair,29/07/2026,120/80,48,38,98,Diare
+ANK0464,21,Laki-laki,Tapanuli Utara,Pahae Jae,8.0,77.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,6,Lembek,18/02/2026,100/70,24,36.8,99,Diare
+ANK0465,21,Perempuan,Tapanuli Utara,Pagaran,6.6,70.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,10,Cair,04/02/2026,90/60,22,37,99,Diare
+ANK0466,24,Perempuan,Tapanuli Utara,Siborongborong,10.5,81.0,ASI + MPASI,3,Air Sumur,Tidak,Ya,Sudah,10,Cair,30/05/2026,100/70,32,37,99,Diare
+ANK0467,20,Perempuan,Tapanuli Utara,Sipahutar,8.3,73.0,ASI + MPASI,6,Air kemasan,Ya,Tidak,Belum,9,Cair,13/01/2026,100/70,22,37.6,99,Diare
+ANK0468,28,Laki-laki,Tapanuli Utara,Pagaran,11.5,91.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Sudah,7,Cair,10/08/2026,100/70,32,37,99,Diare
+ANK0469,29,Laki-laki,Tapanuli Utara,Siborongborong,9.9,83.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Belum,5,Cair,24/09/2026,100/70,22,37,99,Diare
+ANK0470,29,Laki-laki,Tapanuli Utara,Parmonangan,9.8,76.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Tidak,Belum,8,Cair,17/09/2026,100/60,24,39,97,Diare
+ANK0471,22,Laki-laki,Tapanuli Utara,Sipoholon,9.0,81.0,Susu formula + MPASI,6,Air PDAM,Ya,Ya,Belum,9,Cair,25/02/2026,100/60,32,36.7,99,Diare
+ANK0472,24,Laki-laki,Tapanuli Utara,Pahae Jae,7.7,72.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,10,Cair,02/04/2026,100/60,24,38.9,99,Diare
+ANK0473,26,Laki-laki,Tapanuli Utara,Siborongborong,7.2,70.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Belum,5,Cair,06/06/2026,100/60,24,37.4,99,Diare
+ANK0474,21,Perempuan,Tapanuli Utara,Siborongborong,8.0,76.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,8,Cair,08/01/2026,90/70,24,37,99,Diare
+ANK0475,23,Perempuan,Tapanuli Utara,Pahae Jae,6.4,62.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Tidak,Sudah,6,Cair,07/03/2026,100/70,24,37.2,99,Diare
+ANK0476,27,Perempuan,Tapanuli Utara,Simangumban,14.5,104.0,ASI,6,Air PDAM,Ya,Tidak,Sudah,9,Cair,04/06/2026,100/60,40,37,98,Diare
+ANK0477,28,Laki-laki,Tapanuli Utara,Siborongborong,8.1,76.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,4,Lembek,08/07/2026,90/60,22,36.8,99,Diare
+ANK0478,26,Perempuan,Tapanuli Utara,Pahae Jae,9.8,77.0,ASI + MPASI,4,Air Sumur,Ya,Tidak,Belum,9,Lembek,21/03/2026,100/70,52,36.9,99,Diare
+ANK0479,21,Perempuan,Tapanuli Utara,Siborongborong,10.5,88.0,ASI + MPASI,4,Air kemasan,Tidak,Tidak,Sudah,9,Cair,18/09/2025,90/60,40,37,99,Diare
+ANK0480,21,Perempuan,Tapanuli Utara,Pangaribuan,6.7,67.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,6,Cair,18/09/2025,100/70,32,37,98,Diare
+ANK0481,17,Laki-laki,Tapanuli Utara,Tarutung,11.5,90.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,8,Lembek,21/05/2025,80/70,24,37,99,Diare
+ANK0482,17,Laki-laki,Tapanuli Utara,Muara,10.8,88.0,ASI + MPASI,4,Air PDAM,Tidak,Ya,Belum,4,Lembek,14/05/2025,100/60,32,36.9,99,Diare
+ANK0483,21,Perempuan,Tapanuli Utara,Purba Tua,10.5,84.0,ASI,3,Air Sumur,Ya,Tidak,Belum,10,Cair,11/09/2025,100/70,22,37.4,99,Diare
+ANK0484,24,Perempuan,Tapanuli Utara,Pangaribuan,7.0,75.0,ASI,3,Air PDAM,Ya,Ya,Sudah,7,Cair,22/12/2025,100/70,32,36.9,99,Diare
+ANK0485,24,Perempuan,Tapanuli Utara,Tarutung,10.1,87.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Tidak,Sudah,9,Cair,23/12/2025,100/70,22,37,99,Diare
+ANK0486,17,Laki-laki,Tapanuli Utara,Siborongborong,7.6,74.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Belum,7,Lembek,08/04/2025,100/70,28,36.9,98,Diare
+ANK0487,19,Laki-laki,Tapanuli Utara,Muara,8.5,80.0,ASI + MPASI,5,Air Sumur,Ya,Tidak,Belum,8,Lembek,28/06/2025,100/60,48,39.8,99,Diare
+ANK0488,20,Laki-laki,Tapanuli Utara,Tarutung,7.6,75.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,7,Cair,02/07/2025,90/60,32,37,97,Diare
+ANK0489,25,Laki-laki,Tapanuli Utara,Tarutung,12.3,90.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,7,Cair,19/12/2025,90/60,26,37,99,Diare
+ANK0490,24,Laki-laki,Tapanuli Utara,Pahae Jae,14.0,106.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,7,Cair,21/10/2025,100/60,24,37,99,Diare
+ANK0491,19,Perempuan,Tapanuli Utara,Pahae Jae,6.7,66.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Sudah,7,Cair,28/05/2025,90/60,48,36.9,99,Diare
+ANK0492,19,Laki-laki,Tapanuli Utara,Pahae Julu,8.8,75.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,8,Cair,07/05/2025,90/70,18,37,98,Diare
+ANK0493,18,Perempuan,Tapanuli Utara,Siatas Barita,9.2,80.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Tidak,Sudah,10,Cair,12/04/2025,100/60,40,36.8,99,Diare
+ANK0494,18,Perempuan,Tapanuli Utara,Garoga,7.0,76.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Belum,6,Cair,16/04/2025,100/70,22,37,99,Diare
+ANK0495,17,Laki-laki,Tapanuli Utara,Purba Tua,13.5,95.0,ASI + MPASI,5,Air Sumur,Tidak,Ya,Sudah,6,Cair,03/03/2025,100/60,28,37,99,Diare
+ANK0496,17,Laki-laki,Tapanuli Utara,Muara,5.5,60.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Tidak,Belum,10,Cair,10/03/2025,80/70,22,36.8,98,Diare
+ANK0497,19,Laki-laki,Tapanuli Utara,Pahae Julu,11.3,91.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Sudah,6,Cair,28/05/2025,100/60,24,37,99,Diare
+ANK0498,20,Laki-laki,Tapanuli Utara,Pangaribuan,9.2,84.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,10,Cair,04/06/2025,110/70,32,37,99,Diare
+ANK0499,18,Perempuan,Tapanuli Utara,Pangaribuan,6.7,67.0,ASI,4,Air Sumur,Ya,Ya,Belum,10,Lembek,07/03/2025,90/60,32,37,99,Diare
+ANK0500,18,Perempuan,Tapanuli Utara,Siborongborong,6.5,67.0,ASI + MPASI,6,Air kemasan,Ya,Ya,Belum,7,Cair,17/03/2025,90/60,24,38.2,98,Diare
+ANK0501,16,Laki-laki,Tapanuli Utara,Pahae Jae,8.5,79.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Sudah,6,Cair,20/01/2025,100/60,22,36.9,99,Diare
+ANK0502,25,Perempuan,Tapanuli Utara,Sipoholon,6.2,67.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Belum,8,Cair,14/10/2025,90/60,32,37,99,Diare
+ANK0503,24,Laki-laki,Tapanuli Utara,Parmonangan,5.0,63.0,ASI + MPASI,5,Air PDAM,Ya,Ya,Sudah,7,Lembek,01/08/2025,100/70,24,36.8,99,Diare
+ANK0504,25,Laki-laki,Tapanuli Utara,Muara,8.8,80.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,10,Cair,16/09/2025,90/60,22,36.9,99,Diare
+ANK0505,22,Laki-laki,Tapanuli Utara,Siborongborong,10.8,86.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,9,Cair,30/06/2025,100/60,32,37,99,Diare
+ANK0506,26,Perempuan,Tapanuli Utara,Sipahutar,8.5,77.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Belum,8,Cair,29/09/2025,90/70,32,37,99,Diare
+ANK0507,23,Laki-laki,Tapanuli Utara,Pagaran,8.8,73.0,Susu formula + MPASI,6,Air kemasan,Ya,Ya,Belum,5,Cair,26/06/2025,100/60,24,36.6,99,Diare
+ANK0508,27,Perempuan,Tapanuli Utara,Pahae Jae,6.3,71.0,ASI,5,Air kemasan,Ya,Ya,Sudah,4,Cair,07/09/2025,90/60,48,36.6,99,Diare
+ANK0509,27,Perempuan,Tapanuli Utara,Pangaribuan,8.3,77.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Tidak,Belum,9,Cair,12/09/2025,100/60,48,37,99,Diare
+ANK0510,27,Perempuan,Tapanuli Utara,Pahae Jae,12.5,88.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,9,Cair,09/09/2025,80/70,40,36.9,98,Diare
+ANK0511,22,Laki-laki,Tapanuli Utara,Siborongborong,7.4,73.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,7,Lembek,17/03/2025,100/70,22,37,99,Diare
+ANK0512,26,Laki-laki,Tapanuli Utara,Tarutung,7.3,74.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,7,Cair,28/06/2025,90/60,32,36.6,99,Diare
+ANK0513,30,Laki-laki,Tapanuli Utara,Siatas Barita,6.2,70.0,Susu formula + MPASI,5,Air kemasan,Ya,Tidak,Belum,5,Cair,06/09/2025,100/60,32,37.4,99,Diare
+ANK0514,30,Laki-laki,Tapanuli Utara,Siborongborong,10.2,81.0,ASI + MPASI,3,Air PDAM,Ya,Ya,Sudah,10,Cair,29/09/2025,100/60,28,38.9,99,Diare
+ANK0515,26,Perempuan,Tapanuli Utara,Sipahutar,5.3,58.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Sudah,10,Cair,14/04/2025,100/70,32,37,99,Diare
+ANK0516,24,Laki-laki,Tapanuli Utara,Siborongborong,8.0,75.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Tidak,Sudah,4,Lembek,19/02/2025,90/60,22,36.9,99,Diare
+ANK0517,31,Laki-laki,Tapanuli Utara,Siatas Barita,6.7,64.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Sudah,4,Cair,20/09/2025,90/60,24,37,98,Diare
+ANK0518,26,Laki-laki,Tapanuli Utara,Muara,13.5,98.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,7,Cair,11/04/2025,100/70,22,37,99,Diare
+ANK0519,31,Perempuan,Tapanuli Utara,Siborongborong,6.8,64.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,4,Cair,13/09/2025,110/80,32,37,98,Diare
+ANK0520,32,Perempuan,Tapanuli Utara,Adian Koting,9.2,81.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,10,Cair,26/09/2025,100/70,22,37,99,Diare
+ANK0521,32,Perempuan,Tapanuli Utara,Purba Tua,11.0,91.0,ASI + MPASI,6,Air PDAM,Tidak,Ya,Sudah,6,Cair,23/09/2025,90/60,24,37,99,Diare
+ANK0522,14,Perempuan,Tapanuli Utara,Siborongborong,7.3,72.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Belum,9,Cair,15/02/2024,100/60,22,37,99,Diare
+ANK0523,22,Perempuan,Tapanuli Utara,Sipahutar,10.5,82.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,10,Lembek,03/10/2024,100/60,22,36.9,99,Diare
+ANK0524,19,Laki-laki,Tapanuli Utara,Siborongborong,9.3,80.0,ASI,6,Air Sumur,Ya,Tidak,Sudah,10,Lembek,04/03/2024,100/70,24,37,99,Diare
+ANK0525,24,Perempuan,Tapanuli Utara,Tarutung,6.3,68.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,6,Cair,08/06/2024,100/70,28,37,99,Diare
+ANK0526,27,Perempuan,Tapanuli Utara,Siborongborong,10.2,88.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,10,Cair,16/09/2024,100/60,22,37,99,Diare
+ANK0527,29,Perempuan,Tapanuli Utara,Pahae Jae,8.1,77.0,Susu formula + MPASI,3,Air Sumur,Ya,Tidak,Belum,8,Cair,27/08/2024,100/70,24,36.9,98,Diare
+ANK0528,25,Perempuan,Tapanuli Utara,Siatas Barita,10.3,82.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Tidak,Belum,5,Cair,15/02/2024,100/60,28,37,99,Diare
+ANK0529,28,Laki-laki,Tapanuli Utara,Sipahutar,7.0,76.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Belum,5,Cair,28/05/2024,100/60,32,37,99,Diare
+ANK0530,31,Laki-laki,Tapanuli Utara,Pahae Julu,6.2,64.0,ASI + MPASI,3,Air PDAM,Ya,Ya,Belum,7,Cair,14/07/2026,90/60,40,36.5,98,Diare
+ANK0531,26,Laki-laki,Tapanuli Utara,Pagaran,8.8,77.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Sudah,10,Cair,18/02/2026,90/60,28,37,99,Diare
+ANK0532,25,Laki-laki,Tapanuli Utara,Tarutung,5.3,65.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,7,Cair,13/01/2026,90/60,40,36.9,99,Diare
+ANK0533,29,Laki-laki,Tapanuli Utara,Siborongborong,9.5,78.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,9,Cair,05/05/2026,90/60,28,37,99,Diare
+ANK0534,28,Laki-laki,Tapanuli Utara,Pagaran,6.3,70.0,Nasi/bubur + lauk,3,Air kemasan,Tidak,Ya,Belum,4,Cair,18/04/2026,100/70,22,39.8,98,Diare
+ANK0535,26,Laki-laki,Tapanuli Utara,Siborongborong,14.5,104.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,6,Cair,08/02/2026,100/70,24,36.8,98,Diare
+ANK0536,26,Perempuan,Tapanuli Utara,Tarutung,12.2,94.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,6,Cair,22/01/2026,120/80,24,36.8,99,Diare
+ANK0537,29,Laki-laki,Tapanuli Utara,Parmonangan,9.3,79.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Tidak,Belum,6,Lembek,07/04/2026,100/60,22,36,99,Diare
+ANK0538,27,Laki-laki,Tapanuli Utara,Simangumban,7.0,73.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Sudah,5,Cair,16/02/2026,100/70,22,36.9,98,Diare
+ANK0539,27,Laki-laki,Tapanuli Utara,Siborongborong,6.3,70.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Belum,8,Cair,13/01/2026,110/80,36,37,99,Diare
+ANK0540,28,Laki-laki,Tapanuli Utara,Simangumban,6.2,71.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,8,Cair,24/02/2026,100/70,18,36.8,99,Diare
+ANK0541,34,Laki-laki,Tapanuli Utara,Pangaribuan,5.5,60.0,ASI,4,Air PDAM,Ya,Ya,Belum,5,Cair,26/08/2026,100/70,48,36.8,98,Diare
+ANK0542,27,Laki-laki,Tapanuli Utara,Sipoholon,5.5,62.0,ASI + MPASI,6,Air Sumur,Tidak,Ya,Sudah,4,Cair,07/01/2026,100/60,22,37.4,99,Diare
+ANK0543,30,Perempuan,Tapanuli Utara,Siborongborong,6.1,71.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Belum,8,Lembek,20/04/2026,100/70,22,36.9,99,Diare
+ANK0544,29,Perempuan,Tapanuli Utara,Garoga,10.1,83.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,7,Cair,31/03/2026,100/60,36,36.6,99,Diare
+ANK0545,37,Laki-laki,Tapanuli Utara,Siborongborong,6.5,70.0,ASI,6,Air kemasan,Tidak,Ya,Sudah,5,Lembek,05/10/2026,100/60,40,37,99,Diare
+ANK0546,37,Laki-laki,Tapanuli Utara,Purba Tua,12.0,92.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,9,Cair,04/10/2026,100/60,24,36.6,99,Diare
+ANK0547,32,Laki-laki,Tapanuli Utara,Pahae Julu,6.8,65.0,Susu formula + MPASI,5,Air PDAM,Tidak,Ya,Sudah,7,Lembek,08/04/2026,90/60,32,36.8,99,Diare
+ANK0548,32,Laki-laki,Tapanuli Utara,Pahae Julu,9.3,78.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Belum,9,Cair,15/04/2026,90/70,22,37,99,Diare
+ANK0549,32,Laki-laki,Tapanuli Utara,Pahae Jae,9.3,77.0,ASI,6,Air Sumur,Ya,Ya,Sudah,10,Lembek,22/04/2026,100/70,48,37,99,Diare
+ANK0550,33,Perempuan,Tapanuli Utara,Siborongborong,6.7,70.0,ASI,4,Air Sumur,Ya,Ya,Sudah,6,Cair,30/05/2026,100/60,28,37,99,Diare
+ANK0551,38,Perempuan,Tapanuli Utara,Garoga,6.3,69.0,ASI,6,Air kemasan,Tidak,Ya,Sudah,4,Cair,06/09/2026,90/60,24,38,100,Diare
+ANK0552,40,Laki-laki,Tapanuli Utara,Pagaran,9.3,80.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Belum,6,Lembek,29/11/2026,100/70,28,37,99,Diare
+ANK0553,31,Laki-laki,Tapanuli Utara,Siborongborong,13.2,95.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,9,Cair,06/02/2026,100/60,24,36,99,Diare
+ANK0554,32,Perempuan,Tapanuli Utara,Sipahutar,12.5,89.0,ASI + MPASI,5,Air kemasan,Ya,Tidak,Sudah,9,Lembek,14/02/2026,100/60,22,37,98,Diare
+ANK0555,40,Laki-laki,Tapanuli Utara,Purba Tua,6.3,70.0,ASI,5,Air Sumur,Ya,Ya,Belum,7,Cair,12/09/2026,90/60,48,36.8,99,Diare
+ANK0556,34,Perempuan,Tapanuli Utara,Sipahutar,14.0,100.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Sudah,5,Cair,31/03/2026,100/70,18,36.5,99,Diare
+ANK0557,33,Perempuan,Tapanuli Utara,Simangumban,9.0,77.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,10,Cair,09/02/2026,100/60,22,37,98,Diare
+ANK0558,34,Laki-laki,Tapanuli Utara,Garoga,10.8,80.0,ASI,4,Air kemasan,Ya,Ya,Sudah,4,Lembek,21/02/2026,110/80,22,36.7,99,Diare
+ANK0559,37,Laki-laki,Tapanuli Utara,Pahae Jae,8.3,79.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Belum,7,Cair,01/04/2026,80/60,32,36.6,99,Diare
+ANK0560,43,Laki-laki,Tapanuli Utara,Garoga,8.8,72.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,8,Cair,21/10/2026,100/60,28,37,99,Diare
+ANK0561,37,Laki-laki,Tapanuli Utara,Parmonangan,10.3,82.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Ya,Sudah,9,Cair,30/03/2026,100/70,22,37,99,Diare
+ANK0562,41,Perempuan,Tapanuli Utara,Muara,6.4,63.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,4,Cair,10/06/2026,100/60,28,37,98,Diare
+ANK0563,41,Perempuan,Tapanuli Utara,Siborongborong,8.1,80.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Sudah,6,Cair,17/06/2026,110/80,22,36.6,99,Diare
+ANK0564,34,Laki-laki,Tapanuli Utara,Siborongborong,6.2,64.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Belum,8,Cair,01/10/2025,90/60,24,37,99,Diare
+ANK0565,37,Perempuan,Tapanuli Utara,Siatas Barita,6.5,66.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,8,Cair,29/12/2025,100/60,48,39,99,Diare
+ANK0566,35,Laki-laki,Tapanuli Utara,Purba Tua,9.9,84.0,Susu formula + MPASI,5,Air PDAM,Tidak,Ya,Belum,10,Cair,20/10/2025,100/70,24,37,99,Diare
+ANK0567,26,Laki-laki,Tapanuli Utara,Siatas Barita,9.8,81.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,10,Cair,16/01/2025,100/60,28,39.8,99,Diare
+ANK0568,34,Laki-laki,Tapanuli Utara,Siborongborong,9.8,81.0,ASI + MPASI,5,Air PDAM,Tidak,Ya,Sudah,8,Cair,28/08/2025,100/60,22,37.8,99,Diare
+ANK0569,35,Perempuan,Tapanuli Utara,Pahae Jae,15.0,101.0,Nasi/bubur + lauk,4,Air kemasan,Tidak,Ya,Belum,5,Cair,24/09/2025,110/80,24,37,98,Diare
+ANK0570,31,Laki-laki,Tapanuli Utara,Pahae Julu,5.5,63.0,ASI,5,Air PDAM,Ya,Ya,Sudah,8,Cair,31/05/2025,100/70,28,39.8,99,Diare
+ANK0571,31,Perempuan,Tapanuli Utara,Siborongborong,10.2,84.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Sudah,9,Cair,31/05/2025,100/60,32,36.9,99,Diare
+ANK0572,31,Perempuan,Tapanuli Utara,Purba Tua,9.0,77.0,ASI,3,Air PDAM,Ya,Ya,Sudah,9,Cair,31/05/2025,100/60,22,36.6,99,Diare
+ANK0573,29,Perempuan,Tapanuli Utara,Purba Tua,12.5,95.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,9,Cair,17/01/2025,90/60,22,37,99,Diare
+ANK0574,37,Laki-laki,Tapanuli Utara,Pangaribuan,8.8,72.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,6,Cair,08/09/2025,120/80,24,36,98,Diare
+ANK0575,29,Perempuan,Tapanuli Utara,Pahae Julu,7.0,76.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,4,Cair,13/01/2025,100/60,32,37,99,Diare
+ANK0576,30,Perempuan,Tapanuli Utara,Parmonangan,6.1,69.0,ASI + MPASI,4,Air kemasan,Tidak,Ya,Sudah,9,Cair,25/02/2025,100/60,32,37,99,Diare
+ANK0577,37,Laki-laki,Tapanuli Utara,Pangaribuan,7.7,73.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,4,Cair,22/09/2025,100/60,36,37,99,Diare
+ANK0578,37,Laki-laki,Tapanuli Utara,Siborongborong,5.7,64.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,6,Cair,01/07/2025,110/70,22,36.6,99,Diare
+ANK0579,36,Laki-laki,Tapanuli Utara,Purba Tua,6.5,70.0,ASI + MPASI,4,Air kemasan,Tidak,Ya,Belum,5,Cair,31/05/2025,110/70,32,36,99,Diare
+ANK0580,41,Laki-laki,Tapanuli Utara,Siborongborong,6.0,70.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Belum,5,Lembek,13/10/2025,100/70,40,36.8,99,Diare
+ANK0581,40,Perempuan,Tapanuli Utara,Pahae Jae,7.2,73.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,8,Cair,20/08/2025,100/60,28,37,97,Diare
+ANK0582,37,Laki-laki,Tapanuli Utara,Garoga,8.5,78.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,10,Cair,02/05/2025,100/60,36,37,99,Diare
+ANK0583,39,Laki-laki,Tapanuli Utara,Parmonangan,5.0,60.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Sudah,6,Cair,23/06/2025,100/70,22,37,95,Diare
+ANK0584,44,Laki-laki,Tapanuli Utara,Siborongborong,6.5,67.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,10,Cair,24/11/2025,100/60,22,36.7,99,Diare
+ANK0585,37,Perempuan,Tapanuli Utara,Siborongborong,6.4,69.0,Susu formula + MPASI,5,Air Sumur,Tidak,Ya,Sudah,9,Cair,16/04/2025,90/60,40,37,98,Diare
+ANK0586,43,Laki-laki,Tapanuli Utara,Siborongborong,6.5,62.0,ASI + MPASI,3,Air kemasan,Tidak,Ya,Sudah,10,Cair,25/09/2025,100/60,22,36.8,99,Diare
+ANK0587,41,Laki-laki,Tapanuli Utara,Purba Tua,14.0,100.0,ASI,3,Air Sumur,Ya,Tidak,Sudah,7,Cair,24/06/2025,100/60,24,37,99,Diare
+ANK0588,35,Perempuan,Tapanuli Utara,Siborongborong,7.5,68.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Tidak,Sudah,5,Cair,15/10/2024,100/70,22,36.8,99,Diare
+ANK0589,33,Laki-laki,Tapanuli Utara,Muara,12.0,89.0,ASI,6,Air Sumur,Ya,Ya,Belum,10,Cair,28/08/2024,100/60,24,37,99,Diare
+ANK0590,37,Perempuan,Tapanuli Utara,Siborongborong,10.8,84.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,10,Cair,03/10/2024,100/70,24,37.8,99,Diare
+ANK0591,32,Laki-laki,Tapanuli Utara,Purba Tua,11.5,89.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,4,Cair,06/02/2024,100/70,28,36.6,98,Diare
+ANK0592,37,Perempuan,Tapanuli Utara,Sipoholon,11.5,86.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,4,Cair,25/02/2024,100/60,24,37,99,Diare
+ANK0593,41,Laki-laki,Tapanuli Utara,Adian Koting,5.5,63.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Sudah,8,Cair,01/06/2024,90/60,32,36.9,99,Diare
+ANK0594,46,Laki-laki,Tapanuli Utara,Siborongborong,12.0,90.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Belum,7,Cair,08/10/2026,100/70,48,36.9,98,Diare
+ANK0595,38,Laki-laki,Tapanuli Utara,Pangaribuan,5.3,58.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Sudah,9,Cair,28/02/2026,100/70,32,37,99,Diare
+ANK0596,40,Laki-laki,Tapanuli Utara,Pahae Julu,9.5,79.0,ASI,6,Air PDAM,Tidak,Ya,Belum,8,Lembek,30/03/2026,90/60,24,39.5,99,Diare
+ANK0597,41,Perempuan,Tapanuli Utara,Siborongborong,11.0,90.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Sudah,10,Cair,30/03/2026,100/70,22,36.6,99,Diare
+ANK0598,48,Perempuan,Tapanuli Utara,Sipoholon,6.0,71.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Belum,4,Cair,21/10/2026,100/70,28,37,99,Diare
+ANK0599,48,Perempuan,Tapanuli Utara,Garoga,14.5,98.0,ASI + MPASI,3,Air Sumur,Ya,Tidak,Sudah,7,Cair,14/10/2026,100/60,24,37,98,Diare
+ANK0600,45,Laki-laki,Tapanuli Utara,Siborongborong,7.6,73.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Sudah,8,Cair,23/06/2026,90/60,22,36.8,99,Diare
+ANK0601,44,Perempuan,Tapanuli Utara,Pahae Jae,13.0,98.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Tidak,Sudah,8,Cair,18/05/2026,100/70,24,37,95,Diare
+ANK0602,50,Perempuan,Tapanuli Utara,Pangaribuan,14.5,102.0,Susu formula + MPASI,3,Air PDAM,Ya,Tidak,Sudah,9,Cair,04/10/2026,100/70,28,36.9,99,Diare
+ANK0603,44,Perempuan,Tapanuli Utara,Parmonangan,11.5,89.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,9,Cair,27/03/2026,80/70,32,37,99,Diare
+ANK0604,52,Laki-laki,Tapanuli Utara,Siborongborong,13.2,98.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,9,Lembek,27/09/2026,100/60,24,37,99,Diare
+ANK0605,48,Perempuan,Tapanuli Utara,Pangaribuan,8.8,79.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Sudah,9,Cair,18/05/2026,100/70,24,37,98,Diare
+ANK0606,51,Perempuan,Tapanuli Utara,Pahae Jae,12.3,95.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,4,Lembek,18/07/2026,100/60,40,36.9,99,Diare
+ANK0607,46,Laki-laki,Tapanuli Utara,Siatas Barita,10.2,87.0,ASI + MPASI,3,Air kemasan,Ya,Ya,Sudah,4,Cair,16/02/2026,100/70,24,37,99,Diare
+ANK0608,47,Laki-laki,Tapanuli Utara,Muara,8.5,79.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,6,Cair,22/03/2026,100/60,32,41,98,Diare
+ANK0609,47,Laki-laki,Tapanuli Utara,Pagaran,9.8,82.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,4,Cair,09/02/2026,100/70,22,36.8,99,Diare
+ANK0610,47,Perempuan,Tapanuli Utara,Garoga,10.0,82.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,5,Cair,24/02/2026,100/60,22,36.6,99,Diare
+ANK0611,54,Laki-laki,Tapanuli Utara,Sipahutar,9.0,84.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Sudah,7,Lembek,25/09/2026,100/70,32,37,98,Diare
+ANK0612,50,Perempuan,Tapanuli Utara,Pahae Julu,6.0,63.0,ASI + MPASI,6,Air kemasan,Tidak,Ya,Sudah,6,Cair,26/04/2026,100/60,42,36.6,99,Diare
+ANK0613,47,Laki-laki,Tapanuli Utara,Siborongborong,6.1,66.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,8,Cair,14/01/2026,100/70,24,37,99,Diare
+ANK0614,54,Laki-laki,Tapanuli Utara,Purba Tua,9.3,77.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,7,Cair,11/08/2026,100/70,32,37,99,Diare
+ANK0615,48,Laki-laki,Tapanuli Utara,Siborongborong,14.0,106.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,10,Cair,01/01/2026,100/60,24,36.6,99,Diare
+ANK0616,46,Perempuan,Tapanuli Utara,Pahae Jae,8.5,77.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Tidak,Belum,8,Cair,22/07/2025,100/70,22,37,99,Diare
+ANK0617,46,Perempuan,Tapanuli Utara,Muara,8.8,79.0,Nasi/bubur + lauk,3,Air PDAM,Tidak,Tidak,Sudah,6,Cair,21/07/2025,100/70,22,37,99,Diare
+ANK0618,46,Perempuan,Tapanuli Utara,Siatas Barita,12.3,88.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,9,Cair,14/07/2025,100/60,36,38.2,99,Diare
+ANK0619,42,Laki-laki,Tapanuli Utara,Tarutung,14.5,100.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,5,Lembek,19/02/2025,100/70,48,36.8,99,Diare
+ANK0620,49,Perempuan,Tapanuli Utara,Siborongborong,13.5,96.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,7,Cair,22/09/2025,100/60,22,36.6,98,Diare
+ANK0621,50,Perempuan,Tapanuli Utara,Siborongborong,9.9,80.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Ya,Sudah,10,Cair,08/08/2025,110/70,24,37,99,Diare
+ANK0622,49,Laki-laki,Tapanuli Utara,Siborongborong,8.8,79.0,Susu formula + MPASI,5,Air PDAM,Ya,Ya,Belum,4,Cair,15/06/2025,100/60,18,36.6,99,Diare
+ANK0623,45,Perempuan,Tapanuli Utara,Purba Tua,6.4,70.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Sudah,8,Cair,21/01/2025,110/80,40,36.8,98,Diare
+ANK0624,45,Perempuan,Tapanuli Utara,Pagaran,7.3,74.0,Susu formula + MPASI,6,Air PDAM,Ya,Ya,Belum,4,Cair,30/01/2025,100/60,22,37,99,Diare
+ANK0625,46,Perempuan,Tapanuli Utara,Pahae Jae,12.2,94.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Belum,6,Cair,17/02/2025,100/70,27,37,99,Diare
+ANK0626,53,Laki-laki,Tapanuli Utara,Adian Koting,6.3,68.0,ASI,6,Air PDAM,Tidak,Ya,Sudah,4,Cair,19/09/2025,100/60,24,37,99,Diare
+ANK0627,46,Laki-laki,Tapanuli Utara,Siborongborong,14.5,105.0,ASI,4,Air Sumur,Ya,Ya,Sudah,4,Cair,31/10/2024,120/80,24,37,98,Diare
+ANK0628,47,Laki-laki,Tapanuli Utara,Pahae Julu,5.3,59.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,9,Cair,23/10/2024,100/60,24,37,99,Diare
+ANK0629,45,Perempuan,Tapanuli Utara,Sipahutar,8.5,75.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Belum,4,Cair,02/08/2024,100/60,24,36,98,Diare
+ANK0630,45,Perempuan,Tapanuli Utara,Siborongborong,6.7,68.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Belum,5,Cair,02/08/2024,90/60,25,37,99,Diare
+ANK0631,46,Laki-laki,Tapanuli Utara,Pagaran,6.0,63.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Sudah,10,Cair,04/09/2024,100/70,32,36.7,98,Diare
+ANK0632,40,Perempuan,Tapanuli Utara,Simangumban,5.3,59.0,Susu formula + MPASI,4,Air kemasan,Tidak,Ya,Belum,4,Cair,12/03/2024,90/70,27,36.9,99,Diare
+ANK0633,42,Laki-laki,Tapanuli Utara,Sipoholon,7.2,71.0,Nasi/bubur + lauk,4,Air kemasan,Tidak,Ya,Belum,8,Cair,20/03/2024,100/60,24,37,99,Diare
+ANK0634,44,Perempuan,Tapanuli Utara,Parmonangan,8.5,73.0,ASI,4,Air kemasan,Ya,Tidak,Belum,10,Cair,21/02/2024,100/70,22,36.9,99,Diare
+ANK0635,54,Laki-laki,Tapanuli Utara,Sipahutar,12.3,91.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,6,Lembek,30/06/2026,100/60,22,36.6,99,Diare
+ANK0636,53,Laki-laki,Tapanuli Utara,Pagaran,14.5,98.0,Nasi/bubur + lauk,3,Air PDAM,Tidak,Ya,Sudah,10,Cair,28/03/2026,100/60,22,37,98,Diare
+ANK0637,4,Laki-laki,Tapanuli Utara,Siborongborong,6.7,64.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Tidak,Belum,6,Cair,22/10/2026,100/60,24,37.2,99,Diare
+ANK0638,58,Perempuan,Tapanuli Utara,Adian Koting,5.7,63.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,5,Lembek,25/04/2026,100/60,22,37.4,98,Diare
+ANK0639,14,Laki-laki,Tapanuli Utara,Pahae Julu,10.2,85.0,ASI,4,Air Sumur,Ya,Ya,Sudah,10,Lembek,24/11/2026,100/70,32,38,99,Diare
+ANK0640,58,Laki-laki,Tapanuli Utara,Pahae Jae,14.5,101.0,Susu formula + MPASI,3,Air kemasan,Ya,Tidak,Sudah,4,Lembek,23/02/2026,80/60,28,36.7,99,Diare
+ANK0641,4,Perempuan,Tapanuli Utara,Pahae Julu,7.2,74.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Belum,5,Cair,27/07/2026,100/70,24,37,99,Diare
+ANK0642,9,Laki-laki,Tapanuli Utara,Siborongborong,8.8,75.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Tidak,Sudah,6,Cair,27/09/2026,100/60,28,37,99,Diare
+ANK0643,58,Perempuan,Tapanuli Utara,Tarutung,6.3,69.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,8,Lembek,15/09/2025,90/60,40,37,99,Diare
+ANK0644,23,Laki-laki,Tapanuli Utara,Pahae Jae,12.0,93.0,ASI,4,Air Sumur,Ya,Ya,Sudah,4,Cair,03/11/2025,100/70,22,37,99,Diare
+ANK0645,5,Perempuan,Tapanuli Utara,Siborongborong,7.3,71.0,ASI,3,Air kemasan,Tidak,Tidak,Sudah,6,Cair,17/11/2025,110/70,32,36.9,100,Diare
+ANK0646,58,Laki-laki,Tapanuli Utara,Parmonangan,5.7,58.0,ASI,6,Air kemasan,Ya,Ya,Sudah,5,Cair,28/04/2025,110/80,32,37,100,Diare
+ANK0647,4,Laki-laki,Tapanuli Utara,Sipahutar,7.2,74.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,8,Lembek,03/09/2025,110/80,22,37,99,Diare
+ANK0648,6,Perempuan,Tapanuli Utara,Sipahutar,8.0,75.0,ASI + MPASI,3,Air kemasan,Ya,Tidak,Sudah,9,Cair,08/12/2025,100/60,24,37,98,Diare
+ANK0649,18,Perempuan,Tapanuli Utara,Siborongborong,11.0,90.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,7,Cair,17/11/2025,100/60,28,37,99,Diare
+ANK0650,3,Perempuan,Tapanuli Utara,Siborongborong,6.5,66.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Belum,10,Cair,12/12/2025,100/60,18,36.8,98,Diare
+ANK0651,21,Laki-laki,Tapanuli Utara,Garoga,11.5,88.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Belum,8,Lembek,03/12/2025,120/80,32,37,99,Diare
+ANK0652,11,Laki-laki,Tapanuli Utara,Siborongborong,9.3,79.0,ASI + MPASI,4,Air Sumur,Tidak,Ya,Sudah,7,Cair,10/12/2025,100/70,24,37,99,Diare
+ANK0653,49,Perempuan,Tapanuli Utara,Pagaran,10.1,80.0,Nasi/bubur + lauk,3,Air kemasan,Tidak,Ya,Sudah,8,Cair,24/01/2024,100/60,42,37.2,98,Diare
+ANK0654,57,Laki-laki,Tapanuli Utara,Siborongborong,10.5,87.0,ASI + MPASI,5,Air kemasan,Ya,Ya,Sudah,9,Cair,28/04/2024,100/60,28,36.8,99,Diare
+ANK0655,31,Perempuan,Tapanuli Utara,Garoga,13.5,95.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Sudah,7,Cair,06/08/2024,100/70,28,37,98,Diare
+ANK0656,20,Perempuan,Tapanuli Utara,Pagaran,11.3,89.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Sudah,4,Cair,09/06/2024,100/70,32,36.9,99,Diare
+ANK0657,3,Laki-laki,Tapanuli Utara,Tarutung,5.0,50.0,ASI,6,Air Sumur,Ya,Ya,Sudah,10,Cair,21/09/2025,80/60,30,38.2,95,Diare
+ANK0658,4,Laki-laki,Tapanuli Utara,Siborongborong,5.3,60.0,ASI + MPASI,3,Air PDAM,Ya,Ya,Sudah,7,Lembek,03/09/2025,90/70,26,39.8,99,Diare
+ANK0659,8,Laki-laki,Tapanuli Utara,Pagaran,7.6,68.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Belum,7,Cair,11/11/2025,100/70,24,37,99,Diare
+ANK0660,11,Laki-laki,Tapanuli Utara,Garoga,7.2,69.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,4,Cair,12/11/2025,90/60,32,37,99,Diare
+ANK0661,6,Perempuan,Tapanuli Utara,Adian Koting,14.0,101.0,ASI + MPASI,4,Air Sumur,Tidak,Ya,Sudah,6,Cair,14/03/2025,100/70,32,37,99,Diare
+ANK0662,16,Perempuan,Tapanuli Utara,Siborongborong,9.1,79.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Belum,4,Lembek,18/10/2025,100/70,22,36.6,99,Diare
+ANK0663,18,Laki-laki,Tapanuli Utara,Sipahutar,10.1,83.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Sudah,6,Cair,11/10/2025,90/70,24,41.8,100,Diare
+ANK0664,18,Laki-laki,Tapanuli Utara,Pahae Jae,10.0,86.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,7,Cair,19/09/2025,90/60,24,41,99,Diare
+ANK0665,16,Perempuan,Tapanuli Utara,Siborongborong,6.7,71.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Belum,7,Lembek,04/06/2025,100/70,22,36,99,Diare
+ANK0666,24,Laki-laki,Tapanuli Utara,Tarutung,14.0,103.0,ASI,3,Air Sumur,Ya,Ya,Sudah,4,Cair,21/09/2025,80/70,22,38.9,100,Diare
+ANK0667,24,Perempuan,Tapanuli Utara,Sipoholon,10.0,83.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Sudah,10,Cair,07/05/2025,100/70,24,36.8,99,Diare
+ANK0668,23,Perempuan,Tapanuli Utara,Tarutung,9.8,78.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Belum,7,Cair,22/04/2025,100/70,22,36.8,99,Diare
+ANK0669,25,Perempuan,Tapanuli Utara,Pahae Julu,11.5,84.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,5,Cair,19/06/2025,100/60,32,38.5,99,Diare
+ANK0670,28,Laki-laki,Tapanuli Utara,Pahae Julu,10.0,81.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,6,Lembek,19/06/2025,100/60,28,38.5,99,Diare
+ANK0671,40,Perempuan,Tapanuli Utara,Pangaribuan,12.0,88.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Belum,7,Cair,14/08/2025,80/70,26,39.8,96,Diare
+ANK0672,46,Perempuan,Tapanuli Utara,Siborongborong,14.0,99.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Belum,9,Cair,11/08/2025,80/70,22,38.2,99,Diare
+ANK0673,52,Perempuan,Tapanuli Utara,Siborongborong,13.0,105.0,ASI + MPASI,6,Air Sumur,Ya,Tidak,Belum,6,Lembek,06/10/2025,80/60,21,38.9,100,Diare
+ANK0674,14,Perempuan,Tapanuli Utara,Siborongborong,10.0,81.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,6,Cair,08/11/2025,90/60,28,37,99,Diare
+ANK0675,60,Laki-laki,Tapanuli Utara,Siborongborong,6.3,71.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Belum,6,Cair,17/09/2025,100/60,28,36.6,98,Diare
+ANK0676,24,Perempuan,,,12.1,84.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,4,Cair,09/08/2026,85/50,18,37,99,Diare
+ANK0677,8,Laki-laki,,,8.6,73.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Sudah,9,Lembek,19/08/2026,95/50,22,38,97,Diare
+ANK0678,28,Perempuan,,,12.9,87.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,8,Cair,02/10/2026,160/110,24,36.3,99,Diare
+ANK0679,23,Perempuan,,,12.0,82.0,Susu formula + MPASI,6,Air kemasan,Ya,Ya,Sudah,10,Lembek,02/10/2026,100/70,28,37.2,98,Diare
+ANK0680,30,Perempuan,,,13.2,92.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,6,Cair,04/10/2026,90/60,22,36.3,98,Diare
+ANK0681,14,Perempuan,,,10.1,87.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,5,Cair,27/10/2026,110/70,22,36.5,98,Diare
+ANK0682,22,Perempuan,,,11.9,77.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,4,Lembek,28/10/2026,90/60,20,37.8,96,Diare
+ANK0683,30,Perempuan,,,13.1,81.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Sudah,10,Cair,23/11/2026,90/60,22,36,97,Diare
+ANK0684,20,Perempuan,,,11.4,94.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,10,Cair,27/11/2026,120/70,24,36.5,97,Diare
+ANK0685,22,Perempuan,,,11.7,90.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,9,Cair,27/11/2026,90/50,18,36.1,97,Diare
+ANK0686,12,Laki-laki,Toba,Balige,9.6,93.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Belum,6,Lembek,07/11/2024,90/65,28,36.9,98,Diare
+ANK0687,30,Laki-laki,Toba,Balige,13.2,87.0,Nasi/bubur + lauk,3,Air kemasan,Tidak,Ya,Sudah,7,Lembek,07/11/2024,100/70,22,36.7,99,Diare
+ANK0688,22,Laki-laki,Toba,Laguboti,11.8,71.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,9,Lembek,07/11/2024,100/60,28,37.5,96,Diare
+ANK0689,17,Laki-laki,Toba,Laguboti,10.7,75.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Sudah,6,Cair,12/11/2024,90/65,20,36.5,99,Diare
+ANK0690,20,Perempuan,Toba,Habinsaran,11.4,73.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,5,Cair,06/12/2024,100/60,20,37.5,98,Diare
+ANK0691,12,Perempuan,Toba,Laguboti,9.6,90.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,7,Cair,06/12/2024,100/70,24,38.2,97,Diare
+ANK0692,11,Laki-laki,Toba,Silaen,9.3,85.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Tidak,Sudah,6,Cair,16/12/2024,90/60,26,38.5,98,Diare
+ANK0693,24,Laki-laki,Toba,Bonatua Lunasi,12.1,88.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Sudah,8,Cair,24/01/2025,100/60,22,38.2,99,Diare
+ANK0694,16,Laki-laki,Toba,Balige,10.4,88.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Sudah,4,Cair,03/02/2025,100/60,26,37.8,98,Diare
+ANK0695,11,Laki-laki,Toba,Laguboti,9.3,74.0,Susu formula + MPASI,5,Air Sumur,Tidak,Ya,Belum,6,Cair,07/02/2025,100/60,30,37.5,98,Diare
+ANK0696,6,Laki-laki,Toba,Laguboti,8.0,92.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,5,Cair,07/02/2025,100/60,20,37.5,99,Diare
+ANK0697,24,Laki-laki,Toba,Laguboti,12.2,85.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,10,Cair,13/02/2025,90/70,24,38.5,98,Diare
+ANK0698,30,Laki-laki,Toba,Sigumpar,13.2,71.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,4,Lembek,18/02/2025,100/70,22,36.7,97,Diare
+ANK0699,30,Perempuan,Toba,Tampahan,13.2,87.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,8,Lembek,21/02/2025,100/60,22,37.5,97,Diare
+ANK0700,16,Perempuan,Toba,Sigumpar,10.5,73.0,ASI + MPASI,5,Air Sumur,Ya,Tidak,Belum,4,Lembek,22/02/2025,90/70,28,37.2,98,Diare
+ANK0701,33,Laki-laki,Toba,Balige,13.7,84.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Belum,9,Cair,04/03/2025,100/60,30,37,97,Diare
+ANK0702,30,Laki-laki,Toba,Laguboti,13.1,77.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Sudah,8,Cair,11/03/2025,100/70,26,37,98,Diare
+ANK0703,16,Perempuan,,Siantar,10.4,79.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,6,Cair,20/03/2025,90/65,30,38,97,Diare
+ANK0704,9,Laki-laki,Toba,Balige,9.0,85.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Sudah,4,Lembek,03/05/2025,90/60,28,38.5,98,Diare
+ANK0705,14,Perempuan,Toba,Balige,10.1,92.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,10,Lembek,14/05/2025,90/65,22,36.5,96,Diare
+ANK0706,9,Laki-laki,Toba,Siantar Narumonda,8.9,76.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,8,Cair,17/05/2025,100/60,20,36.8,99,Diare
+ANK0707,22,Perempuan,Toba,Tampahan,11.9,75.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Tidak,Belum,10,Cair,18/05/2025,95/65,24,36.5,97,Diare
+ANK0708,20,Laki-laki,Toba,Balige,11.4,87.0,Susu formula + MPASI,5,Air kemasan,Tidak,Ya,Belum,9,Cair,21/05/2025,100/60,24,36.8,99,Diare
+ANK0709,22,Perempuan,Toba,Balige,11.8,75.0,ASI + MPASI,6,Air PDAM,Tidak,Ya,Sudah,4,Cair,04/06/2025,90/60,26,37.8,98,Diare
+ANK0710,13,Laki-laki,Toba,Balige,9.8,78.0,ASI,5,Air kemasan,Tidak,Ya,Sudah,4,Lembek,28/06/2025,95/65,22,38.2,99,Diare
+ANK0711,13,Perempuan,Toba,Balige,9.9,84.0,ASI + MPASI,5,Air Sumur,Ya,Tidak,Sudah,4,Cair,06/07/2025,95/65,24,37,98,Diare
+ANK0712,8,Perempuan,,aek botu,8.5,96.0,Susu formula + MPASI,3,Air Sumur,Tidak,Tidak,Belum,10,Cair,13/07/2025,90/60,26,37.5,99,Diare
+ANK0713,18,Perempuan,Toba,Balige,11.0,84.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Sudah,10,Cair,14/07/2025,90/70,26,38.5,97,Diare
+ANK0714,28,Laki-laki,Toba,Balige,12.9,90.0,Susu formula + MPASI,6,Air Sumur,Ya,Tidak,Sudah,6,Cair,16/07/2025,95/65,26,36.8,97,Diare
+ANK0715,33,Perempuan,,Paguri rao,13.7,84.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Sudah,10,Cair,22/07/2025,90/60,24,37.8,98,Diare
+ANK0716,8,Perempuan,Toba,Balige,8.5,89.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Sudah,4,Cair,23/07/2025,90/70,24,36.9,97,Diare
+ANK0717,34,Perempuan,Toba,Laguboti,13.9,86.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,2,Padat,01/08/2025,100/70,24,36.5,97,Tidak Diare
+ANK0718,15,Perempuan,Toba,Balige,10.3,93.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Sudah,9,Lembek,01/08/2025,100/60,22,36.8,97,Diare
+ANK0719,22,Perempuan,Toba,Balige,11.9,72.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,4,Cair,02/08/2025,95/65,24,38,98,Diare
+ANK0720,25,Laki-laki,Toba,Siantar Narumonda,12.3,90.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,8,Cair,02/08/2025,90/65,20,37,97,Diare
+ANK0721,21,Laki-laki,,Lintong,11.5,74.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,6,Lembek,04/08/2025,100/70,28,37.2,97,Diare
+ANK0722,24,Perempuan,Toba,Laguboti,12.2,82.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Sudah,8,Cair,16/08/2025,100/60,24,37.8,99,Diare
+ANK0723,15,Laki-laki,Tapanuli Utara,Siborongborong,10.3,94.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Belum,10,Cair,16/08/2025,95/65,24,36.9,98,Diare
+ANK0724,28,Perempuan,Toba,Laguboti,13.0,92.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Belum,9,Cair,16/08/2025,100/70,26,36.8,97,Diare
+ANK0725,16,Perempuan,Toba,Balige,10.5,81.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Belum,6,Cair,17/08/2025,90/60,22,37.2,98,Diare
+ANK0726,11,Laki-laki,,Situmpar,9.3,98.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,7,Lembek,21/08/2025,100/70,28,37.5,98,Diare
+ANK0727,9,Laki-laki,Toba,Balige,8.8,72.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Tidak,Sudah,10,Lembek,27/08/2025,90/70,28,37.2,97,Diare
+ANK0728,19,Perempuan,Toba,Balige,11.2,92.0,ASI + MPASI,3,Air kemasan,Ya,Ya,Sudah,8,Cair,27/08/2025,100/60,30,38,97,Diare
+ANK0729,30,Perempuan,Toba,Balige,13.3,89.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,8,Cair,12/09/2025,100/70,24,37.2,96,Diare
+ANK0730,10,Laki-laki,Toba,Balige,9.1,91.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,8,Cair,17/09/2025,100/60,24,36.9,97,Diare
+ANK0731,7,Perempuan,Toba,Balige,8.3,81.0,ASI + MPASI,4,Air Sumur,Tidak,Tidak,Belum,9,Cair,19/09/2025,90/60,24,37,97,Diare
+ANK0732,22,Perempuan,Toba,Balige,11.7,93.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,10,Cair,21/09/2025,90/60,24,37.5,98,Diare
+ANK0733,11,Laki-laki,,,9.4,99.0,ASI + MPASI,6,Air kemasan,Ya,Ya,Sudah,10,Cair,25/09/2025,95/65,26,37.5,97,Diare
+ANK0734,10,Perempuan,,,9.2,90.0,ASI + MPASI,6,Air PDAM,Ya,Ya,Sudah,8,Cair,25/09/2025,90/60,22,37,98,Diare
+ANK0735,12,Laki-laki,Toba,Balige,9.7,81.0,ASI + MPASI,4,Air PDAM,Tidak,Ya,Sudah,5,Cair,16/10/2025,100/70,26,37.5,99,Diare
+ANK0736,9,Perempuan,Toba,Balige,8.8,78.0,ASI,6,Air PDAM,Ya,Ya,Belum,9,Cair,16/10/2025,90/70,24,37.5,96,Diare
+ANK0737,20,Perempuan,Toba,Balige,11.3,73.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Belum,10,Cair,16/10/2025,90/65,26,37.2,98,Diare
+ANK0738,27,Laki-laki,,Balros,12.6,78.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Sudah,8,Cair,06/10/2025,100/70,26,37.2,97,Diare
+ANK0739,8,Perempuan,Toba,Laguboti,8.6,97.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,10,Cair,10/10/2025,100/70,26,36.9,97,Diare
+ANK0740,33,Perempuan,Toba,Laguboti,13.6,82.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Belum,7,Cair,24/10/2025,90/70,20,36.5,98,Diare
+ANK0741,34,Laki-laki,Toba,Balige,14.0,81.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,4,Cair,25/10/2025,100/70,24,38,97,Diare
+ANK0742,28,Perempuan,Toba,Balige,13.0,89.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,10,Lembek,16/12/2025,90/65,28,36.9,97,Diare
+ANK0743,12,Laki-laki,Toba,Laguboti,9.7,95.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,1,Padat,19/12/2025,100/70,24,37,98,Tidak Diare
+ANK0744,6,Laki-laki,Toba,Balige,8.0,72.0,Susu formula + MPASI,4,Air PDAM,Ya,Ya,Sudah,10,Lembek,20/12/2025,100/60,22,36.8,99,Diare
+ANK0745,25,Perempuan,Toba,Balige,12.4,86.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Belum,4,Lembek,17/12/2025,100/60,22,36.5,98,Diare
+ANK0746,8,Laki-laki,Toba,Balige,8.7,77.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Sudah,9,Cair,11/01/2026,100/60,30,37.8,96,Diare
+ANK0747,28,Laki-laki,Toba,Habinsaran,13.0,85.0,ASI + MPASI,3,Air kemasan,Ya,Tidak,Sudah,8,Cair,02/02/2026,100/60,26,37,97,Diare
+ANK0748,21,Perempuan,Toba,Habinsaran,11.5,92.0,ASI + MPASI,6,Air PDAM,Ya,Ya,Belum,6,Cair,02/02/2026,90/70,30,37,99,Diare
+ANK0749,14,Laki-laki,,Aruan,10.1,87.0,Nasi/bubur + lauk,3,Air kemasan,Tidak,Ya,Sudah,5,Cair,10/02/2026,95/65,24,38,99,Diare
+ANK0750,14,Perempuan,Toba,Balige,10.2,99.0,Susu formula + MPASI,3,Air kemasan,Ya,Tidak,Belum,8,Cair,08/03/2026,95/65,22,37.5,98,Diare
+ANK0751,18,Laki-laki,Tapanuli Utara,Sipahutar,10.8,89.0,ASI + MPASI,5,Air PDAM,Ya,Ya,Belum,6,Cair,08/03/2026,100/70,26,38.5,98,Diare
+ANK0752,14,Perempuan,Tapanuli Utara,Muara,10.1,72.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Tidak,Sudah,5,Cair,09/03/2026,100/70,30,37.5,98,Diare
+ANK0753,25,Perempuan,Toba,Laguboti,12.4,80.0,ASI,5,Air PDAM,Ya,Tidak,Sudah,4,Cair,24/03/2026,90/70,26,36.7,98,Diare
+ANK0754,28,Perempuan,Toba,Balige,12.9,75.0,ASI + MPASI,6,Air PDAM,Ya,Tidak,Sudah,10,Cair,25/03/2026,95/65,22,36.9,98,Diare
+ANK0755,18,Perempuan,Toba,Balige,10.9,75.0,ASI,3,Air kemasan,Tidak,Ya,Sudah,5,Cair,24/04/2026,100/60,30,37.2,98,Diare
+ANK0756,33,Perempuan,Toba,Balige,13.7,71.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,5,Cair,09/04/2026,100/60,24,38.5,97,Diare
+ANK0757,30,Perempuan,Toba,Laguboti,13.3,79.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,6,Cair,27/05/2026,90/60,24,36.9,97,Diare
+ANK0758,20,Perempuan,Toba,Balige,11.3,78.0,ASI + MPASI,4,Air kemasan,Ya,Ya,Sudah,10,Lembek,22/06/2026,100/70,22,37,98,Diare
+ANK0759,30,Laki-laki,,Tbn ruing,13.2,71.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Belum,9,Cair,26/06/2026,95/65,30,38.2,99,Diare
+ANK0760,27,Laki-laki,Toba,Balige,12.8,83.0,ASI,6,Air Sumur,Tidak,Tidak,Sudah,7,Cair,01/07/2026,100/60,30,36.9,99,Diare
+ANK0761,15,Perempuan,Toba,Balige,10.3,99.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,7,Cair,01/07/2026,90/65,20,37.2,99,Diare
+ANK0762,27,Laki-laki,Toba,Balige,12.8,78.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,4,Cair,01/07/2026,90/70,24,38.5,97,Diare
+ANK0763,21,Laki-laki,Toba,Balige,11.6,95.0,Susu formula + MPASI,5,Air PDAM,Ya,Ya,Sudah,8,Cair,01/07/2026,100/60,30,37.5,98,Diare
+ANK0764,8,Laki-laki,Toba,Balige,8.5,90.0,ASI,6,Air Sumur,Ya,Tidak,Sudah,6,Cair,07/07/2026,90/60,20,37.5,97,Diare
+ANK0765,16,Perempuan,Toba,Balige,10.6,91.0,Susu formula + MPASI,6,Air PDAM,Tidak,Ya,Belum,6,Cair,08/07/2026,90/60,24,36.8,99,Diare
+ANK0766,30,Laki-laki,Toba,Balige,13.2,81.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,7,Cair,13/07/2026,90/60,24,37.2,98,Diare
+ANK0767,27,Perempuan,,,12.7,72.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,9,Cair,19/07/2026,100/60,22,36.8,98,Diare
+ANK0768,27,Laki-laki,,Toruhan,12.8,90.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,4,Cair,23/07/2026,95/65,26,36.5,98,Diare
+ANK0769,24,Perempuan,,Toruhan,12.1,83.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Sudah,5,Cair,23/07/2026,90/65,24,37.8,98,Diare
+ANK0770,22,Laki-laki,,Sitoto,11.9,81.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,8,Cair,24/07/2026,100/60,26,37,96,Diare
+ANK0771,24,Perempuan,Toba,Balige,12.1,98.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Belum,6,Cair,14/07/2026,100/60,24,36.8,98,Diare
+ANK0772,20,Perempuan,Toba,Balige,11.4,86.0,ASI + MPASI,5,Air PDAM,Tidak,Ya,Belum,7,Cair,20/07/2026,100/70,30,37.5,98,Diare
+ANK0773,12,Perempuan,,Gurgur,9.5,73.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,9,Lembek,01/08/2026,100/60,22,38.5,96,Diare
+ANK0774,15,Laki-laki,,Bonan Dolok II,10.3,87.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,6,Lembek,01/08/2026,95/65,28,36.5,98,Diare
+ANK0775,22,Laki-laki,Toba,Balige,11.7,91.0,Nasi/bubur + lauk,3,Air PDAM,Tidak,Ya,Belum,1,Padat,04/08/2026,100/60,26,38,99,Tidak Diare
+ANK0776,7,Laki-laki,Toba,Laguboti,8.4,75.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,1,Padat,05/08/2026,90/65,28,36.5,98,Tidak Diare
+ANK0777,25,Perempuan,Toba,Balige,12.3,86.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,6,Cair,05/08/2026,100/60,26,36.9,97,Diare
+ANK0778,25,Perempuan,Toba,Balige,12.3,98.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,2,Padat,05/08/2026,95/65,26,36.5,97,Tidak Diare
+ANK0779,10,Laki-laki,Toba,Balige,9.2,74.0,Susu formula + MPASI,6,Air PDAM,Ya,Ya,Belum,10,Cair,08/08/2026,90/65,26,36.7,97,Diare
+ANK0780,20,Laki-laki,Toba,Laguboti,11.3,81.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Sudah,10,Lembek,11/08/2026,90/65,22,37.2,96,Diare
+ANK0781,8,Perempuan,Toba,Balige,8.5,79.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Tidak,Belum,3,Padat,11/08/2026,100/60,24,38.2,98,Tidak Diare
+ANK0782,27,Perempuan,Toba,Balige,12.6,95.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Belum,4,Cair,03/09/2026,90/70,30,36.9,98,Diare
+ANK0783,22,Perempuan,Toba,Balige,11.9,83.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Tidak,Sudah,9,Cair,03/09/2026,100/60,20,38,99,Diare
+ANK0784,28,Laki-laki,Toba,Balige,13.0,87.0,Nasi/bubur + lauk,4,Air kemasan,Tidak,Tidak,Sudah,8,Cair,03/09/2026,100/60,30,38.2,98,Diare
+ANK0785,9,Perempuan,Toba,Balige,8.8,85.0,Susu formula + MPASI,3,Air Sumur,Ya,Tidak,Sudah,10,Lembek,08/09/2026,90/60,22,36.9,96,Diare
+ANK0786,19,Perempuan,Toba,Balige,11.1,79.0,ASI + MPASI,5,Air kemasan,Tidak,Ya,Belum,5,Lembek,25/09/2026,90/60,28,37,98,Diare
+ANK0787,11,Perempuan,Toba,Balige,9.4,98.0,ASI + MPASI,5,Air PDAM,Ya,Tidak,Sudah,8,Cair,29/09/2026,100/60,20,38.5,97,Diare
+ANK0788,12,Perempuan,Toba,Balige,9.5,89.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Belum,8,Cair,07/10/2026,90/65,24,37.2,96,Diare
+ANK0789,3,Laki-laki,Toba,Tampahan,6.1,51.0,ASI,3,Air PDAM,Ya,Ya,Belum,6,Lembek,,90/60,22,37.8,98,Diare
+ANK0790,30,Laki-laki,Toba,Sigumpar,13.1,72.0,Nasi/bubur + lauk,4,Air kemasan,Tidak,Ya,Sudah,1,Lembek,,90/60,20,37.5,98,Tidak Diare
+ANK0791,20,Perempuan,Toba,Balige,11.3,70.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,8,Cair,,100/60,24,36.7,98,Diare
+ANK0792,0,Perempuan,Toba,Silaen,2.7,52.0,Susu formula + MPASI,3,Air PDAM,Tidak,Tidak,Sudah,3,Lembek,,90/70,20,37.5,96,Tidak Diare
+ANK0793,1,Laki-laki,Toba,Porsea,4.1,54.0,ASI + MPASI,3,Air Sumur,Tidak,Ya,Sudah,1,Lembek,,95/65,26,36.9,98,Tidak Diare
+ANK0794,8,Perempuan,Toba,Balige,8.7,70.0,ASI + MPASI,5,Air PDAM,Ya,Tidak,Sudah,9,Cair,,90/70,24,36.7,97,Diare
+ANK0795,24,Perempuan,Toba,Laguboti,12.1,73.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,3,Padat,,95/65,28,37.8,98,Tidak Diare
+ANK0796,14,Perempuan,Toba,Lumban Julu,10.2,64.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,1,Padat,,90/60,30,38,98,Tidak Diare
+ANK0797,39,Perempuan,Toba,Sigumpar,14.8,72.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Belum,3,Padat,,90/70,26,36.9,99,Tidak Diare
+ANK0798,0,Laki-laki,Toba,Lumban Julu,3.3,55.0,ASI + MPASI,6,Air Sumur,Tidak,Tidak,Sudah,2,Lembek,,90/65,20,37.2,98,Tidak Diare
+ANK0799,3,Laki-laki,Toba,Sigumpar,6.3,66.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Belum,10,Cair,,100/70,26,36.8,98,Diare
+ANK0800,18,Perempuan,Toba,Porsea,10.9,72.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,4,Cair,,90/65,26,36.7,98,Diare
+ANK0801,17,Laki-laki,Toba,Porsea,10.7,68.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,7,Cair,,90/65,22,37,97,Diare
+ANK0802,2,Laki-laki,Toba,Tampahan,5.2,53.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Sudah,6,Cair,,90/60,24,37.8,96,Diare
+ANK0803,21,Laki-laki,Toba,Lumban Julu,11.5,69.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,9,Cair,,90/60,24,37.2,97,Diare
+ANK0804,8,Perempuan,Toba,Sigumpar,8.6,73.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,2,Padat,,100/60,28,37,98,Tidak Diare
+ANK0805,11,Perempuan,Toba,Sigumpar,9.4,54.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Belum,6,Cair,,95/65,24,38.5,98,Diare
+ANK0806,11,Laki-laki,Toba,Balige,9.3,60.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Belum,7,Cair,,90/65,22,38,97,Diare
+ANK0807,1,Perempuan,Toba,Balige,5.0,53.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Sudah,5,Cair,,90/60,24,37.5,96,Diare
+ANK0808,42,Perempuan,Toba,Tampahan,15.1,77.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,6,Lembek,,90/65,22,36.7,98,Diare
+ANK0809,33,Perempuan,Toba,Balige,13.7,72.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Belum,2,Lembek,,95/65,22,38.2,99,Tidak Diare
+ANK0810,34,Perempuan,Toba,Porsea,14.0,74.0,Nasi/bubur + lauk,5,Air kemasan,Tidak,Ya,Sudah,1,Padat,,100/70,22,36.7,97,Tidak Diare
+ANK0811,16,Perempuan,Toba,Laguboti,10.5,66.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Tidak,Belum,3,Padat,,100/70,24,37.5,97,Tidak Diare
+ANK0812,5,Perempuan,Toba,Tampahan,7.5,59.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,5,Cair,,90/65,24,38,96,Diare
+ANK0813,7,Perempuan,Toba,Laguboti,8.3,65.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,2,Padat,,100/60,28,37,96,Tidak Diare
+ANK0814,1,Perempuan,Toba,Sigumpar,5.0,58.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,2,Padat,,90/70,20,36.8,99,Tidak Diare
+ANK0815,0,Perempuan,Toba,Lumban Julu,3.7,45.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Tidak,Belum,7,Cair,,100/70,24,37,99,Diare
+ANK0816,16,Laki-laki,Toba,Lumban Julu,10.5,65.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,1,Padat,,90/60,22,37.8,98,Tidak Diare
+ANK0817,30,Laki-laki,Toba,Balige,13.2,79.0,Susu formula + MPASI,6,Air PDAM,Ya,Ya,Sudah,6,Cair,,90/70,26,38.5,97,Diare
+ANK0818,2,Laki-laki,Toba,Porsea,5.5,58.0,ASI,6,Air Sumur,Tidak,Ya,Belum,3,Padat,,100/60,28,36.8,98,Tidak Diare
+ANK0819,39,Perempuan,Toba,Laguboti,14.6,74.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,4,Cair,,90/65,26,38.2,97,Diare
+ANK0820,16,Perempuan,Toba,Tampahan,10.6,69.0,ASI,5,Air kemasan,Tidak,Ya,Belum,6,Cair,,90/65,26,36.5,97,Diare
+ANK0821,14,Perempuan,Toba,Lumban Julu,10.0,66.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,2,Padat,,100/60,24,37.5,98,Tidak Diare
+ANK0822,39,Laki-laki,Toba,Balige,14.6,77.0,Susu formula + MPASI,4,Air PDAM,Tidak,Ya,Sudah,8,Cair,,90/70,22,37.5,97,Diare
+ANK0823,25,Laki-laki,Toba,Balige,12.3,74.0,Susu formula + MPASI,3,Air Sumur,Tidak,Ya,Sudah,6,Cair,,90/70,24,37.8,97,Diare
+ANK0824,30,Laki-laki,Toba,Silaen,13.1,71.0,ASI + MPASI,5,Air kemasan,Ya,Ya,Sudah,7,Cair,,100/60,24,37,98,Diare
+ANK0825,1,Perempuan,Toba,Porsea,4.2,51.0,Nasi/bubur + lauk,3,Air PDAM,Tidak,Ya,Sudah,3,Padat,,90/65,28,38.2,98,Tidak Diare
+ANK0826,7,Laki-laki,Toba,Sigumpar,8.2,62.0,Susu formula + MPASI,6,Air kemasan,Tidak,Ya,Belum,4,Lembek,,90/70,22,36.9,97,Diare
+ANK0827,2,Laki-laki,Toba,Balige,5.1,54.0,ASI + MPASI,5,Air kemasan,Tidak,Ya,Sudah,6,Cair,,90/65,30,38.2,98,Diare
+ANK0828,24,Laki-laki,Toba,Balige,12.2,70.0,ASI,6,Air kemasan,Ya,Tidak,Sudah,1,Padat,,95/65,24,37,96,Tidak Diare
+ANK0829,36,Perempuan,Toba,Balige,14.2,76.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Sudah,1,Padat,,95/65,24,38.2,97,Tidak Diare
+ANK0830,2,Perempuan,Toba,Tampahan,5.8,55.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,6,Lembek,,95/65,28,36.5,98,Diare
+ANK0831,16,Laki-laki,Toba,Sigumpar,10.5,68.0,ASI + MPASI,4,Air kemasan,Ya,Ya,Sudah,1,Padat,,90/65,28,38.5,98,Tidak Diare
+ANK0832,24,Perempuan,Toba,Sigumpar,12.2,73.0,Susu formula + MPASI,5,Air PDAM,Tidak,Ya,Belum,8,Cair,,95/65,20,36.5,98,Diare
+ANK0833,33,Laki-laki,Toba,Laguboti,13.7,78.0,Susu formula + MPASI,5,Air Sumur,Tidak,Ya,Belum,8,Lembek,,100/60,28,37.5,98,Diare
+ANK0834,33,Laki-laki,Toba,Silaen,13.8,71.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Tidak,Belum,3,Padat,,95/65,24,36.8,98,Tidak Diare
+ANK0835,0,Laki-laki,Toba,Tampahan,3.2,47.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,2,Lembek,,95/65,22,38.5,96,Tidak Diare
+ANK0836,0,Perempuan,Toba,Balige,3.6,53.0,ASI + MPASI,5,Air PDAM,Tidak,Ya,Belum,2,Padat,,100/70,24,36.9,99,Tidak Diare
+ANK0837,1,Perempuan,Toba,Lumban Julu,4.1,58.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Ya,Belum,2,Padat,,95/65,28,38.5,97,Tidak Diare
+ANK0838,6,Laki-laki,Toba,Sigumpar,7.9,58.0,Susu formula + MPASI,3,Air kemasan,Ya,Tidak,Belum,3,Padat,,90/65,24,37,98,Tidak Diare
+ANK0839,12,Perempuan,Toba,Laguboti,9.6,64.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Belum,2,Lembek,,95/65,20,38.5,97,Tidak Diare
+ANK0840,1,Laki-laki,Toba,Tampahan,4.9,49.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Belum,3,Padat,,100/60,24,37.2,98,Tidak Diare
+ANK0841,31,Laki-laki,Toba,Tampahan,13.4,74.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,9,Lembek,,100/70,28,38.2,98,Diare
+ANK0842,12,Perempuan,Toba,Laguboti,9.5,63.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Belum,9,Lembek,,100/60,28,36.7,96,Diare
+ANK0843,37,Perempuan,Toba,Tampahan,14.5,72.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,9,Cair,,100/60,22,37.2,98,Diare
+ANK0844,3,Laki-laki,Toba,Laguboti,6.3,58.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Belum,7,Cair,,100/60,24,37,99,Diare
+ANK0845,7,Perempuan,Toba,Porsea,8.3,63.0,ASI,4,Air Sumur,Ya,Ya,Belum,7,Lembek,,95/65,28,37,97,Diare
+ANK0846,15,Laki-laki,Toba,Balige,10.3,66.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Sudah,10,Cair,,95/65,20,36.7,98,Diare
+ANK0847,28,Perempuan,Toba,Porsea,12.9,67.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,3,Padat,,90/65,26,38.2,97,Tidak Diare
+ANK0848,1,Laki-laki,Toba,Porsea,4.6,60.0,ASI,4,Air Sumur,Ya,Ya,Belum,3,Padat,,100/60,22,38,99,Tidak Diare
+ANK0849,16,Perempuan,Toba,Laguboti,10.5,63.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,3,Padat,,90/65,24,38.5,96,Tidak Diare
+ANK0850,13,Perempuan,Toba,Lumban Julu,9.8,61.0,ASI + MPASI,4,Air Sumur,Tidak,Ya,Sudah,2,Padat,,100/70,26,38,98,Tidak Diare
+ANK0851,18,Laki-laki,Toba,Porsea,10.8,70.0,ASI + MPASI,5,Air Sumur,Tidak,Ya,Sudah,8,Cair,,100/60,24,37.5,98,Diare
+ANK0852,0,Perempuan,Toba,Lumban Julu,2.3,55.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Belum,3,Padat,,90/70,24,37.2,99,Tidak Diare
+ANK0853,12,Laki-laki,Toba,Sigumpar,9.7,60.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,1,Padat,,90/60,26,37.8,99,Tidak Diare
+ANK0854,2,Perempuan,Toba,Lumban Julu,5.8,63.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,6,Cair,,90/60,30,37.2,98,Diare
+ANK0855,18,Laki-laki,Toba,Laguboti,10.9,72.0,ASI + MPASI,5,Air Sumur,Tidak,Ya,Belum,2,Lembek,,90/65,26,36.5,98,Tidak Diare
+ANK0856,0,Laki-laki,Toba,Balige,2.5,51.0,ASI,6,Air Sumur,Ya,Ya,Sudah,3,Padat,,90/70,24,37.8,99,Tidak Diare
+ANK0857,1,Laki-laki,Toba,Silaen,4.5,51.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Belum,6,Cair,,90/60,24,37.8,97,Diare
+ANK0858,0,Laki-laki,Toba,Silaen,3.6,59.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,8,Cair,,95/65,24,38.5,98,Diare
+ANK0859,30,Laki-laki,Toba,Porsea,13.2,77.0,Susu formula + MPASI,5,Air PDAM,Ya,Ya,Belum,2,Padat,,90/65,24,38.5,98,Tidak Diare
+ANK0860,3,Perempuan,Toba,Sigumpar,6.1,65.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,1,Padat,,90/65,24,38.5,98,Tidak Diare
+ANK0861,30,Laki-laki,Toba,Sigumpar,13.2,68.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,9,Cair,,100/60,24,37,99,Diare
+ANK0862,9,Perempuan,Toba,Silaen,8.9,57.0,Susu formula + MPASI,5,Air Sumur,Tidak,Ya,Belum,7,Lembek,,90/60,28,36.7,97,Diare
+ANK0863,6,Perempuan,Toba,Balige,8.0,62.0,ASI,4,Air Sumur,Ya,Ya,Sudah,1,Padat,,95/65,24,38.5,97,Tidak Diare
+ANK0864,25,Perempuan,Toba,Lumban Julu,12.4,72.0,ASI,5,Air PDAM,Ya,Ya,Sudah,2,Padat,,100/60,28,37.8,98,Tidak Diare
+ANK0865,30,Perempuan,Toba,Porsea,13.2,77.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,8,Lembek,,100/60,22,37.5,98,Diare
+ANK0866,6,Laki-laki,Toba,Sigumpar,7.7,59.0,ASI,4,Air Sumur,Ya,Tidak,Sudah,9,Cair,,90/65,20,37,99,Diare
+ANK0867,19,Perempuan,Toba,Silaen,11.2,76.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Belum,1,Padat,,100/60,24,36.7,98,Tidak Diare
+ANK0868,0,Perempuan,Toba,Balige,3.6,52.0,ASI,6,Air Sumur,Tidak,Ya,Sudah,9,Cair,,100/70,26,38.2,99,Diare
+ANK0869,39,Perempuan,Toba,Balige,14.7,74.0,ASI + MPASI,4,Air Sumur,Tidak,Ya,Belum,10,Cair,,90/60,20,36.8,98,Diare
+ANK0870,5,Perempuan,Toba,Laguboti,7.5,65.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,8,Cair,,100/60,24,36.7,97,Diare
+ANK0871,5,Laki-laki,Toba,Balige,7.5,63.0,ASI + MPASI,6,Air Sumur,Ya,Tidak,Sudah,7,Cair,,90/60,30,38.5,99,Diare
+ANK0872,54,Laki-laki,Toba,Silaen,17.3,77.0,ASI,5,Air Sumur,Ya,Ya,Belum,2,Padat,,90/65,24,36.7,99,Tidak Diare
+ANK0873,11,Laki-laki,Toba,Silaen,9.3,62.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Sudah,4,Lembek,,90/65,22,38.2,98,Diare
+ANK0874,30,Laki-laki,Toba,Laguboti,13.3,76.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Tidak,Belum,1,Padat,,95/65,28,36.5,99,Tidak Diare
+ANK0875,10,Laki-laki,Toba,Silaen,9.2,60.0,ASI,6,Air Sumur,Tidak,Ya,Sudah,1,Padat,,90/60,24,36.7,97,Tidak Diare
+ANK0876,2,Laki-laki,Toba,Laguboti,5.2,46.0,Nasi/bubur + lauk,3,Air PDAM,Tidak,Ya,Sudah,1,Padat,,100/60,28,37.2,99,Tidak Diare
+ANK0877,20,Laki-laki,Toba,Silaen,11.3,71.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,2,Padat,,90/65,28,37.5,98,Tidak Diare
+ANK0878,45,Laki-laki,Toba,Tampahan,15.6,78.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Belum,9,Cair,,100/60,20,37.2,99,Diare
+ANK0879,12,Perempuan,Toba,Tampahan,9.5,66.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,1,Padat,,100/70,28,36.5,97,Tidak Diare
+ANK0880,26,Laki-laki,Toba,Tampahan,12.5,65.0,ASI + MPASI,5,Air kemasan,Ya,Ya,Sudah,1,Lembek,,90/70,22,36.7,96,Tidak Diare
+ANK0881,23,Perempuan,Toba,Balige,12.0,75.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Belum,9,Cair,,95/65,24,37.5,99,Diare
+ANK0882,11,Laki-laki,Toba,Balige,9.4,67.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,1,Padat,,90/60,24,37.2,97,Tidak Diare
+ANK0883,12,Laki-laki,Toba,Porsea,9.6,71.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,10,Lembek,,90/70,28,36.8,98,Diare
+ANK0884,15,Laki-laki,Toba,Tampahan,10.3,65.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Tidak,Belum,9,Cair,,100/70,30,36.5,99,Diare
+ANK0885,0,Laki-laki,Toba,Porsea,3.7,55.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,3,Lembek,,90/65,22,38.5,99,Tidak Diare
+ANK0886,7,Laki-laki,Toba,Laguboti,8.4,63.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,6,Cair,,95/65,24,36.9,98,Diare
+ANK0887,42,Laki-laki,Toba,Silaen,15.1,78.0,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Sudah,1,Padat,,95/65,24,38,97,Tidak Diare
+ANK0888,6,Perempuan,Toba,Tampahan,7.8,58.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Tidak,Sudah,3,Padat,,90/65,30,36.5,98,Tidak Diare
+ANK0889,39,Perempuan,Toba,Laguboti,14.6,77.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Belum,3,Padat,,90/70,28,37,98,Tidak Diare
+ANK0890,11,Perempuan,Toba,Sigumpar,9.3,70.0,ASI + MPASI,3,Air Sumur,Tidak,Ya,Belum,9,Cair,,100/60,24,37.2,96,Diare
+ANK0891,27,Laki-laki,Toba,Balige,12.8,77.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,5,Cair,,90/65,30,37,96,Diare
+ANK0892,6,Laki-laki,Toba,Lumban Julu,7.8,67.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,5,Cair,,95/65,24,37.5,99,Diare
+ANK0893,40,Laki-laki,Toba,Lumban Julu,15.0,73.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Sudah,5,Lembek,,100/70,22,36.8,97,Diare
+ANK0894,25,Laki-laki,Toba,Tampahan,12.3,84.0,Nasi/bubur + lauk,5,Air kemasan,Tidak,Tidak,Sudah,2,Padat,,100/70,28,38.5,97,Tidak Diare
+ANK0895,24,Laki-laki,Toba,Silaen,12.1,73.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Tidak,Sudah,3,Padat,,100/60,30,36.8,97,Tidak Diare
+ANK0896,20,Laki-laki,Toba,Porsea,11.3,72.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,6,Cair,,90/70,24,37.2,98,Diare
+ANK0897,33,Laki-laki,Toba,Laguboti,13.7,66.0,Susu formula + MPASI,6,Air Sumur,Tidak,Tidak,Sudah,4,Cair,,90/60,22,37.5,98,Diare
+ANK0898,3,Perempuan,Toba,Balige,6.6,60.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Belum,7,Cair,,100/70,30,36.9,99,Diare
+ANK0899,8,Laki-laki,Toba,Balige,8.6,60.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Belum,3,Padat,,95/65,20,38.5,98,Tidak Diare
+ANK0900,0,Laki-laki,Toba,Tampahan,3.0,54.0,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Sudah,5,Cair,,90/60,24,36.5,99,Diare
+ANK0901,22,Perempuan,Toba,Porsea,11.7,66.0,Susu formula + MPASI,4,Air PDAM,Tidak,Tidak,Sudah,2,Lembek,,100/70,22,36.5,96,Tidak Diare
+ANK0902,6,Perempuan,Toba,Balige,7.7,63.0,ASI + MPASI,5,Air PDAM,Ya,Ya,Belum,8,Cair,,90/70,24,38,98,Diare
+ANK0903,2,Perempuan,Toba,Porsea,5.8,61.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Belum,8,Lembek,,90/60,22,36.5,97,Diare
+ANK0904,8,Perempuan,Toba,Silaen,8.6,63.0,ASI,4,Air PDAM,Ya,Ya,Sudah,3,Lembek,,100/70,26,36.5,98,Tidak Diare
+ANK0905,1,Laki-laki,Toba,Silaen,4.9,45.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Belum,3,Lembek,,100/60,26,37.5,98,Tidak Diare
+ANK0906,11,Perempuan,Toba,Tampahan,9.4,67.0,ASI + MPASI,5,Air PDAM,Ya,Ya,Sudah,3,Lembek,,90/70,20,37.8,97,Tidak Diare
+ANK0907,2,Laki-laki,Toba,Porsea,5.4,57.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,8,Cair,,100/60,26,38.5,98,Diare
+ANK0908,4,Laki-laki,Toba,Porsea,6.7,62.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,8,Cair,,95/65,22,36.5,99,Diare
+ANK0909,12,Laki-laki,Toba,Balige,9.7,70.0,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Sudah,1,Padat,,95/65,24,37.8,96,Tidak Diare
+ANK0910,7,Laki-laki,Toba,Tampahan,6.1,51.1,ASI + MPASI,4,Sumber air lainnya,Ya,Ya,Ya,3,Lembek,Juli,,,,,Tidak Diare
+ANK0911,43,Laki-laki,Toba,Sigumpar,13.1,72.2,Susu formula + MPASI,3,Air Sumur,Ya,Tidak,Ya,7,Cair,April,,,,,Diare
+ANK0912,48,Perempuan,Toba,Balige,11.3,70.4,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,2,Padat,Februari,,,,,Tidak Diare
+ANK0913,6,Perempuan,Toba,Silaen,2.7,51.8,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,2,Padat,Oktober,,,,,Tidak Diare
+ANK0914,4,Laki-laki,Toba,Porsea,4.1,54.1,ASI,3,Air Sumur,Tidak,Ya,Tidak,2,Padat,Februari,,,,,Tidak Diare
+ANK0915,34,Perempuan,Toba,Balige,8.7,70.2,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Ya,3,Padat,November,,,,,Tidak Diare
+ANK0916,44,Perempuan,Toba,Laguboti,12.1,72.7,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,2,Padat,Desember,,,,,Tidak Diare
+ANK0917,30,Perempuan,Toba,Lumban Julu,10.2,64.5,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Tidak,3,Padat,Mei,,,,,Tidak Diare
+ANK0918,49,Perempuan,Toba,Sigumpar,14.8,71.7,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Tidak,3,Cair,Juni,,,,,Diare
+ANK0919,8,Laki-laki,Toba,Lumban Julu,3.3,55.3,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Ya,3,Padat,Desember,,,,,Tidak Diare
+ANK0920,30,Laki-laki,Toba,Sigumpar,6.3,65.6,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Ya,5,Cair,Mei,,,,,Diare
+ANK0921,38,Perempuan,Toba,Porsea,10.9,71.6,Susu formula + MPASI,3,Sumber air lainnya,Tidak,Ya,Ya,6,Cair,September,,,,,Diare
+ANK0922,52,Laki-laki,Toba,Porsea,10.7,68.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Ya,2,Padat,Mei,,,,,Tidak Diare
+ANK0923,16,Laki-laki,Toba,Tampahan,5.2,52.8,Susu formula + MPASI,4,Air Sumur,Ya,Tidak,Ya,2,Lembek,Desember,,,,,Tidak Diare
+ANK0924,47,Laki-laki,Toba,Lumban Julu,11.5,68.7,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Ya,7,Cair,September,,,,,Diare
+ANK0925,41,Perempuan,Toba,Sigumpar,8.6,73.1,ASI + MPASI,3,Sumber air lainnya,Ya,Ya,Ya,5,Cair,September,,,,,Diare
+ANK0926,18,Perempuan,Toba,Sigumpar,9.4,53.5,ASI + MPASI,4,Air Sumur,Ya,Tidak,Ya,2,Padat,Agustus,,,,,Tidak Diare
+ANK0927,23,Laki-laki,Toba,Balige,9.3,60.4,ASI + MPASI,3,Air Sumur,Ya,Ya,Ya,2,Padat,Januari,,,,,Tidak Diare
+ANK0928,1,Perempuan,Toba,Balige,5.0,52.7,ASI,4,Air PDAM,Ya,Ya,Tidak,2,Padat,Januari,,,,,Tidak Diare
+ANK0929,59,Perempuan,Toba,Tampahan,15.1,77.3,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Ya,1,Lembek,Juli,,,,,Tidak Diare
+ANK0930,49,Perempuan,Toba,Balige,13.7,71.9,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Tidak,7,Cair,Desember,,,,,Diare
+ANK0931,56,Perempuan,Toba,Porsea,14.0,74.1,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Tidak,4,Cair,Oktober,,,,,Diare
+ANK0932,29,Perempuan,Toba,Laguboti,10.5,65.7,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Ya,3,Padat,September,,,,,Tidak Diare
+ANK0933,24,Perempuan,Toba,Tampahan,7.5,59.1,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Ya,1,Lembek,Mei,,,,,Tidak Diare
+ANK0934,20,Perempuan,Toba,Laguboti,8.3,65.1,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Ya,3,Lembek,Juni,,,,,Tidak Diare
+ANK0935,13,Perempuan,Toba,Sigumpar,5.0,58.4,ASI + MPASI,3,Air Sumur,Tidak,Ya,Ya,2,Padat,April,,,,,Tidak Diare
+ANK0936,1,Perempuan,Toba,Lumban Julu,3.7,45.0,ASI,3,Sumber air lainnya,Ya,Ya,Tidak,2,Lembek,April,,,,,Tidak Diare
+ANK0937,36,Laki-laki,Toba,Lumban Julu,10.5,65.2,Susu formula + MPASI,3,Sumber air lainnya,Ya,Tidak,Ya,2,Padat,Juni,,,,,Tidak Diare
+ANK0938,58,Laki-laki,Toba,Balige,13.2,78.6,ASI + MPASI,4,Air Sumur,Ya,Tidak,Ya,2,Lembek,Desember,,,,,Tidak Diare
+ANK0939,12,Laki-laki,Toba,Porsea,5.5,58.2,Susu formula + MPASI,4,Air Sumur,Tidak,Tidak,Ya,3,Padat,Juni,,,,,Tidak Diare
+ANK0940,45,Perempuan,Toba,Laguboti,14.6,74.1,ASI + MPASI,4,Air kemasan,Ya,Ya,Ya,3,Padat,Maret,,,,,Tidak Diare
+ANK0941,42,Perempuan,Toba,Tampahan,10.6,69.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Tidak,Ya,2,Padat,Maret,,,,,Tidak Diare
+ANK0942,27,Perempuan,Toba,Lumban Julu,10.0,66.4,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,1,Padat,Mei,,,,,Tidak Diare
+ANK0943,54,Laki-laki,Toba,Balige,14.6,76.6,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Ya,1,Lembek,Juli,,,,,Tidak Diare
+ANK0944,43,Laki-laki,Toba,Balige,12.3,73.5,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Ya,2,Padat,Januari,,,,,Tidak Diare
+ANK0945,49,Laki-laki,Toba,Silaen,13.1,70.9,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Tidak,3,Padat,Juli,,,,,Tidak Diare
+ANK0946,11,Perempuan,Toba,Porsea,4.2,50.7,Nasi/bubur + lauk,4,Sumber air lainnya,Tidak,Ya,Ya,2,Padat,Juli,,,,,Tidak Diare
+ANK0947,19,Laki-laki,Toba,Sigumpar,8.2,61.6,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Ya,2,Padat,November,,,,,Tidak Diare
+ANK0948,7,Laki-laki,Toba,Balige,5.1,53.5,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,1,Lembek,April,,,,,Tidak Diare
+ANK0949,33,Laki-laki,Toba,Balige,12.2,70.4,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Tidak,3,Cair,Juni,,,,,Diare
+ANK0950,49,Perempuan,Toba,Balige,14.2,76.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Ya,3,Padat,Agustus,,,,,Tidak Diare
+ANK0951,16,Perempuan,Toba,Tampahan,5.8,55.4,ASI + MPASI,3,Air kemasan,Ya,Ya,Ya,3,Lembek,November,,,,,Tidak Diare
+ANK0952,38,Laki-laki,Toba,Sigumpar,10.5,68.1,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Ya,4,Cair,Maret,,,,,Diare
+ANK0953,45,Perempuan,Toba,Sigumpar,12.2,73.3,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Ya,2,Lembek,Oktober,,,,,Tidak Diare
+ANK0954,56,Laki-laki,Toba,Laguboti,13.7,77.9,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Ya,2,Padat,April,,,,,Tidak Diare
+ANK0955,50,Laki-laki,Toba,Silaen,13.8,70.7,Nasi/bubur + lauk,4,Air kemasan,Ya,Tidak,Ya,3,Cair,Agustus,,,,,Diare
+ANK0956,5,Laki-laki,Toba,Tampahan,3.2,46.6,ASI,3,Air Sumur,Tidak,Ya,Ya,5,Cair,September,,,,,Diare
+ANK0957,10,Perempuan,Toba,Balige,3.6,53.3,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Tidak,2,Lembek,Januari,,,,,Tidak Diare
+ANK0958,11,Perempuan,Toba,Lumban Julu,4.1,58.4,ASI + MPASI,4,Sumber air lainnya,Ya,Ya,Ya,2,Padat,April,,,,,Tidak Diare
+ANK0959,20,Laki-laki,Toba,Sigumpar,7.9,58.2,ASI + MPASI,3,Air kemasan,Tidak,Ya,Ya,3,Padat,Desember,,,,,Tidak Diare
+ANK0960,29,Perempuan,Toba,Laguboti,9.6,63.8,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Ya,4,Cair,Januari,,,,,Diare
+ANK0961,3,Laki-laki,Toba,Tampahan,4.9,48.8,ASI,3,Air Sumur,Tidak,Ya,Tidak,2,Padat,Juli,,,,,Tidak Diare
+ANK0962,50,Laki-laki,Toba,Tampahan,13.4,73.7,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Ya,3,Padat,Juli,,,,,Tidak Diare
+ANK0963,29,Perempuan,Toba,Laguboti,9.5,62.9,Nasi/bubur + lauk,4,Air kemasan,Tidak,Tidak,Ya,6,Cair,Agustus,,,,,Diare
+ANK0964,52,Perempuan,Toba,Tampahan,14.5,71.7,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Tidak,3,Cair,Oktober,,,,,Diare
+ANK0965,1,Laki-laki,Toba,Laguboti,6.3,57.7,ASI,4,Air Sumur,Ya,Ya,Tidak,3,Lembek,September,,,,,Tidak Diare
+ANK0966,26,Perempuan,Toba,Porsea,8.3,63.4,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Tidak,2,Padat,Oktober,,,,,Tidak Diare
+ANK0967,28,Laki-laki,Toba,Balige,10.3,66.4,ASI + MPASI,5,Air PDAM,Ya,Ya,Tidak,2,Padat,Juni,,,,,Tidak Diare
+ANK0968,45,Perempuan,Toba,Porsea,12.9,67.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Tidak,Ya,4,Padat,Februari,,,,,Tidak Diare
+ANK0969,10,Laki-laki,Toba,Porsea,4.6,59.7,ASI + MPASI,4,Air Sumur,Ya,Ya,Ya,2,Lembek,Desember,,,,,Tidak Diare
+ANK0970,29,Perempuan,Toba,Laguboti,10.5,63.1,Susu formula + MPASI,4,Sumber air lainnya,Ya,Tidak,Ya,7,Cair,September,,,,,Diare
+ANK0971,20,Perempuan,Toba,Lumban Julu,9.8,60.7,ASI + MPASI,3,Air Sumur,Ya,Tidak,Ya,5,Cair,April,,,,,Diare
+ANK0972,36,Laki-laki,Toba,Porsea,10.8,70.2,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Ya,4,Padat,September,,,,,Tidak Diare
+ANK0973,7,Perempuan,Toba,Lumban Julu,2.3,55.4,ASI,3,Air kemasan,Ya,Ya,Ya,2,Padat,Maret,,,,,Tidak Diare
+ANK0974,27,Laki-laki,Toba,Sigumpar,9.7,60.2,ASI + MPASI,4,Sumber air lainnya,Ya,Tidak,Ya,4,Cair,November,,,,,Diare
+ANK0975,15,Perempuan,Toba,Lumban Julu,5.8,63.4,ASI + MPASI,3,Air PDAM,Ya,Ya,Ya,3,Padat,Juni,,,,,Tidak Diare
+ANK0976,40,Laki-laki,Toba,Laguboti,10.9,71.5,ASI + MPASI,3,Air kemasan,Ya,Tidak,Ya,1,Padat,Juni,,,,,Tidak Diare
+ANK0977,3,Laki-laki,Toba,Balige,2.5,51.4,ASI,5,Air kemasan,Ya,Ya,Ya,1,Padat,Februari,,,,,Tidak Diare
+ANK0978,1,Laki-laki,Toba,Silaen,4.5,51.1,ASI,3,Sumber air lainnya,Tidak,Ya,Ya,4,Cair,Januari,,,,,Diare
+ANK0979,11,Laki-laki,Toba,Silaen,3.6,58.7,ASI,3,Air Sumur,Ya,Tidak,Ya,2,Padat,Oktober,,,,,Tidak Diare
+ANK0980,47,Laki-laki,Toba,Porsea,13.2,76.6,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,1,Padat,November,,,,,Tidak Diare
+ANK0981,26,Perempuan,Toba,Sigumpar,6.1,64.7,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Tidak,3,Padat,Mei,,,,,Tidak Diare
+ANK0982,42,Laki-laki,Toba,Sigumpar,13.2,67.5,Susu formula + MPASI,3,Sumber air lainnya,Tidak,Ya,Ya,8,Cair,Februari,,,,,Diare
+ANK0983,26,Perempuan,Toba,Silaen,8.9,57.4,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Ya,2,Padat,Maret,,,,,Tidak Diare
+ANK0984,20,Perempuan,Toba,Balige,8.0,61.8,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Tidak,2,Padat,Oktober,,,,,Tidak Diare
+ANK0985,48,Perempuan,Toba,Lumban Julu,12.4,72.2,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Ya,3,Padat,Januari,,,,,Tidak Diare
+ANK0986,53,Perempuan,Toba,Porsea,13.2,77.3,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Ya,3,Padat,Agustus,,,,,Tidak Diare
+ANK0987,29,Laki-laki,Toba,Sigumpar,7.7,59.4,Susu formula + MPASI,4,Air kemasan,Ya,Ya,Ya,3,Padat,April,,,,,Tidak Diare
+ANK0988,55,Perempuan,Toba,Silaen,11.2,76.3,ASI + MPASI,3,Air kemasan,Ya,Ya,Ya,2,Padat,November,,,,,Tidak Diare
+ANK0989,0,Perempuan,Toba,Balige,3.6,51.7,ASI,3,Air Sumur,Ya,Tidak,Tidak,2,Padat,Mei,,,,,Tidak Diare
+ANK0990,56,Perempuan,Toba,Balige,14.7,74.1,ASI + MPASI,5,Air Sumur,Ya,Tidak,Tidak,3,Cair,November,,,,,Diare
+ANK0991,24,Perempuan,Toba,Laguboti,7.5,64.8,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Ya,2,Lembek,Agustus,,,,,Tidak Diare
+ANK0992,19,Laki-laki,Toba,Balige,7.5,63.1,ASI + MPASI,4,Air kemasan,Ya,Ya,Ya,2,Padat,November,,,,,Tidak Diare
+ANK0993,57,Laki-laki,Toba,Silaen,17.3,77.3,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Ya,5,Cair,Desember,,,,,Diare
+ANK0994,29,Laki-laki,Toba,Silaen,9.3,62.1,ASI,3,Sumber air lainnya,Ya,Tidak,Ya,2,Padat,Februari,,,,,Tidak Diare
+ANK0995,50,Laki-laki,Toba,Laguboti,13.3,76.2,Nasi/bubur + lauk,4,Air Sumur,Tidak,Tidak,Ya,2,Padat,Oktober,,,,,Tidak Diare
+ANK0996,33,Laki-laki,Toba,Silaen,9.2,60.1,Susu formula + MPASI,3,Sumber air lainnya,Ya,Tidak,Ya,3,Padat,Agustus,,,,,Tidak Diare
+ANK0997,11,Laki-laki,Toba,Laguboti,5.2,46.5,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Ya,2,Padat,Maret,,,,,Tidak Diare
+ANK0998,39,Laki-laki,Toba,Silaen,11.3,71.0,ASI + MPASI,4,Air Sumur,Tidak,Tidak,Ya,3,Cair,Desember,,,,,Diare
+ANK0999,53,Laki-laki,Toba,Tampahan,15.6,77.6,Nasi/bubur + lauk,4,Sumber air lainnya,Ya,Ya,Ya,4,Cair,September,,,,,Diare
+ANK1000,36,Perempuan,Toba,Tampahan,9.5,66.4,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Ya,2,Lembek,November,,,,,Tidak Diare
+ANK1001,38,Laki-laki,Toba,Tampahan,12.5,65.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Tidak,5,Cair,Oktober,,,,,Diare
+ANK1002,41,Perempuan,Toba,Balige,12.0,75.1,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,1,Lembek,Oktober,,,,,Tidak Diare
+ANK1003,31,Laki-laki,Toba,Balige,9.4,66.9,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Ya,2,Padat,November,,,,,Tidak Diare
+ANK1004,38,Laki-laki,Toba,Porsea,9.6,71.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Tidak,3,Padat,Januari,,,,,Tidak Diare
+ANK1005,33,Laki-laki,Toba,Tampahan,10.3,65.4,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,3,Padat,Januari,,,,,Tidak Diare
+ANK1006,7,Laki-laki,Toba,Porsea,3.7,55.4,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Ya,1,Padat,Agustus,,,,,Tidak Diare
+ANK1007,21,Laki-laki,Toba,Laguboti,8.4,62.9,ASI + MPASI,3,Air kemasan,Ya,Ya,Tidak,1,Lembek,Agustus,,,,,Tidak Diare
+ANK1008,53,Laki-laki,Toba,Silaen,15.1,77.6,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Ya,1,Padat,Juni,,,,,Tidak Diare
+ANK1009,22,Perempuan,Toba,Tampahan,7.8,58.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Ya,6,Cair,Oktober,,,,,Diare
+ANK1010,56,Perempuan,Toba,Laguboti,14.6,76.9,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,6,Cair,Oktober,,,,,Diare
+ANK1011,42,Perempuan,Toba,Sigumpar,9.3,70.4,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,1,Padat,Juli,,,,,Tidak Diare
+ANK1012,51,Laki-laki,Toba,Balige,12.8,77.3,Nasi/bubur + lauk,4,Sumber air lainnya,Tidak,Ya,Ya,4,Cair,Juni,,,,,Diare
+ANK1013,23,Laki-laki,Toba,Lumban Julu,7.8,66.6,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Ya,1,Padat,Agustus,,,,,Tidak Diare
+ANK1014,56,Laki-laki,Toba,Lumban Julu,15.0,72.7,Nasi/bubur + lauk,3,Sumber air lainnya,Ya,Ya,Ya,2,Lembek,Januari,,,,,Tidak Diare
+ANK1015,50,Laki-laki,Toba,Tampahan,12.3,83.8,Nasi/bubur + lauk,4,Air kemasan,Ya,Tidak,Tidak,1,Padat,Agustus,,,,,Tidak Diare
+ANK1016,50,Laki-laki,Toba,Silaen,12.1,73.2,ASI + MPASI,4,Air PDAM,Ya,Ya,Ya,2,Padat,Juni,,,,,Tidak Diare
+ANK1017,41,Laki-laki,Toba,Porsea,11.3,72.4,ASI + MPASI,4,Air kemasan,Tidak,Ya,Tidak,2,Padat,April,,,,,Tidak Diare
+ANK1018,50,Laki-laki,Toba,Laguboti,13.7,65.8,Nasi/bubur + lauk,3,Sumber air lainnya,Ya,Ya,Ya,1,Padat,Mei,,,,,Tidak Diare
+ANK1019,21,Perempuan,Toba,Balige,6.6,60.5,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Ya,3,Padat,Februari,,,,,Tidak Diare
+ANK1020,21,Laki-laki,Toba,Balige,8.6,60.4,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Ya,2,Padat,Agustus,,,,,Tidak Diare
+ANK1021,0,Laki-laki,Toba,Tampahan,3.0,53.5,ASI,3,Air Sumur,Ya,Ya,Ya,3,Padat,Mei,,,,,Tidak Diare
+ANK1022,46,Perempuan,Toba,Porsea,11.7,66.3,ASI + MPASI,3,Sumber air lainnya,Ya,Ya,Ya,2,Padat,September,,,,,Tidak Diare
+ANK1023,25,Perempuan,Toba,Balige,7.7,63.4,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Tidak,2,Padat,Juni,,,,,Tidak Diare
+ANK1024,15,Perempuan,Toba,Porsea,5.8,61.2,Nasi/bubur + lauk,3,Air kemasan,Ya,Tidak,Tidak,4,Cair,Juni,,,,,Diare
+ANK1025,24,Perempuan,Toba,Silaen,8.6,63.4,Nasi/bubur + lauk,3,Sumber air lainnya,Ya,Ya,Ya,2,Padat,September,,,,,Tidak Diare
+ANK1026,2,Laki-laki,Toba,Silaen,4.9,45.0,ASI,4,Air PDAM,Ya,Ya,Ya,4,Padat,November,,,,,Tidak Diare
+ANK1027,41,Perempuan,Toba,Tampahan,9.4,67.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Ya,3,Padat,Mei,,,,,Tidak Diare
+ANK1028,19,Laki-laki,Toba,Porsea,5.4,56.6,Susu formula + MPASI,4,Sumber air lainnya,Ya,Ya,Ya,8,Cair,Juli,,,,,Diare
+ANK1029,24,Laki-laki,Toba,Porsea,6.7,62.4,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Ya,3,Padat,Mei,,,,,Tidak Diare
+ANK1030,37,Laki-laki,Toba,Balige,9.7,70.3,ASI + MPASI,3,Air kemasan,Ya,Ya,Tidak,2,Lembek,Januari,,,,,Tidak Diare

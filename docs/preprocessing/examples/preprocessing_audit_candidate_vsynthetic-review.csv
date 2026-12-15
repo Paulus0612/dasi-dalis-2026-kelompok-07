@@ -1,0 +1,13 @@
+stage,rule_identifier,check_name,severity,status,numerator,denominator,aggregate_count,review_status
+validation,canonical_data_quality_gate,canonical_schema,PASS,PASS,26,26,,
+validation,canonical_data_quality_gate,dtype_contract,PASS,PASS,26,26,,
+validation,canonical_data_quality_gate,identifier_validation,PASS,PASS,3,3,,
+validation,canonical_data_quality_gate,required_values,PASS,PASS,14,14,,
+validation,canonical_data_quality_gate,target_consistency,PASS,PASS,3,3,,
+validation,canonical_data_quality_gate,technical_domains,PASS,PASS,25,25,,
+validation,canonical_data_quality_gate,temporal_consistency,PASS,PASS,3,3,,
+validation,canonical_data_quality_gate,upstream_warnings,WARNING,WARNING,,,,
+validation,canonical_data_quality_gate,geographic_reference_unavailable,WARNING,WARNING,,,,
+integrity_report,,geographic_reference_not_verified,WARNING,,,,3,pending_review
+outlier_issues,,clinical_rule_pending,WARNING,,,,1,pending_decision
+outlier_issues,,clinical_rule_pending,WARNING,,,,1,pending_decision
