@@ -7,11 +7,11 @@
   },
   "sklearn_version": "1.10.0",
   "pandas_version": "2.3.3",
-  "python_version": "3.14.7",
+  "python_version": "3.12.10",
   "random_state": 42,
   "n_splits": 5,
   "n_repeats": 10,
-  "trained_at_utc": "2026-12-13T04:12:07.781109+00:00",
+  "trained_at_utc": "2026-12-16T08:17:30.712751+00:00",
   "best_model_name": "RandomForestClassifier",
   "best_metrics_by_model": {
     "LogisticRegression": {

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progres Kelompok 07 • Analisis diare pada balita</title>
+<style>
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box}body{margin:0;background:#dce7e4;font:23px/1.42 "Segoe UI",Arial,sans-serif;color:#183744;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:1280px;height:720px;background:#fafaf5;position:relative;padding:45px 66px;overflow:hidden;break-after:page;margin:20px auto}
+section:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;color:#157266;font-size:16px;font-weight:650;letter-spacing:1.4px;text-transform:uppercase}
+header:before{content:'';width:13px;height:13px;background:#ec896a;border-radius:50%;margin-right:12px}
+header span{margin-right:auto}
+footer{position:absolute;bottom:24px;left:66px;right:66px;color:#516976;border-top:1px solid #c5d3d0;padding-top:12px;letter-spacing:0;font-weight:500;font-size:16px;text-transform:none}
+footer b{font-variant-numeric:tabular-nums;color:#16675d}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-1.4px;line-height:1.12}
+h1{font-size:65px;margin:46px 0 24px}h2{font-size:47px;margin:29px 0 28px}h3{color:#08685d;font-size:25px;margin-bottom:5px}
+.cover{background:#113747;color:#fff}.cover header,.cover footer,.cover footer b,.cover a{color:#c5e9df}.cover header:before{background:#ff9c83}.cover footer{border-color:#48717a}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:64px}.lead{font-size:27px;max-width:900px;line-height:1.45}
+.note{padding:15px 20px;border-left:6px solid #dc7959;background:#f8ebe1;margin-top:23px;font-size:21px}
+.strip{display:flex;gap:48px;padding-top:20px;margin-top:38px;border-top:1px solid #458080}
+.strip div{flex:1;font-size:20px;color:#d6e9e6}.strip strong{display:block;color:#9ee6d7;font-size:44px}
+.row{padding:15px 0;border-top:1px solid #bbcfcb;display:grid;grid-template-columns:230px 1fr;gap:25px;font-size:21px}.row strong{color:#106457}
+.block{margin-bottom:19px}.block p{font-size:21px}small{color:#4a646c;font-size:18px}a{color:#0c695c}
+.bar{display:flex;height:63px;margin:9px 0 25px;color:white;font-variant-numeric:tabular-nums}.bar b{display:grid;place-items:center;background:#176d64;font-size:21px}.bar b+ b{background:#c9e0df;color:#123e47}
+.chart{display:block;width:1098px;margin:0 auto 7px}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:20px}td,th{padding:12px 14px;border-bottom:1px solid #c5d6d1;vertical-align:top}th{background:#123b49;color:#fff;font-weight:600}td:first-child{font-weight:650;color:#08685d}
+.big{color:#096e62;font-size:54px;line-height:1.15;font-weight:670}
+@media print{section{margin:0}}
+</style><body><section class="cover">
+<header><span>Bimbingan proyek</span>Data Analytics & Data Science</header>
+<h1>Analisis risiko diare akut pada balita<br>berdasarkan faktor gizi dan<br>kesehatan keluarga</h1>
+<p class="lead">Dashboard sudah berjalan di Railway dengan data terbaru dari Atlas. Kami meminta arahan untuk menetapkan versi data penelitian dan mengevaluasi model setelah perubahan label.</p>
+<div class="strip"><div><strong>1.030</strong>observasi dalam dashboard</div><div><strong>25</strong>visualisasi yang dibuat</div><div><strong>488</strong>label berbeda dari data latih</div></div>
+<footer>Kelompok 07   /   16 Desember 2026<b>01 / 08</b></footer>
+</section>
+<section>
+<header><span>Tujuan & progres</span>01   /   Hasil kerja tim</header>
+<h2>Dari lembar Excel hingga dashboard yang bisa diuji</h2>
+<div class="row"><strong>Persiapan data</strong><div>Tim memeriksa nama dan tipe 21 kolom, ID ganda, nilai kosong dan tanggal diagnosis. Kategori makanan dan air distandardisasi sesuai kamus proyek.</div></div>
+<div class="row"><strong>Warehouse</strong><div>Satu baris fakta mewakili satu observasi. Empat dimensi menghubungkan balita, wilayah, waktu dan faktor kesehatan. Impor ke Atlas mengganti lima koleksi dalam satu transaksi.</div></div>
+<div class="row"><strong>Analisis</strong><div>Dashboard menampilkan indikator, filter dan visualisasi tentang profil, gizi, higiene, gejala serta kualitas data. Tim juga menyiapkan laporan dan ekspor.</div></div>
+<div class="row"><strong>Pemodelan</strong><div>Tim membandingkan tiga algoritma dan dua model pembanding. Random Forest terpilih untuk klasifikasi. Aplikasi menyajikan hasil prediksi dan metrik evaluasi secara terpisah.</div></div>
+<div class="row"><strong>Dokumentasi</strong><div>Proposal, kamus data, catatan mingguan, dokumentasi API, kartu model dan draf artikel tersedia. Angka artikel masih perlu dicocokkan dengan versi yang disetujui.</div></div>
+<footer>Bukti proyek   /   README.md, CHANGELOG.md, warehouse/ddl/schema.sql dan paper/draf/<b>02 / 08</b></footer>
+</section>
+<section>
+<header><span>Data aktif</span>02   /   Perubahan dataset</header>
+<h2>Jumlah observasi sama, tetapi 488 label berubah</h2>
+<div class="cols"><div><h3>Data latih yang dipertahankan</h3><div class="bar"><b style="width:84.76%">873</b><b style="width:15.24%">157</b></div><p>84,76% Diare &nbsp;·&nbsp; 15,24% Tidak Diare</p><br><h3>Dashboard saat ini</h3><div class="bar"><b style="width:55.05%">567</b><b style="width:44.95%">463</b></div><p>55,05% Diare &nbsp;·&nbsp; 44,95% Tidak Diare</p><br><small>Hijau tua menunjukkan Diare. Hijau muda menunjukkan Tidak Diare. Setiap batang mewakili 1.030 observasi.</small></div>
+<div><div class="block"><h3>Hasil pemeriksaan impor</h3><p>File dataset_diare_balita_v.xlsx berisi 1.030 ID unik. Seluruh tanggal diagnosis terisi dan tidak ada sel kosong pada hasil pemrosesan lokal.</p></div><div class="block"><h3>Implikasi untuk evaluasi</h3><p>Seluruh ID juga muncul dalam data latih. Tim perlu menelusuri alasan revisi label dan mencari observasi independen sebelum menyimpulkan kinerja model pada data baru.</p></div><div class="block"><h3>Arahan yang dibutuhkan</h3><p>Versi mana yang disahkan untuk analisis dan artikel? Siapa yang memvalidasi perubahan label?</p></div></div></div>
+<div class="note">Persentase menggambarkan komposisi catatan dalam dataset. Kesimpulan tentang populasi memerlukan bukti tambahan.</div>
+<footer>Bukti proyek   /   Perbandingan kedua CSV lokal berdasarkan ID dan ringkasan API produksi<b>03 / 08</b></footer>
+</section>
+<section>
+<header><span>Sistem online</span>03   /   Arsitektur & pengujian</header>
+<h2>Satu layanan Railway menghubungkan aplikasi dan Atlas</h2>
+<div class="cols"><div>
+<div class="block"><h3>React dan Go · Amsterdam</h3><p>Go menyajikan antarmuka React, memeriksa sesi login dan menghitung indikator. API analitik mengirim 20 kolom tanpa ID balita.</p></div>
+<div class="block"><h3>Python dan FastAPI · Railway</h3><p>Go meneruskan permintaan prediksi ke model internal. Python menangani impor dan memperbarui salinan SQLite untuk kueri Go saat diperlukan.</p></div>
+<div class="block"><h3>MongoDB Atlas · Singapura</h3><p>Cluster0 menyimpan data produksi. Compass dipakai untuk melihat database. Akses dari PC masih perlu diuji ulang setelah koneksi sebelumnya gagal.</p></div>
+</div><div><table><tr><th>Pemeriksaan</th><th>Hasil</th></tr>
+<tr><td>Status tanpa login</td><td>Ditolak (401)</td></tr>
+<tr><td>Login dan halaman utama</td><td>Berhasil</td></tr>
+<tr><td>Ringkasan Atlas</td><td>1.030 observasi</td></tr>
+<tr><td>Prediksi sintetis</td><td>Berhasil (200)</td></tr>
+<tr><td>Tes frontend</td><td>137 lulus</td></tr>
+<tr><td>Tes Python saat impor</td><td>434 lulus</td></tr></table>
+<p class="note">Login bersama sudah berjalan. Prioritas berikutnya adalah pemisahan hak akses baca, unggah, dan ekspor.</p></div></div>
+<footer>Bukti proyek   /   deploy/railway, backend/cmd/railway, app/mongo_warehouse.py dan hasil uji produksi<b>04 / 08</b></footer>
+</section>
+<section>
+<header><span>Perbaikan terbaru</span>04   /   Demonstrasi grafik</header>
+<h2 style="margin-bottom:10px">Grafik imunisasi kini mengenali Sudah dan Belum</h2><img class="chart" src="Grafik-Imunisasi-07.png" alt="Kedua grafik imunisasi terisi. Enam kelompok umur ditampilkan dan satu disembunyikan.">
+<p style="font-size:20px">Sebelumnya grafik hanya menerima Ya dan Tidak. Kini setiap label dihitung terpisah. Grafik status mencakup 1.030 catatan. Grafik umur menampilkan 1.027 karena kelompok dengan kurang dari lima catatan disembunyikan.</p>
+<footer>Uji antarmuka dengan simulasi agregat lokal   /   Data Visualization → Air, Higiene & Imunisasi<b>05 / 08</b></footer>
+</section>
+<section>
+<header><span>Pemodelan</span>05   /   Evaluasi internal</header>
+<h2>Bagaimana tim memilih Random Forest?</h2>
+<div class="cols" style="grid-template-columns:1.18fr 1fr;gap:44px"><div>
+<table><tr><th>Model</th><th>F1 macro<br>berulang</th><th>F1 macro<br>bersarang</th></tr>
+<tr><td>Regresi logistik</td><td>0,8173</td><td>0,8198</td></tr><tr style="background:#d6eee7"><td>Random Forest</td><td><b>0,8293</b></td><td><b>0,8335</b></td></tr>
+<tr><td>HistGradientBoosting</td><td>0,7965</td><td>0,7987</td></tr></table>
+<p style="font-size:20px;margin-top:18px">F1 macro memberi bobot yang sama pada kedua kelas. Validasi berulang memakai 5 lipatan × 10 pengulangan. Validasi bersarang memisahkan pemilihan parameter dan pengujian pada lipatan luar.</p></div>
+<div><div class="block"><h3>15 fitur masukan</h3><p>Model memakai data profil, gizi, lingkungan, kebiasaan dan tanda vital. ID, kabupaten, tanggal diagnosis, frekuensi BAB dan bentuk feses dikeluarkan dari fitur.</p></div><div class="block"><h3>Batas penggunaan</h3><p>Formulir menerima usia 0–59 bulan. Tiga catatan usia 60 bulan tetap tersimpan. Tim perlu mengonfirmasi batas usia dan definisi label dengan pembimbing.</p></div></div></div>
+<div class="note">Kedua skor berasal dari data latih lama. Model tetap berjalan setelah impor. Tim belum mengukur kinerja pada versi terbaru. Prediksi hanya untuk demonstrasi skrining.</div>
+<footer>Bukti proyek   /   models/model_card/model-card.md, models/metrics/nested_cv.json dan app/model/main.py<b>06 / 08</b></footer>
+</section>
+<section>
+<header><span>Rencana kerja</span>06   /   Usulan empat minggu</header>
+<h2>Prioritas setelah bimbingan</h2>
+<table><tr><th style="width:14%">Waktu</th><th style="width:24%">Koordinator usulan</th><th>Pekerjaan dan bukti penyelesaian</th></tr>
+<tr><td>Minggu 1</td><td>Paulus dan Febri</td><td>Telusuri 488 perubahan label, verifikasi asal data, usia 60 bulan dan definisi target. Hasilnya berupa catatan versi dan keputusan tertulis pembimbing.</td></tr>
+<tr><td>Minggu 2</td><td>Johanna dan Jesica</td><td>Cocokkan 25 visualisasi dengan kueri warehouse. Uji filter, kelompok kecil, ekspor dan tampilan ponsel. Catat nilai harapan, hasil dan bukti uji untuk tiap grafik.</td></tr>
+<tr><td>Minggu 3</td><td>Binsar dan Paulus</td><td>Rancang evaluasi tanpa tumpang tindih ID. Jika data independen belum tersedia, dokumentasikan batas validasi. Perubahan model menunggu persetujuan.</td></tr>
+<tr><td>Minggu 4</td><td>Jesica, Febri dan tim</td><td>Uji hak akses serta pemulihan di lingkungan uji. Selaraskan tabel artikel, kartu model dan narasi demo. Siapkan berita acara uji, draf revisi dan bahan presentasi.</td></tr></table>
+<div class="note">Keputusan yang diminta hari ini meliputi versi dataset untuk naskah, aturan usia dan kategori imunisasi, serta rancangan evaluasi model.</div>
+<footer>Usulan pembagian kerja   /   Waktu dan penanggung jawab dikonfirmasi bersama tim dan pembimbing<b>07 / 08</b></footer>
+</section>
+<section>
+<header><span>Panduan presentasi</span>07   /   Demo tiga menit</header>
+<h2>Urutan demo dan pertanyaan untuk pembimbing</h2>
+<div class="row"><strong>0–40 detik</strong><div>Buka <a href="https://dashboard-production-6568425a.up.railway.app/login">dashboard Railway</a> dan tampilkan semua data. Tunjukkan 1.030 observasi, 567 Diare dan 463 Tidak Diare. Jelaskan bahwa angka berasal dari warehouse aktif.</div></div>
+<div class="row"><strong>40–100 detik</strong><div>Pilih Data Visualization → Air, Higiene & Imunisasi. Tunjukkan dua grafik yang telah diperbaiki. Bandingkan proporsi 54,7% dan 55,7% secara deskriptif. Jelaskan alasan satu kelompok umur disembunyikan.</div></div>
+<div class="row"><strong>100–140 detik</strong><div>Buka Prediction. Gunakan contoh sintetis dan jelaskan arti keluaran model. Di halaman Evaluasi Model, sebutkan bahwa skor masih berasal dari eksperimen lama.</div></div>
+<div class="row"><strong>140–180 detik</strong><div>Sampaikan rencana empat minggu dan minta keputusan untuk perubahan label. Hindari menampilkan data individu, kredensial, atau menjalankan impor produksi saat demonstrasi.</div></div>
+<div class="note">“Apakah Bapak/Ibu menyetujui kami memprioritaskan audit perubahan label sebelum memperbarui hasil penelitian? Data apa yang dapat digunakan untuk menguji model secara independen?”</div>
+<footer>Kelompok 07   /   Gunakan laporan rinci dan panduan tanya jawab untuk pembahasan lanjutan<b>08 / 08</b></footer>
+</section>
+</body></html>

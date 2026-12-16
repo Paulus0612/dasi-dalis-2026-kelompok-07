@@ -263,6 +263,7 @@ Laporan hasil validasi disimpan di `etl/reports/laporan_kualitas.json` dan `etl/
 
 ## Hasil utama
 
+- [Alur data, pelatihan model, backend, dan lokasi hasil](docs/architecture/ALUR_DATA_PELATIHAN_DAN_BACKEND.md)
 - [Model card](models/model_card/model-card.md)
 - [Metrik nested cross-validation](models/metrics/nested_cv.json)
 - [Metrik OOF](models/metrics/metrik_oof.json)

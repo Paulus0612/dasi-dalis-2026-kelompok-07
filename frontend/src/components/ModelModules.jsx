@@ -63,7 +63,7 @@ const fieldGroups = [
         label: 'Imunisasi rotavirus',
         type: 'select',
         required: true,
-        options: ['Sudah', 'Belum', 'Ya', 'Tidak'],
+        options: ['Ya', 'Tidak'],
       },
     ],
   },

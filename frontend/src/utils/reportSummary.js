@@ -47,7 +47,7 @@ export function summarizeReport(records, columns, minCount = MIN_AGGREGATE_COUNT
   const findings = [
     { title: 'Profil & Wilayah', text: getLargestGroupInsight(age, 'umur'), detail: getDistrictInsight(summarizeDistrictRanking(records, minCount)) },
     { title: 'Antropometri & Pola Makan', text: foodHeatmapInsight(summarizeFoodHeatmap(records, minCount)), detail: `Berat badan: ${boxPlotInsight(summarizeBoxPlot(records, 'weightKg', minCount).rows, 'kg')} Tinggi badan: ${boxPlotInsight(summarizeBoxPlot(records, 'heightCm', minCount).rows, 'cm')}` },
-    { title: 'Air, Higiene & Imunisasi', text: hygieneCombinationInsight(summarizeHygieneCombinations(records, minCount)), detail: 'Perbandingan masing-masing faktor tersedia pada rekap. Imunisasi menggunakan kategori Ya dan Tidak.' },
+    { title: 'Air, Higiene & Imunisasi', text: hygieneCombinationInsight(summarizeHygieneCombinations(records, minCount)), detail: 'Perbandingan setiap faktor tersedia pada rekap. Jawaban imunisasi mengikuti label sumber.' },
     { title: 'Gejala & Pemeriksaan', text: stoolMatrixInsight(summarizeStoolMatrix(records, minCount)), detail: `${temperatureInsight(summarizeTemperature(records, minCount).rows)} Gejala bukan bukti faktor penyebab sebelum kejadian.` },
     { title: 'Waktu & Kualitas Pencatatan', text: diagnosisTrendInsight(summarizeDiagnosisTrend(records, minCount).rows), detail: columnCompletenessInsight(summarizeColumnCompleteness(records, columns, minCount)) },
   ]

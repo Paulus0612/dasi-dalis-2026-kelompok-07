@@ -60,8 +60,11 @@
 
 /* Immunization answers use their own palette, not the diarrhea status palette. */
 .nexa-analytics .nexa-family-grid > .nexa-family-immunization { grid-column: span 6; }
-.nexa-analytics .nexa-vaccine-segment.vaccine-yes, .nexa-analytics .nexa-group-dot.vaccine-yes { background: #537fba; }
-.nexa-analytics .nexa-vaccine-segment.vaccine-no, .nexa-analytics .nexa-group-dot.vaccine-no { background: #d4a66a; }
+.nexa-analytics .nexa-vaccine-segment.vaccine-Ya, .nexa-analytics .nexa-group-dot.vaccine-Ya { background: #537fba; }
+.nexa-analytics .nexa-vaccine-segment.vaccine-Tidak, .nexa-analytics .nexa-group-dot.vaccine-Tidak { background: #d4a66a; }
+.nexa-analytics .nexa-vaccine-segment.vaccine-Sudah, .nexa-analytics .nexa-group-dot.vaccine-Sudah { background: #166e64; }
+.nexa-analytics .nexa-vaccine-segment.vaccine-Belum, .nexa-analytics .nexa-group-dot.vaccine-Belum { background: #b1c8df; color: #142e45; }
+.nexa-analytics .nexa-vaccine-stack.ready { flex-direction: column-reverse; }
 .nexa-analytics .nexa-vaccine-scroll { overflow-x: auto; min-width: 0; padding: 4px 0 6px; }
 .nexa-analytics .nexa-vaccine-plot { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 5px; }
 .nexa-analytics .nexa-vaccine-yaxis { display: flex; flex-direction: column; justify-content: space-between; height: 164px; text-align: right; font-size: 10px; color: var(--nexa-muted); line-height: 1; }
@@ -69,7 +72,7 @@
 .nexa-analytics .nexa-vaccine-column { display: grid; justify-items: center; gap: 7px; min-width: 0; }
 .nexa-analytics .nexa-vaccine-stack { display: flex; flex-direction: column; width: min(100%, 58px); height: 164px; border-radius: 5px 5px 0 0; overflow: hidden; }
 .nexa-analytics .nexa-vaccine-segment { display: grid; place-items: center; flex: 0 0 auto; min-height: 0; overflow: hidden; font-weight: 650; font-size: 9px; color: #fff; font-variant-numeric: tabular-nums; }
-.nexa-analytics .nexa-vaccine-segment.vaccine-no { color: #182b26; }
+.nexa-analytics .nexa-vaccine-segment.vaccine-Tidak { color: #182b26; }
 .nexa-analytics .nexa-vaccine-label { display: grid; gap: 3px; text-align: center; }
 .nexa-analytics .nexa-vaccine-label strong { font-size: 10px; color: var(--nexa-text); }
 .nexa-analytics .nexa-vaccine-label small { font-size: 9px; color: var(--nexa-muted); font-variant-numeric: tabular-nums; }

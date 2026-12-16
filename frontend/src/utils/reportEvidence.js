@@ -25,7 +25,7 @@ function factorSummary(key, title, summary, comparisonMin, minCount, allowCompar
     label: row.label, state: 'ready', n: row.n, diarrhea: row.diarrhea, nonDiarrhea: row.nonDiarrhea,
     percent: row.diarrheaPercent, eligible: row.n >= comparisonMin,
   }))
-  const rows = fixed ? ['Ya', 'Tidak'].map(label => visible.find(row => row.label === label) || {
+  const rows = fixed ? (summary.labels ?? ['Ya', 'Tidak']).map(label => visible.find(row => row.label === label) || {
     label, state: summary.suppressedLabels?.includes(label) ? 'suppressed' : 'empty', eligible: false,
   }) : visible.sort((a, b) => b.percent - a.percent || a.label.localeCompare(b.label, 'id-ID'))
   const eligible = visible.filter(row => row.eligible).sort((a, b) => b.percent - a.percent || a.label.localeCompare(b.label, 'id-ID'))
@@ -37,7 +37,7 @@ function factorSummary(key, title, summary, comparisonMin, minCount, allowCompar
     lowLabels: eligible.filter(row => round(row.percent) === round(low.percent)).map(row => row.label),
   } : null
   return { key, title, rows, range, coverage: coverageText(summary, minCount),
-    note: key === 'vaccine' ? 'Hanya kategori Ya dan Tidak; kategori lainnya tidak digabungkan.' : '',
+    note: key === 'vaccine' ? 'Setiap jawaban imunisasi dihitung terpisah sesuai label sumber.' : '',
   }
 }
 

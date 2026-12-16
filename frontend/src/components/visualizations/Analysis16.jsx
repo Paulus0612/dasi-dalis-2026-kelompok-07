@@ -8,10 +8,10 @@ export default function Analysis16({ records, loading, error }) {
   const state = loading ? 'loading' : error ? 'error' : summary.rows.length ? 'ready' : summary.suppressed ? 'suppressed' : 'empty'
   return (
     <ChartCard chartId="family-immunization-status" title="Imunisasi rotavirus dan status diare"
-      description="Komposisi status diare pada catatan imunisasi dengan jawaban Ya atau Tidak."
+      description="Proporsi Diare dan Tidak Diare pada setiap kategori imunisasi."
       state={state} errorMessage={error} coverage={hygieneCoverage(summary)}
       className="nexa-family-immunization" insight={immunizationInsight(summary.rows)}
-      limitation="Hanya kategori Ya/Tidak yang disertakan; kategori lain tidak diubah atau disamakan. Perbedaan komposisi tidak mengukur efektivitas vaksin.">
+      limitation="Kategori mengikuti label sumber. Perbedaan komposisi tidak mengukur efektivitas vaksin.">
       <StatusGroupBars rows={summary.rows} mode="percent" />
     </ChartCard>
   )

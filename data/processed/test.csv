@@ -1,0 +1,207 @@
+Umur (bulan),Jenis Kelamin,Kecamatan,BB (kg),TB (cm),Jenis makanan dalam 24 jam terakhir,Frekuensi makan dalam 24 jam terakhir,Sumber Air,Pengelolaan Air (Dimasak),Cuci tangan,Imunisasi Rotavirus,TD,RR,Suhu,SpO2,Status Diare
+18,Laki-laki,Sipahutar,10.0,84.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Tidak,Belum,90/60,24.0,41.0,99.0,Diare
+40,Perempuan,Sipoholon,12.0,88.0,ASI,4,Air kemasan,Ya,Ya,Sudah,80/70,26.0,39.8,96.0,Diare
+2,Laki-laki,Siborongborong,5.3,60.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,100/60,52.0,37.0,99.0,Diare
+1,Perempuan,Sipahutar,4.3,51.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,100/70,22.0,36.6,99.0,Diare
+6,Perempuan,Siborongborong,7.2,73.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,100/60,40.0,37.0,99.0,Diare
+7,Perempuan,Pahae Julu,6.8,69.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Sudah,90/60,48.0,37.0,99.0,Diare
+4,Laki-laki,Siatas Barita,6.0,67.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,80/70,22.0,39.8,100.0,Diare
+3,Laki-laki,Tarutung,6.5,66.0,Susu formula + MPASI,4,Air Sumur,Ya,Tidak,Sudah,100/70,22.0,36.9,99.0,Diare
+7,Laki-laki,Pahae Julu,5.7,63.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,100/70,48.0,37.0,99.0,Diare
+10,Perempuan,Pagaran,6.2,63.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,100/70,24.0,37.9,99.0,Diare
+11,Perempuan,Tarutung,10.0,82.0,Susu formula + MPASI,5,Air PDAM,Ya,Ya,Sudah,100/60,48.0,37.2,99.0,Diare
+3,Perempuan,Adian Koting,8.7,83.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Tidak,Sudah,100/60,40.0,36.8,98.0,Diare
+7,Laki-laki,Sipahutar,7.0,73.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Belum,110/70,22.0,36.0,99.0,Diare
+5,Laki-laki,Siborongborong,4.4,62.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,100/70,22.0,36.9,99.0,Diare
+8,Perempuan,Pahae Julu,8.2,70.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Sudah,100/60,28.0,37.0,99.0,Diare
+12,Laki-laki,Tarutung,9.0,81.0,Nasi/bubur + lauk,3,Air kemasan,Tidak,Ya,Sudah,100/70,32.0,37.0,99.0,Diare
+10,Perempuan,Sipoholon,8.1,74.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,100/60,27.0,37.4,98.0,Diare
+11,Perempuan,Pahae Jae,8.1,74.0,ASI + MPASI,4,Air Sumur,Ya,Ya,Sudah,100/60,27.0,37.4,98.0,Diare
+13,Laki-laki,Siborongborong,6.8,70.0,Susu formula + MPASI,3,Air Sumur,Tidak,Ya,Belum,100/60,28.0,37.0,99.0,Diare
+12,Laki-laki,Siborongborong,11.0,87.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Tidak,Belum,90/60,22.0,39.5,98.0,Diare
+11,Perempuan,Tarutung,7.2,72.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Belum,100/70,24.0,37.0,99.0,Diare
+18,Laki-laki,Tarutung,9.7,77.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Sudah,100/70,22.0,36.9,99.0,Diare
+24,Perempuan,Parmonangan,10.0,77.0,ASI,4,Air Sumur,Ya,Tidak,Sudah,90/60,32.0,37.6,98.0,Diare
+21,Perempuan,Tarutung,11.2,82.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,100/60,24.0,39.0,98.0,Diare
+24,Laki-laki,Sipoholon,12.0,87.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,100/70,22.0,36.6,99.0,Diare
+19,Perempuan,Tarutung,11.5,88.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Belum,100/60,32.0,36.9,99.0,Diare
+18,Perempuan,Siatas Barita,10.0,76.0,Nasi/bubur + lauk,4,Air kemasan,Tidak,Ya,Sudah,100/60,32.0,37.0,99.0,Diare
+18,Perempuan,Pangaribuan,8.0,74.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Belum,100/70,24.0,36.6,99.0,Diare
+16,Laki-laki,Tarutung,13.0,94.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,100/70,26.0,36.6,99.0,Diare
+25,Laki-laki,Tarutung,11.5,88.0,ASI,5,Air PDAM,Ya,Ya,Sudah,100/60,28.0,37.0,99.0,Diare
+27,Perempuan,Tarutung,12.0,95.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,100/70,22.0,36.6,99.0,Diare
+22,Laki-laki,Tarutung,12.1,88.0,ASI + MPASI,3,Air kemasan,Ya,Ya,Sudah,110/80,20.0,36.0,97.0,Diare
+26,Laki-laki,Tarutung,12.7,88.0,ASI + MPASI,4,Air PDAM,Tidak,Ya,Sudah,110/80,24.0,37.0,98.0,Diare
+31,Laki-laki,Pahae Julu,11.0,83.0,ASI,3,Air Sumur,Ya,Ya,Sudah,100/60,36.0,37.0,99.0,Diare
+32,Perempuan,Siatas Barita,13.0,96.0,Susu formula + MPASI,4,Air PDAM,Ya,Ya,Belum,80/60,22.0,38.2,100.0,Diare
+34,Laki-laki,Pahae Jae,15.0,96.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Belum,100/60,48.0,37.0,99.0,Diare
+46,Perempuan,Tarutung,18.5,104.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,100/70,24.0,37.0,99.0,Diare
+46,Perempuan,Tarutung,17.2,99.0,Susu formula + MPASI,5,Air PDAM,Ya,Tidak,Belum,100/60,24.0,37.0,98.0,Diare
+49,Perempuan,Siborongborong,13.0,97.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,80/60,22.0,38.2,100.0,Diare
+53,Laki-laki,Garoga,15.0,90.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Belum,100/60,22.0,36.5,98.0,Diare
+52,Laki-laki,Sipahutar,17.0,107.0,ASI + MPASI,5,Air kemasan,Tidak,Ya,Belum,100/70,24.0,37.0,99.0,Diare
+4,Perempuan,Siatas Barita,6.5,69.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Sudah,100/70,24.0,37.0,99.0,Diare
+2,Perempuan,Pagaran,13.5,96.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,100/70,24.0,36.6,98.0,Diare
+2,Laki-laki,Sipoholon,6.5,66.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Belum,100/70,24.0,37.0,99.0,Diare
+0,Laki-laki,Siborongborong,10.2,86.0,ASI + MPASI,6,Air Sumur,Ya,Ya,Sudah,100/70,24.0,36.9,99.0,Diare
+8,Laki-laki,Siatas Barita,5.0,65.0,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Sudah,100/60,24.0,39.8,99.0,Diare
+5,Laki-laki,Tarutung,6.1,70.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,100/60,22.0,36.0,99.0,Diare
+10,Perempuan,Siatas Barita,11.3,86.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,100/70,24.0,36.6,98.0,Diare
+2,Laki-laki,Siborongborong,10.1,84.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Sudah,100/70,24.0,37.0,99.0,Diare
+7,Laki-laki,Pahae Julu,8.0,77.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Ya,Belum,100/60,24.0,37.0,99.0,Diare
+11,Laki-laki,Siborongborong,6.1,68.0,ASI + MPASI,6,Air kemasan,Ya,Ya,Belum,100/70,22.0,36.6,99.0,Diare
+2,Perempuan,Pahae Julu,5.5,58.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,100/70,24.0,36.6,97.0,Diare
+3,Laki-laki,Siborongborong,7.7,76.0,Susu formula + MPASI,5,Air Sumur,Tidak,Ya,Belum,100/70,32.0,36.8,99.0,Diare
+3,Laki-laki,Siborongborong,5.5,60.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,100/70,32.0,38.0,99.0,Diare
+4,Perempuan,Siborongborong,8.8,74.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,100/70,32.0,39.0,99.0,Diare
+8,Laki-laki,Purba Tua,9.9,77.0,ASI + MPASI,5,Air PDAM,Ya,Ya,Sudah,100/70,32.0,36.8,99.0,Diare
+3,Laki-laki,Siborongborong,9.8,76.0,Nasi/bubur + lauk,6,Air PDAM,Tidak,Ya,Belum,100/60,28.0,36.9,99.0,Diare
+10,Perempuan,Siborongborong,9.2,83.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,100/70,22.0,37.0,97.0,Diare
+12,Perempuan,Siborongborong,12.2,90.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,100/60,48.0,36.9,99.0,Diare
+12,Laki-laki,Sipahutar,5.5,59.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,100/70,24.0,37.0,99.0,Diare
+13,Laki-laki,Garoga,10.0,85.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,100/70,36.0,36.8,99.0,Diare
+4,Laki-laki,Pagaran,7.0,70.0,ASI + MPASI,3,Air PDAM,Tidak,Ya,Belum,100/70,32.0,38.9,99.0,Diare
+5,Laki-laki,Siborongborong,9.9,83.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Belum,100/70,22.0,37.0,99.0,Diare
+12,Laki-laki,Garoga,9.5,82.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Sudah,100/70,24.0,37.0,99.0,Diare
+8,Laki-laki,Siborongborong,9.9,77.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,100/60,22.0,37.0,99.0,Diare
+13,Laki-laki,Purba Tua,6.3,65.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Belum,90/60,22.0,37.0,95.0,Diare
+15,Laki-laki,Siborongborong,6.7,62.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Sudah,100/70,36.0,36.9,98.0,Diare
+18,Laki-laki,Siborongborong,8.8,78.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,90/60,32.0,36.8,99.0,Diare
+16,Laki-laki,Tarutung,7.4,70.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Sudah,100/60,24.0,37.0,98.0,Diare
+15,Laki-laki,Muara,9.8,79.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Tidak,Sudah,90/70,22.0,37.0,99.0,Diare
+15,Laki-laki,Parmonangan,9.8,76.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,100/60,32.0,36.8,99.0,Diare
+8,Laki-laki,Pagaran,9.2,80.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Sudah,100/60,28.0,36.6,98.0,Diare
+9,Laki-laki,Pahae Julu,8.1,78.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Sudah,100/60,40.0,37.4,99.0,Diare
+4,Laki-laki,Siatas Barita,9.3,81.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Tidak,Sudah,100/70,22.0,37.0,99.0,Diare
+7,Laki-laki,Siatas Barita,11.0,84.0,ASI + MPASI,4,Air kemasan,Ya,Ya,Sudah,90/60,28.0,36.8,98.0,Diare
+6,Laki-laki,Parmonangan,6.9,62.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,100/70,22.0,37.0,99.0,Diare
+2,Laki-laki,Pangaribuan,8.3,74.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Belum,100/60,22.0,37.0,99.0,Diare
+3,Laki-laki,Pangaribuan,7.6,74.0,ASI,5,Air PDAM,Ya,Ya,Sudah,110/70,28.0,36.8,98.0,Diare
+9,Laki-laki,Muara,7.5,75.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,120/80,22.0,36.6,99.0,Diare
+8,Perempuan,Siborongborong,8.8,74.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Belum,80/60,22.0,37.4,99.0,Diare
+13,Laki-laki,Siborongborong,8.8,76.0,Susu formula + MPASI,4,Air PDAM,Tidak,Ya,Sudah,100/60,22.0,37.0,99.0,Diare
+7,Perempuan,Siborongborong,9.0,77.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Sudah,100/60,28.0,36.8,98.0,Diare
+12,Perempuan,Adian Koting,9.9,79.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,100/70,24.0,37.0,99.0,Diare
+12,Laki-laki,Siborongborong,11.0,86.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Sudah,90/60,22.0,37.0,99.0,Diare
+15,Perempuan,Pahae Jae,8.5,75.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Sudah,100/60,28.0,37.0,99.0,Diare
+15,Perempuan,Purba Tua,6.9,65.0,ASI,4,Air kemasan,Ya,Tidak,Sudah,100/60,28.0,36.0,99.0,Diare
+16,Perempuan,Siatas Barita,6.5,65.0,ASI + MPASI,3,Air Sumur,Tidak,Ya,Sudah,100/60,24.0,37.4,99.0,Diare
+9,Perempuan,Pagaran,8.0,76.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Belum,100/60,22.0,37.0,99.0,Diare
+19,Laki-laki,Sipahutar,6.1,72.0,Susu formula + MPASI,4,Air Sumur,Ya,Tidak,Belum,100/60,22.0,37.0,99.0,Diare
+12,Perempuan,Parmonangan,14.5,104.0,Nasi/bubur + lauk,4,Air PDAM,Ya,Ya,Sudah,100/70,24.0,37.6,99.0,Diare
+12,Laki-laki,Garoga,12.2,92.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Belum,100/70,22.0,37.0,98.0,Diare
+12,Laki-laki,Siborongborong,11.2,86.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Tidak,Belum,90/60,48.0,37.0,99.0,Diare
+17,Laki-laki,Tarutung,10.3,87.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,100/60,28.0,37.0,99.0,Diare
+20,Laki-laki,Pahae Jae,9.9,82.0,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Sudah,90/60,22.0,37.0,99.0,Diare
+18,Laki-laki,Sipoholon,6.1,68.0,ASI,6,Air PDAM,Ya,Ya,Sudah,100/60,27.0,36.8,99.0,Diare
+21,Perempuan,Pagaran,6.6,70.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,90/60,22.0,37.0,99.0,Diare
+26,Laki-laki,Siborongborong,7.2,70.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Belum,100/60,24.0,37.4,99.0,Diare
+21,Perempuan,Siborongborong,8.0,76.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,90/70,24.0,37.0,99.0,Diare
+28,Laki-laki,Siborongborong,8.1,76.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,90/60,22.0,36.8,99.0,Diare
+17,Laki-laki,Muara,10.8,88.0,ASI + MPASI,4,Air PDAM,Tidak,Ya,Belum,100/60,32.0,36.9,99.0,Diare
+17,Laki-laki,Siborongborong,7.6,74.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Belum,100/70,28.0,36.9,98.0,Diare
+20,Laki-laki,Tarutung,7.6,75.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,90/60,32.0,37.0,97.0,Diare
+25,Laki-laki,Tarutung,12.3,90.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,90/60,26.0,37.0,99.0,Diare
+18,Perempuan,Garoga,7.0,76.0,Nasi/bubur + lauk,6,Air kemasan,Ya,Ya,Belum,100/70,22.0,37.0,99.0,Diare
+25,Perempuan,Sipoholon,6.2,67.0,Susu formula + MPASI,6,Air Sumur,Tidak,Ya,Belum,90/60,32.0,37.0,99.0,Diare
+26,Perempuan,Sipahutar,8.5,77.0,Nasi/bubur + lauk,6,Air Sumur,Tidak,Ya,Belum,90/70,32.0,37.0,99.0,Diare
+22,Laki-laki,Siborongborong,7.4,73.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,100/70,22.0,37.0,99.0,Diare
+26,Laki-laki,Tarutung,7.3,74.0,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Sudah,90/60,32.0,36.6,99.0,Diare
+31,Laki-laki,Siatas Barita,6.7,64.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Sudah,90/60,24.0,37.0,98.0,Diare
+19,Laki-laki,Siborongborong,9.3,80.0,ASI,6,Air Sumur,Ya,Tidak,Sudah,100/70,24.0,37.0,99.0,Diare
+29,Perempuan,Pahae Jae,8.1,77.0,Susu formula + MPASI,3,Air Sumur,Ya,Tidak,Belum,100/70,24.0,36.9,98.0,Diare
+25,Perempuan,Siatas Barita,10.3,82.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Tidak,Belum,100/60,28.0,37.0,99.0,Diare
+28,Laki-laki,Pagaran,6.3,70.0,Nasi/bubur + lauk,3,Air kemasan,Tidak,Ya,Belum,100/70,22.0,39.8,98.0,Diare
+37,Laki-laki,Siborongborong,6.5,70.0,ASI,6,Air kemasan,Tidak,Ya,Sudah,100/60,40.0,37.0,99.0,Diare
+32,Laki-laki,Pahae Julu,6.8,65.0,Susu formula + MPASI,5,Air PDAM,Tidak,Ya,Sudah,90/60,32.0,36.8,99.0,Diare
+32,Laki-laki,Pahae Jae,9.3,77.0,ASI,6,Air Sumur,Ya,Ya,Sudah,100/70,48.0,37.0,99.0,Diare
+33,Perempuan,Siborongborong,6.7,70.0,ASI,4,Air Sumur,Ya,Ya,Sudah,100/60,28.0,37.0,99.0,Diare
+40,Laki-laki,Pagaran,9.3,80.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Belum,100/70,28.0,37.0,99.0,Diare
+37,Laki-laki,Parmonangan,10.3,82.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Ya,Sudah,100/70,22.0,37.0,99.0,Diare
+26,Laki-laki,Siatas Barita,9.8,81.0,Nasi/bubur + lauk,4,Air kemasan,Ya,Ya,Sudah,100/60,28.0,39.8,99.0,Diare
+40,Perempuan,Pahae Jae,7.2,73.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Sudah,100/60,28.0,37.0,97.0,Diare
+39,Laki-laki,Parmonangan,5.0,60.0,Nasi/bubur + lauk,6,Air kemasan,Tidak,Ya,Sudah,100/70,22.0,37.0,95.0,Diare
+41,Laki-laki,Purba Tua,14.0,100.0,ASI,3,Air Sumur,Ya,Tidak,Sudah,100/60,24.0,37.0,99.0,Diare
+37,Perempuan,Siborongborong,10.8,84.0,Susu formula + MPASI,5,Air kemasan,Ya,Ya,Sudah,100/70,24.0,37.8,99.0,Diare
+46,Laki-laki,Siborongborong,12.0,90.0,Nasi/bubur + lauk,5,Air kemasan,Ya,Tidak,Belum,100/70,48.0,36.9,98.0,Diare
+38,Laki-laki,Pangaribuan,5.3,58.0,Nasi/bubur + lauk,5,Air Sumur,Tidak,Ya,Sudah,100/70,32.0,37.0,99.0,Diare
+40,Laki-laki,Pahae Julu,9.5,79.0,ASI,6,Air PDAM,Tidak,Ya,Belum,90/60,24.0,39.5,99.0,Diare
+50,Perempuan,Pangaribuan,14.5,102.0,Susu formula + MPASI,3,Air PDAM,Ya,Tidak,Sudah,100/70,28.0,36.9,99.0,Diare
+52,Laki-laki,Siborongborong,13.2,98.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Belum,100/60,24.0,37.0,99.0,Diare
+46,Perempuan,Pahae Jae,8.5,77.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Tidak,Belum,100/70,22.0,37.0,99.0,Diare
+50,Perempuan,Siborongborong,9.9,80.0,Nasi/bubur + lauk,5,Air PDAM,Tidak,Ya,Sudah,110/70,24.0,37.0,99.0,Diare
+49,Laki-laki,Siborongborong,8.8,79.0,Susu formula + MPASI,5,Air PDAM,Ya,Ya,Belum,100/60,18.0,36.6,99.0,Diare
+45,Perempuan,Siborongborong,6.7,68.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Belum,90/60,25.0,37.0,99.0,Diare
+42,Laki-laki,Sipoholon,7.2,71.0,Nasi/bubur + lauk,4,Air kemasan,Tidak,Ya,Belum,100/60,24.0,37.0,99.0,Diare
+58,Laki-laki,Pahae Jae,14.5,101.0,Susu formula + MPASI,3,Air kemasan,Ya,Tidak,Sudah,80/60,28.0,36.7,99.0,Diare
+4,Laki-laki,Sipahutar,7.2,74.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Sudah,110/80,22.0,37.0,99.0,Diare
+23,Perempuan,Tarutung,9.8,78.0,Nasi/bubur + lauk,6,Air PDAM,Ya,Ya,Belum,100/70,22.0,36.8,99.0,Diare
+14,Perempuan,Balige,10.1,92.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Ya,Belum,90/65,22.0,36.5,96.0,Diare
+20,Laki-laki,Balige,11.4,87.0,Susu formula + MPASI,5,Air kemasan,Tidak,Ya,Belum,100/60,24.0,36.8,99.0,Diare
+13,Laki-laki,Balige,9.8,78.0,ASI,5,Air kemasan,Tidak,Ya,Sudah,95/65,22.0,38.2,99.0,Diare
+8,Perempuan,aek botu,8.5,96.0,Susu formula + MPASI,3,Air Sumur,Tidak,Tidak,Belum,90/60,26.0,37.5,99.0,Diare
+15,Perempuan,Balige,10.3,93.0,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Sudah,100/60,22.0,36.8,97.0,Diare
+7,Perempuan,Balige,8.3,81.0,ASI + MPASI,4,Air Sumur,Tidak,Tidak,Belum,90/60,24.0,37.0,97.0,Diare
+27,Laki-laki,Balros,12.6,78.0,Nasi/bubur + lauk,4,Air Sumur,Ya,Tidak,Sudah,100/70,26.0,37.2,97.0,Diare
+6,Laki-laki,Balige,8.0,72.0,Susu formula + MPASI,4,Air PDAM,Ya,Ya,Sudah,100/60,22.0,36.8,99.0,Diare
+25,Perempuan,Balige,12.4,86.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Tidak,Belum,100/60,22.0,36.5,98.0,Diare
+28,Laki-laki,Habinsaran,13.0,85.0,ASI + MPASI,3,Air kemasan,Ya,Tidak,Sudah,100/60,26.0,37.0,97.0,Diare
+21,Perempuan,Habinsaran,11.5,92.0,ASI + MPASI,6,Air PDAM,Ya,Ya,Belum,90/70,30.0,37.0,99.0,Diare
+30,Laki-laki,Tbn ruing,13.2,71.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Belum,95/65,30.0,38.2,99.0,Diare
+27,Laki-laki,Balige,12.8,83.0,ASI,6,Air Sumur,Tidak,Tidak,Sudah,100/60,30.0,36.9,99.0,Diare
+21,Laki-laki,Balige,11.6,95.0,Susu formula + MPASI,5,Air PDAM,Ya,Ya,Sudah,100/60,30.0,37.5,98.0,Diare
+30,Laki-laki,Balige,13.2,81.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,90/60,24.0,37.2,98.0,Diare
+27,Perempuan,,12.7,72.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,100/60,22.0,36.8,98.0,Diare
+27,Laki-laki,Toruhan,12.8,90.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,95/65,26.0,36.5,98.0,Diare
+24,Perempuan,Toruhan,12.1,83.0,Nasi/bubur + lauk,3,Air Sumur,Ya,Tidak,Sudah,90/65,24.0,37.8,98.0,Diare
+22,Laki-laki,Balige,11.7,91.0,Nasi/bubur + lauk,3,Air PDAM,Tidak,Ya,Belum,100/60,26.0,38.0,99.0,Tidak Diare
+25,Perempuan,Balige,12.3,86.0,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Sudah,100/60,26.0,36.9,97.0,Diare
+25,Perempuan,Balige,12.3,98.0,Susu formula + MPASI,4,Air Sumur,Ya,Ya,Sudah,95/65,26.0,36.5,97.0,Tidak Diare
+39,Perempuan,Sigumpar,14.8,72.0,ASI + MPASI,5,Air Sumur,Ya,Ya,Belum,90/70,26.0,36.9,99.0,Tidak Diare
+18,Perempuan,Porsea,10.9,72.0,Susu formula + MPASI,3,Air kemasan,Ya,Ya,Sudah,90/65,26.0,36.7,98.0,Diare
+42,Perempuan,Tampahan,15.1,77.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Belum,90/65,22.0,36.7,98.0,Diare
+16,Laki-laki,Lumban Julu,10.5,65.0,Nasi/bubur + lauk,5,Air PDAM,Ya,Ya,Sudah,90/60,22.0,37.8,98.0,Tidak Diare
+30,Laki-laki,Balige,13.2,79.0,Susu formula + MPASI,6,Air PDAM,Ya,Ya,Sudah,90/70,26.0,38.5,97.0,Diare
+39,Laki-laki,Balige,14.6,77.0,Susu formula + MPASI,4,Air PDAM,Tidak,Ya,Sudah,90/70,22.0,37.5,97.0,Diare
+30,Laki-laki,Silaen,13.1,71.0,ASI + MPASI,5,Air kemasan,Ya,Ya,Sudah,100/60,24.0,37.0,98.0,Diare
+31,Laki-laki,Tampahan,13.4,74.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,100/70,28.0,38.2,98.0,Diare
+28,Perempuan,Porsea,12.9,67.0,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Belum,90/65,26.0,38.2,97.0,Tidak Diare
+18,Laki-laki,Porsea,10.8,70.0,ASI + MPASI,5,Air Sumur,Tidak,Ya,Sudah,100/60,24.0,37.5,98.0,Diare
+9,Perempuan,Silaen,8.9,57.0,Susu formula + MPASI,5,Air Sumur,Tidak,Ya,Belum,90/60,28.0,36.7,97.0,Diare
+30,Laki-laki,Laguboti,13.3,76.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Tidak,Belum,95/65,28.0,36.5,99.0,Tidak Diare
+20,Laki-laki,Silaen,11.3,71.0,Nasi/bubur + lauk,6,Air Sumur,Ya,Ya,Sudah,90/65,28.0,37.5,98.0,Tidak Diare
+26,Laki-laki,Tampahan,12.5,65.0,ASI + MPASI,5,Air kemasan,Ya,Ya,Sudah,90/70,22.0,36.7,96.0,Tidak Diare
+20,Laki-laki,Porsea,11.3,72.0,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Sudah,90/70,24.0,37.2,98.0,Diare
+8,Laki-laki,Balige,8.6,60.0,Susu formula + MPASI,5,Air Sumur,Ya,Ya,Belum,95/65,20.0,38.5,98.0,Tidak Diare
+2,Perempuan,Porsea,5.8,61.0,Susu formula + MPASI,6,Air Sumur,Ya,Ya,Belum,90/60,22.0,36.5,97.0,Diare
+12,Laki-laki,Balige,9.7,70.0,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Sudah,95/65,24.0,37.8,96.0,Tidak Diare
+7,Laki-laki,Tampahan,6.1,51.1,ASI + MPASI,4,Sumber air lainnya,Ya,Ya,Ya,,,,,Tidak Diare
+43,Laki-laki,Sigumpar,13.1,72.2,Susu formula + MPASI,3,Air Sumur,Ya,Tidak,Ya,,,,,Diare
+6,Perempuan,Silaen,2.7,51.8,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,,,,,Tidak Diare
+4,Laki-laki,Porsea,4.1,54.1,ASI,3,Air Sumur,Tidak,Ya,Tidak,,,,,Tidak Diare
+34,Perempuan,Balige,8.7,70.2,Nasi/bubur + lauk,3,Air Sumur,Tidak,Ya,Ya,,,,,Tidak Diare
+52,Laki-laki,Porsea,10.7,68.0,Nasi/bubur + lauk,3,Air kemasan,Ya,Ya,Ya,,,,,Tidak Diare
+7,Laki-laki,Balige,5.1,53.5,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,,,,,Tidak Diare
+16,Perempuan,Tampahan,5.8,55.4,ASI + MPASI,3,Air kemasan,Ya,Ya,Ya,,,,,Tidak Diare
+56,Laki-laki,Laguboti,13.7,77.9,Nasi/bubur + lauk,4,Air PDAM,Tidak,Ya,Ya,,,,,Tidak Diare
+5,Laki-laki,Tampahan,3.2,46.6,ASI,3,Air Sumur,Tidak,Ya,Ya,,,,,Diare
+29,Perempuan,Laguboti,9.5,62.9,Nasi/bubur + lauk,4,Air kemasan,Tidak,Tidak,Ya,,,,,Diare
+26,Perempuan,Porsea,8.3,63.4,Nasi/bubur + lauk,3,Air PDAM,Ya,Ya,Tidak,,,,,Tidak Diare
+10,Laki-laki,Porsea,4.6,59.7,ASI + MPASI,4,Air Sumur,Ya,Ya,Ya,,,,,Tidak Diare
+29,Perempuan,Laguboti,10.5,63.1,Susu formula + MPASI,4,Sumber air lainnya,Ya,Tidak,Ya,,,,,Diare
+36,Laki-laki,Porsea,10.8,70.2,Nasi/bubur + lauk,5,Air Sumur,Ya,Ya,Ya,,,,,Tidak Diare
+53,Perempuan,Porsea,13.2,77.3,Susu formula + MPASI,3,Air PDAM,Ya,Ya,Ya,,,,,Tidak Diare
+55,Perempuan,Silaen,11.2,76.3,ASI + MPASI,3,Air kemasan,Ya,Ya,Ya,,,,,Tidak Diare
+56,Perempuan,Balige,14.7,74.1,ASI + MPASI,5,Air Sumur,Ya,Tidak,Tidak,,,,,Diare
+33,Laki-laki,Silaen,9.2,60.1,Susu formula + MPASI,3,Sumber air lainnya,Ya,Tidak,Ya,,,,,Tidak Diare
+39,Laki-laki,Silaen,11.3,71.0,ASI + MPASI,4,Air Sumur,Tidak,Tidak,Ya,,,,,Diare
+38,Laki-laki,Tampahan,12.5,65.0,ASI + MPASI,3,Air Sumur,Ya,Ya,Tidak,,,,,Diare
+22,Perempuan,Tampahan,7.8,58.0,ASI + MPASI,4,Air PDAM,Ya,Ya,Ya,,,,,Diare
+42,Perempuan,Sigumpar,9.3,70.4,Nasi/bubur + lauk,3,Air Sumur,Ya,Ya,Ya,,,,,Tidak Diare
+23,Laki-laki,Lumban Julu,7.8,66.6,Nasi/bubur + lauk,4,Air Sumur,Tidak,Ya,Ya,,,,,Tidak Diare
+41,Laki-laki,Porsea,11.3,72.4,ASI + MPASI,4,Air kemasan,Tidak,Ya,Tidak,,,,,Tidak Diare
+21,Perempuan,Balige,6.6,60.5,Susu formula + MPASI,3,Air Sumur,Ya,Ya,Ya,,,,,Tidak Diare
+0,Laki-laki,Tampahan,3.0,53.5,ASI,3,Air Sumur,Ya,Ya,Ya,,,,,Tidak Diare
+24,Perempuan,Silaen,8.6,63.4,Nasi/bubur + lauk,3,Sumber air lainnya,Ya,Ya,Ya,,,,,Tidak Diare
+19,Laki-laki,Porsea,5.4,56.6,Susu formula + MPASI,4,Sumber air lainnya,Ya,Ya,Ya,,,,,Diare
+37,Laki-laki,Balige,9.7,70.3,ASI + MPASI,3,Air kemasan,Ya,Ya,Tidak,,,,,Tidak Diare

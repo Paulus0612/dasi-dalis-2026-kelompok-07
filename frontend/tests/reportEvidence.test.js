@@ -44,12 +44,12 @@ test('small categories do not determine headline and retain existing display pol
   assert.equal(evidence.maxRate, 75)
 })
 
-test('rotavirus only uses explicit Ya and Tidak, with no harmonization of other categories', () => {
+test('rotavirus evidence includes both label pairs without merging', () => {
   const records = [...group(15, 5, { rotavirus: 'Ya' }), ...group(5, 15, { rotavirus: 'Tidak' }), ...group(80, 20, { rotavirus: 'Sudah' }), ...group(80, 20, { rotavirus: 'Belum' })]
   const vaccine = factor(summarizeReportEvidence(records), 'vaccine')
-  assert.deepEqual(vaccine.rows.map(row => [row.label, row.n]), [['Ya', 20], ['Tidak', 20]])
-  assert.equal(vaccine.range.gap, 50)
-  assert.match(vaccine.coverage, /40 dari 240/)
+  assert.deepEqual(vaccine.rows.map(row => [row.label, row.n]), [['Sudah', 100], ['Belum', 100], ['Ya', 20], ['Tidak', 20]])
+  assert.equal(vaccine.range.gap, 55)
+  assert.match(vaccine.coverage, /240 dari 240/)
 })
 
 test('ties are retained at displayed precision instead of arbitrary winner selection', () => {

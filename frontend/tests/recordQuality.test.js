@@ -69,22 +69,22 @@ test('Audit masks small missing counts and small complements, without ranking hi
   assert.ok(hidden.every(row => !Object.hasOwn(row, 'missing') && !Object.hasOwn(row, 'percent')))
   assert.match(columnCompletenessInsight(result), /Tidak ditemukan/)
 })
-test('Family dot plots use separate valid denominators and fixed Ya/Tidak slots', () => {
+test('Family dot plots use separate valid denominators and preserve vaccine labels', () => {
   const records = [...twoStatuses(15,5), ...twoStatuses(5,15,{waterCooked:'Tidak',handwashing:'Tidak',rotavirus:'Tidak'}), ...many(10,{rotavirus:'Sudah',handwashing:''})]
   const [water, hands, vaccine] = summarizeFamilyComparison(records)
-  assert.deepEqual([water.valid,hands.valid,vaccine.valid],[50,40,40])
-  assert.deepEqual(vaccine.rows.map(row => [row.label,row.n,row.percent]),[['Ya',20,75],['Tidak',20,25]])
+  assert.deepEqual([water.valid,hands.valid,vaccine.valid],[50,40,50])
+  assert.deepEqual(vaccine.rows.map(row => [row.label,row.n,row.percent]),[['Sudah',10,100],['Belum',undefined,undefined],['Ya',20,75],['Tidak',20,25]])
   assert.ok(Math.abs(water.rows[0].percent - 100 * 25 / 30) < 1e-9)
-  assert.equal(vaccine.excludedCategory,10)
+  assert.equal(vaccine.excludedCategory,0)
   assert.equal(hands.missingFactor,10)
-  assert.match(familyComparisonInsight([water,hands,vaccine]), /air dimasak: Ya.*83,3%/)
+  assert.match(familyComparisonInsight([water,hands,vaccine]), /imunisasi rotavirus: Sudah.*100/)
 })
 test('Family comparison does not merge Sudah/Belum into Ya/Tidak and distinguishes hidden from empty', () => {
   const factors = summarizeFamilyComparison([...many(4), ...many(5,{rotavirus:'Belum'}), ...many(5,{rotavirus:'Sudah'})])
   const vaccine = factors.find(f => f.key === 'vaccine')
-  assert.equal(vaccine.excludedCategory,10)
-  assert.deepEqual(vaccine.rows,[{label:'Ya',state:'suppressed'},{label:'Tidak',state:'empty'}])
-  assert.equal(vaccine.displayed,0)
+  assert.equal(vaccine.excludedCategory,0)
+  assert.deepEqual(vaccine.rows.slice(2),[{label:'Ya',state:'suppressed'},{label:'Tidak',state:'empty'}])
+  assert.equal(vaccine.displayed,10)
 })
 test('All three analyses respect filtered empty data and avoid mutation', () => {
   const records = many(5).map(Object.freeze)

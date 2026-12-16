@@ -86,7 +86,6 @@ export function columnCompletenessInsight(summary) {
 }
 
 // Each factor has its own valid denominator. Reuse the existing factor summaries.
-// Per the latest UI decision, immunization is limited to Ya/Tidak without merging source labels.
 export function summarizeFamilyComparison(records, minCount = MIN_AGGREGATE_COUNT) {
   const factors = [
     { key: 'water', title: 'Air dimasak', summary: summarizeCookedWater(records, minCount) },
@@ -99,7 +98,7 @@ export function summarizeFamilyComparison(records, minCount = MIN_AGGREGATE_COUN
     missingStatus: summary.missingStatus, invalidStatus: summary.invalidStatus,
     excludedCategory: summary.excludedCategory ?? 0,
     suppressed: summary.suppressed,
-    rows: HYGIENE_OPTIONS.map(label => {
+    rows: (summary.labels ?? HYGIENE_OPTIONS).map(label => {
       const row = summary.rows.find(item => item.label === label)
       return row ? { label, state: 'ready', n: row.n, diarrhea: row.diarrhea, nonDiarrhea: row.nonDiarrhea, percent: row.diarrheaPercent }
         : { label, state: summary.suppressedLabels.includes(label) ? 'suppressed' : 'empty' }

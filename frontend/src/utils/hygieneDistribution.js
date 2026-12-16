@@ -8,9 +8,16 @@ const clean = (value) => String(value ?? '').trim()
 const small = (count, min) => count > 0 && count < min
 const percent = (count, n) => n ? 100 * count / n : null
 
-// Restrict the display to explicit Ya/Tidak; do not infer equivalence with Sudah/Belum.
+// Preserve both questionnaires' labels. Their equivalence has not been verified.
+const immunizationPairs = [['Sudah', 'Belum'], HYGIENE_OPTIONS]
+const immunizationNames = new Map(immunizationPairs.flat().map(label => [label.toLowerCase(), label]))
+
 export function immunizationCategory(value) {
-  return cookedWaterCategory(value)
+  return immunizationNames.get(clean(value).toLowerCase()) ?? null
+}
+
+export function immunizationLabels(observed) {
+  return immunizationPairs.filter(pair => pair.some(label => observed.has(label))).flat()
 }
 
 export function summarizeHandwashing(records, minCount = MIN_AGGREGATE_COUNT) {
@@ -28,7 +35,8 @@ export function summarizeImmunization(records, minCount = MIN_AGGREGATE_COUNT) {
   const summary = summarizeFactorStatus(included, 'rotavirus', immunizationCategory, minCount)
   summary.excludedCategory = records.length - included.length
   summary.total = records.length
-  summary.rows.sort((a, b) => HYGIENE_OPTIONS.indexOf(a.label) - HYGIENE_OPTIONS.indexOf(b.label))
+  summary.labels = immunizationLabels(new Set([...summary.rows.map(row => row.label), ...summary.suppressedLabels]))
+  summary.rows.sort((a, b) => summary.labels.indexOf(a.label) - summary.labels.indexOf(b.label))
   return summary
 }
 
