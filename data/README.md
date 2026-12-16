@@ -12,8 +12,12 @@ Proses ekspor preprocessing membuat `metadata/` saat menyimpan manifest dan audi
 
 Tidak ada file dataset yang boleh di-commit jika ukurannya lebih dari 50 MB. Untuk dataset yang lebih besar, simpan di luar repository dan catat tautan serta prosedur pengambilannya pada dokumentasi dataset.
 
-## Dataset final
+## Dataset dashboard
+
+Impor lokal dari **Muat ke Dashboard** disimpan di `processed/warehouse.csv` dan `warehouse.db`. Keduanya diabaikan Git. Loader lokal dan opsi `--import-csv` untuk warehouse Railway yang kosong mengutamakan CSV tersebut saat tersedia. Untuk layanan Railway yang sudah menggunakan Atlas, ganti data melalui dashboard. Perubahan lokal tidak otomatis dikirim ke Atlas.
+
+## Data latih model
 
 Untuk menjalankan pipeline yang memerlukan data mentah, tempatkan workbook sumber yang diberikan tim di `data/raw/dataset_diare_balita_FINAL_ID_ANK.xlsx`. Workbook berisi 1.030 baris × 21 kolom pada sheet `Data Gabungan`. SHA-256 `e874a22ab57c51b5d3d4c63ba00283278159c62c8d2a506db13dc69082e9ade9`.
 
-Gunakan dataset final ini sebagai satu-satunya sumber data proyek.
+File `processed/dataset_diare_balita_final_clean.csv` adalah sumber pelatihan model yang tersimpan. Pertahankan isinya untuk mereproduksi metrik model. Data dashboard dapat memiliki label dan distribusi yang berbeda.

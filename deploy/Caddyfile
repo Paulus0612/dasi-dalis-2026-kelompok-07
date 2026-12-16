@@ -1,0 +1,7 @@
+{$DOMAIN} {
+    basic_auth {
+        {$AUTH_USER} {$AUTH_HASH}
+    }
+
+    reverse_proxy frontend:80
+}

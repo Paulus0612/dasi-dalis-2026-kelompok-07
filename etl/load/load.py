@@ -26,6 +26,7 @@ SQLITE_TYPES = {
 }
 TABLE_NAME_PATTERN = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+WAREHOUSE_CSV = PROJECT_ROOT / "data" / "processed" / "warehouse.csv"
 CONFIG_PATH = PROJECT_ROOT / "etl" / "config" / "config.yaml"
 STAR_SCHEMA_PATH = PROJECT_ROOT / "warehouse" / "ddl" / "schema.sql"
 STAR_SCHEMA_TABLES = (
@@ -268,6 +269,9 @@ def load_star_schema(
             + ", ".join(STAR_SCHEMA_TABLES)
         )
 
+    # A dashboard import has its own CSV. Keep the model's training data intact.
+    if source_path is None and WAREHOUSE_CSV.is_file():
+        source_path = WAREHOUSE_CSV
     source = Path(source_path or configured_source).expanduser()
     database = Path(database_path or configured_database).expanduser()
     if not source.is_absolute():

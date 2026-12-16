@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Masuk · Diarrhea Analytics</title>
+  <style nonce="{{.Nonce}}">
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+      padding: 20px; background: #f3f7f5; font: 16px/1.5 "Segoe UI", Arial, sans-serif; color: #192e27 }
+    main { width: min(100%, 420px); min-width: 0; padding: clamp(24px, 6vw, 40px);
+      background: white; border: 1px solid #dce7e1; border-radius: 20px; box-shadow: 0 14px 45px #192e270a }
+    header { display: flex; align-items: center; gap: 12px; line-height: 1.2; font-weight: 700 }
+    small { display: block; color: #52635a; font-weight: 400; margin-top: 3px }
+    h1 { font-size: 25px; letter-spacing: -.6px; line-height: 1.25; margin: 30px 0 22px }
+    label { display: block; margin: 16px 0 6px; font-size: 14px; font-weight: 600 }
+    input, button { font: inherit; border-radius: 9px; width: 100%; min-height: 46px }
+    input { padding: 10px 12px; border: 1px solid #becfc6; color: inherit; background: white }
+    input[readonly] { background: #f4f7f6; color: #52635a }
+    input:focus, button:focus-visible { outline: 3px solid #94d7bf; outline-offset: 1px }
+    .secret { position: relative }
+    .secret input { padding-right: 100px }
+    button { cursor: pointer; border: 0; font-weight: 600 }
+    #toggle { position: absolute; right: 4px; top: 5px; min-height: 36px; width: auto;
+      padding: 6px 8px; font-size: 13px; color: #08776d; background: transparent }
+    button[type=submit] { margin-top: 24px; background: #126955; color: white }
+    button[type=submit]:hover { background: #0a5544 }
+    p { padding: 12px 14px; border-radius: 9px; background: #fff3ee; color: #9e391d; font-size: 14px }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true">
+        <rect width="44" height="44" rx="12" fill="#e8f3ec"/>
+        <rect x="10" y="23" width="6" height="10" rx="3" fill="#53aa7c"/>
+        <rect x="19" y="17" width="6" height="16" rx="3" fill="#307959"/>
+        <rect x="28" y="10" width="6" height="23" rx="3" fill="#192e27"/>
+      </svg>
+      <div>Diarrhea Analytics<small>Kelompok 07</small></div>
+    </header>
+    <h1>Masuk ke dashboard</h1>
+    {{if .Message}}<p role="alert">{{.Message}}</p>{{end}}
+    <form method="post" action="/login">
+      <label for="username">Nama pengguna</label>
+      <input id="username" name="username" value="team" autocomplete="username" readonly>
+      <label for="password">Kata sandi</label>
+      <div class="secret">
+        <input id="password" name="password" type="password" autocomplete="current-password" required autofocus>
+        <button id="toggle" type="button" aria-controls="password" hidden>Tampilkan</button>
+      </div>
+      <button type="submit">Masuk</button>
+    </form>
+  </main>
+  <script nonce="{{.Nonce}}">
+    const field = document.getElementById('password')
+    const toggle = document.getElementById('toggle')
+    toggle.hidden = false
+    toggle.addEventListener('click', () => {
+      const show = field.type === 'password'
+      field.type = show ? 'text' : 'password'
+      toggle.textContent = show ? 'Sembunyikan' : 'Tampilkan'
+    })
+  </script>
+</body>
+</html>

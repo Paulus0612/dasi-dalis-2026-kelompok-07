@@ -98,6 +98,17 @@ export default function Sidebar({
         })}
       </nav>
 
+      {import.meta.env.VITE_DASHBOARD_LOGIN === 'true' && (
+        <form method="post" action="/logout">
+          <button className="nav-item" type="submit" aria-label="Keluar" title="Keluar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M10 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5M10 12h11m-5-5 5 5-5 5" />
+            </svg>
+            <span className="nav-label">Keluar</span>
+          </button>
+        </form>
+      )}
       <div className="sidebar-footer">
         <div className="profile-avatar" aria-hidden="true">07</div>
         <div className="profile-copy">

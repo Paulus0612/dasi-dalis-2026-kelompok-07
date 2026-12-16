@@ -59,7 +59,7 @@ Repository ini memiliki beberapa direktori utama dengan fungsi sebagai berikut:
 
 ## Menjalankan Aplikasi
 
-Dashboard membaca `data/warehouse.db` melalui API Go. Untuk melihat analitik, cukup jalankan Go dan React. Layanan Python diperlukan untuk preprocessing unggahan, prediksi, dan evaluasi model.
+Pada instalasi lokal standar, dashboard membaca `data/warehouse.db` melalui API Go. Untuk melihat analitik lokal, cukup jalankan Go dan React. Layanan Python diperlukan untuk preprocessing unggahan, prediksi, dan evaluasi model. Deployment Railway menggunakan [MongoDB Atlas](#warehouse-mongodb-atlas-di-railway) dengan bantuan layanan Python.
 
 ### Instalasi Python
 
@@ -90,6 +90,47 @@ Buka [dashboard](http://localhost:5173) dan biarkan terminal layanan tetap terbu
 
 Skrip menggunakan Python dari `.venv` jika tersedia. Warehouse bawaan dibuat dari CSV hanya jika file belum ada dan `WAREHOUSE_DB` belum ditentukan. Jika model belum tersedia, halaman analitik tetap dapat digunakan.
 
+### Hosting di Railway
+
+Satu layanan `dashboard` menjalankan React dan API Go di port publik yang sama. Model Python hanya mendengarkan di `127.0.0.1:8000`. Jalankan satu replika. [Volume persisten Railway](https://docs.railway.com/volumes/reference) pada `/app/data` mempertahankan salinan SQLite sebelum migrasi.
+
+#### Warehouse MongoDB Atlas di Railway
+
+Sumber data produksi adalah database `dasi_dalis_07` di Atlas. Di MongoDB Compass, buka koneksi tersimpan **Atlas - Kelompok 07** dengan hak baca, kemudian pilih database tersebut. Untuk komputer lain, gunakan [panduan koneksi Compass](https://www.mongodb.com/docs/compass/connect/) dan akun baca yang diizinkan. Jangan menyalin kredensial layanan ke frontend atau menyimpan URI di Git.
+
+Kelima koleksi bernama `Fact_ObservasiBalita`, `Dim_Balita`, `Dim_Wilayah`, `Dim_Waktu`, dan `Dim_FaktorKesehatan`. Setiap `_id` sama dengan primary key pada [skema warehouse](warehouse/documentation/README.md). Go menggunakan kueri SQL yang sama untuk membaca snapshot lokal sementara dari Atlas. Saat ada permintaan dashboard, Python memperbarui snapshot yang sudah berumur 10 detik atau lebih. Unggahan lewat Data Management mengganti kelima koleksi dalam satu transaksi dan membatalkan cache. File SQLite lama tidak mengikuti perubahan di Atlas.
+
+| Variabel layanan | Fungsi |
+|---|---|
+| `MONGODB_URI` | URI SRV Atlas dengan hak baca-tulis khusus database ini. Simpan sebagai rahasia di Railway. |
+| `WAREHOUSE_BACKEND` | `mongodb` untuk produksi Atlas. Default instalasi baru adalah `sqlite`. |
+| `MONGODB_BOOTSTRAP` | `0` untuk operasi normal. Hanya setel `1` saat migrasi awal dari volume yang sudah berisi data. |
+
+Untuk migrasi pertama, jalankan dengan backend `sqlite`, URI yang benar, dan `MONGODB_BOOTSTRAP=1`. Proses ini menolak menimpa koleksi yang berisi data, memeriksa hasil impor terhadap sumber, dan mengaktifkan Atlas untuk proses tersebut jika berhasil. Setelah memeriksa log migrasi, tetapkan `WAREHOUSE_BACKEND=mongodb` dan `MONGODB_BOOTSTRAP=0` bersamaan. Sesudah deploy, jalankan `python deploy/railway/publish.py --verify-only` dan periksa nama warehouse serta jumlah observasi. Cadangkan Atlas sebelum mengganti dataset. Mengembalikan backend ke SQLite akan menampilkan data lama.
+
+#### Membuat atau memperbarui deployment
+
+Untuk proyek Railway **baru**, jalankan perintah berikut dari root repository dengan Python 3.12+ dan Node.js 22+ beserta npm. Skrip memakai Railway CLI melalui `npx`, membuka [login Railway](https://docs.railway.com/cli/login) bila diperlukan, membuat proyek dan volume sesuai [konfigurasi infrastruktur](.railway/railway.ts) di region Amsterdam, lalu memasang domain HTTPS dan memeriksa akses. Penggunaan layanan dan volume mengikuti paket akun Railway.
+
+```powershell
+python deploy/railway/publish.py --import-csv
+```
+
+Gunakan `--import-csv` hanya dengan izin pemilik data. Tanpa opsi ini, skema dibuat kosong. Jika ada beberapa workspace, tambahkan `--workspace ID` sesuai daftar yang ditampilkan. Folder `data/` tidak ikut dikirim saat build. Skrip memeriksa autentikasi sebelum mengunggah CSV melalui HTTPS dan melewati impor jika sudah ada observasi.
+
+Buka `/login` di domain HTTPS dashboard. Nama pengguna `team` sudah terisi. Salin nilai **Railway → dashboard → Variables → DASHBOARD_PASSWORD** dan tempel di kolom kata sandi. Izinkan cookie situs ini. Sesi berlaku selama 8 jam atau sampai layanan dimulai ulang. Gunakan **Keluar** di sidebar untuk mengakhiri sesi. Login ini juga memberi akses untuk mengganti data. Batasi pembagiannya kepada anggota yang berwenang.
+
+Untuk memperbarui deployment yang sudah tertaut ke folder ini, periksa tujuan dengan `npx.cmd -y @railway/cli@5.84.0 status`. Jika proyek dan lingkungan tujuan sesuai, jalankan kedua perintah berikut.
+
+```powershell
+npx.cmd -y @railway/cli@5.84.0 up --service dashboard
+python deploy/railway/publish.py --verify-only
+```
+
+Jika unggahan awal terputus, gunakan `python deploy/railway/publish.py --verify-only --import-csv`. Deployment dengan CLI memakai berkas lokal dan tidak mengatur deploy otomatis dari GitHub.
+
+Jika mengubah konfigurasi infrastruktur, jalankan `npm.cmd ci --prefix .railway --ignore-scripts` dan `npx.cmd -y @railway/cli@5.84.0 config plan`. Periksa rencana sebelum menjalankan `npx.cmd -y @railway/cli@5.84.0 config apply`. Variabel layanan dikelola terpisah di Railway.
+
 ### Deployment dengan Docker Compose
 
 Docker menjalankan frontend Nginx, API Go, dan service model Python sebagai container terpisah. Ketiganya tetap dapat dikelola bersama dengan Compose. Database SQLite tetap berada di host dan tidak disalin ke image.
@@ -109,9 +150,38 @@ Untuk memakai direktori data lain, atur `DATA_DIR` ke direktori yang berisi `war
 
 Secara default, port web hanya terikat ke `127.0.0.1`. **Jangan membuka aplikasi langsung ke internet tanpa autentikasi dan pembatasan akses**: API saat ini tidak memiliki autentikasi, termasuk endpoint Data Management yang dapat mengganti isi warehouse. Untuk deployment publik, taruh reverse proxy ber-TLS dan kontrol akses di depan frontend. Data proyek berisi informasi kesehatan; simpan warehouse dan backup di lokasi yang aksesnya dibatasi.
 
+#### Akses publik melalui domain
+
+Untuk server Ubuntu yang memiliki IP publik, Docker, dan domain, Compose menyediakan Caddy sebagai reverse proxy opsional dengan HTTPS otomatis dan Basic Auth. Backend dan model tetap berada di jaringan Docker internal. Pastikan DNS `A` (dan `AAAA` jika digunakan) domain mengarah ke server serta port masuk `80/tcp`, `443/tcp`, dan `443/udp` diizinkan oleh firewall server dan provider. Jika server berada di belakang router, teruskan port `80` dan `443` ke server tersebut.
+
+Di server, pastikan `data/warehouse.db` tersedia. File ini diabaikan Git dan tidak ikut terunggah saat clone; salin dari sumber yang berizin melalui kanal aman atau buat ulang warehouse di server. Jangan commit database ke repository.
+
+Salin `.env.example` menjadi `.env`, lalu isi `DOMAIN` dan `AUTH_USER`:
+
+```sh
+cp .env.example .env
+nano .env
+```
+
+Buat hash kata sandi secara interaktif agar kata sandi asli tidak masuk ke command history:
+
+```sh
+docker run --rm -it caddy:2-alpine caddy hash-password
+```
+
+Masukkan hash yang dihasilkan ke `AUTH_HASH` di `.env` dengan tanda petik tunggal, lalu jalankan dari root repository:
+
+```sh
+docker compose --profile public up --build -d
+docker compose --profile public ps
+docker compose --profile public logs -f caddy
+```
+
+Buka `https://<DOMAIN>` dan masuk dengan kredensial yang sudah ditetapkan. Jangan commit `.env` atau membagikan hash/kata sandi. Basic Auth adalah satu gerbang login bersama, bukan pengganti kebijakan perlindungan data atau audit akses. Untuk data kesehatan nyata, batasi pengguna yang diberi kredensial; pertimbangkan VPN atau SSO organisasi jika tersedia.
+
 ### Menyiapkan warehouse
 
-Jika `data/warehouse.db` sudah ada, langsung jalankan backend. File ini diabaikan Git. Pada instalasi baru, jalankan perintah berikut dari root proyek untuk membuatnya dari `data/processed/dataset_diare_balita_final_clean.csv`.
+Jika `data/warehouse.db` sudah ada, langsung jalankan backend. Untuk membuat ulang warehouse lokal, loader membaca `data/processed/warehouse.csv` dari unggahan terakhir. Jika file itu belum ada, loader menggunakan CSV bawaan dari konfigurasi ETL. Periksa sumber yang aktif sebelum menjalankan perintah berikut dari root proyek.
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -143,7 +213,7 @@ Buka alamat yang dicetak Vite, biasanya [http://localhost:5173](http://localhost
 
 Di **Data Management**, klik **Data Import** untuk membuka pemilih file. Pilih file `.csv` berformat UTF-8 atau workbook `.xlsx`, `.xls`, `.xlsm`, atau `.xlsb` dengan 21 kolom dataset proyek. Klik **Jalankan preprocessing** untuk menampilkan tabel hasil. Tombol **Ekspor CSV** muncul setelah preprocessing berhasil dan mengunduh seluruh hasil. Untuk workbook, sistem memilih sheet `Data Gabungan` jika tersedia, atau sheet pertama jika tidak tersedia.
 
-Unggahan digunakan untuk pratinjau dan ekspor di halaman ini. Jalankan layanan Python dan Go untuk menggunakannya.
+Pratinjau dan ekspor tidak mengubah warehouse. Klik **Muat ke Dashboard** untuk mengganti seluruh data aktif. Pada Railway dengan MongoDB Atlas, kelima koleksi diperbarui dalam satu transaksi. Pada SQLite lokal, aplikasi menyimpan hasil impor di `data/processed/warehouse.csv`. Impor tidak melatih ulang model. Metrik di halaman model tetap merujuk pada data latih sebelumnya.
 
 ### Memeriksa koneksi
 

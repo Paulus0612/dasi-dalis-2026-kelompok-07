@@ -55,3 +55,27 @@ services:
       - "127.0.0.1:${WEB_PORT:-8080}:80"
     depends_on:
       - backend
+
+  caddy:
+    image: caddy:2-alpine
+    profiles:
+      - public
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN:-dashboard.example.org}
+      AUTH_USER: ${AUTH_USER:-team}
+      AUTH_HASH: ${AUTH_HASH:-}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - frontend
+
+volumes:
+  caddy_data:
+  caddy_config:

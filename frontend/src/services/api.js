@@ -34,6 +34,11 @@ async function request(path, options) {
     throw new Error('Backend tidak dapat dihubungi. Pastikan layanan Go berjalan dan alamat API benar.')
   }
 
+  if (response.status === 401 && import.meta.env?.VITE_DASHBOARD_LOGIN === 'true') {
+    window.location.replace('/login?expired')
+    throw new Error('Sesi berakhir. Silakan masuk lagi.')
+  }
+
   const text = await response.text()
   let result = null
   if (text) {

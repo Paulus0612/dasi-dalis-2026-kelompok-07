@@ -13,6 +13,8 @@ __pycache__/
 *.joblib
 !models/trained/best_model.joblib
 *.db
+/data/processed/warehouse.csv
+/data/processed/.upload-*.csv
 etl/reports/laporan_kualitas.json
 etl/reports/laporan_kualitas.csv
 

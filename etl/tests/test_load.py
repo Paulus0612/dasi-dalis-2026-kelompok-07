@@ -4,6 +4,7 @@ import unittest
 from contextlib import closing
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 import pandas as pd
 
@@ -170,6 +171,28 @@ class SQLiteLoadTests(unittest.TestCase):
                     "ID BALITA",
                     DESTINATION_TYPES,
                 )
+
+    def test_reload_uses_last_dashboard_upload_unless_source_is_explicit(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            upload = root / "warehouse.csv"
+            other = root / "explicit.csv"
+            db = root / "warehouse.db"
+            fixture = PROJECT_ROOT / "data/processed/dataset_diare_balita_final_clean.csv"
+            with fixture.open(encoding="utf-8-sig", newline="") as file:
+                header = next(csv.reader(file))
+            for path, status in ((upload, "Diare"), (other, "Tidak Diare")):
+                with path.open("w", encoding="utf-8", newline="") as file:
+                    writer = csv.DictWriter(file, fieldnames=header)
+                    writer.writeheader()
+                    writer.writerow({"ID BALITA": "TEST-01", "Status Diare": status})
+
+            with patch("etl.load.load.WAREHOUSE_CSV", upload):
+                for source, expected in ((other, 0), (None, 1)):
+                    load_star_schema(source_path=source, database_path=db)
+                    with closing(sqlite3.connect(db)) as conn:
+                        rows = conn.execute("SELECT status_diare FROM Fact_ObservasiBalita").fetchall()
+                    self.assertEqual(rows, [(expected,)])
 
     def test_star_schema_integrity_and_warehouse_queries(self):
         processed_csv = (

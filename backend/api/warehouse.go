@@ -173,9 +173,13 @@ func dashboardStatus(ctx context.Context, db *sql.DB) (any, error) {
 	if err := db.QueryRowContext(ctx, query).Scan(&count, &duplicateIDCount); err != nil {
 		return nil, err
 	}
+	warehouse := "SQLite"
+	if os.Getenv("WAREHOUSE_BACKEND") == "mongodb" {
+		warehouse = "MongoDB Atlas"
+	}
 	return map[string]any{
 		"status":           "connected",
-		"warehouse":        "SQLite",
+		"warehouse":        warehouse,
 		"recordCount":      count,
 		"factTable":        "Fact_ObservasiBalita",
 		"duplicateIdCount": duplicateIDCount,

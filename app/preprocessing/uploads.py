@@ -15,7 +15,7 @@ from starlette.concurrency import run_in_threadpool
 from app.preprocessing import clean_representations, standardize_categories
 from app.preprocessing.cleaning import DataCleaningError
 from app.preprocessing.standardization import DataStandardizationError
-from etl.load.load import load_star_schema
+from etl.load.load import WAREHOUSE_CSV, load_star_schema
 
 
 router = APIRouter(prefix="/api/data-management")
@@ -188,22 +188,28 @@ async def load_upload(request: Request, format: str) -> JSONResponse:
         raise HTTPException(422, str(exc)) from exc
 
     project_root = Path(__file__).resolve().parents[2]
-    processed_dir = project_root / "data" / "processed"
+    processed_dir = WAREHOUSE_CSV.parent
     processed_dir.mkdir(parents=True, exist_ok=True)
     staged_path = processed_dir / f".upload-{uuid4().hex}.csv"
-    target_path = processed_dir / "dataset_diare_balita_final_clean.csv"
 
     dataframe = pd.DataFrame(result["rows"], columns=result["columns"], dtype=object)
-    dataframe.to_csv(staged_path, index=False, encoding="utf-8-sig")
+    store = getattr(request.app.state, "mongo", None)
     try:
-        load_result = load_star_schema(
-            source_path=staged_path,
-            database_path=project_root / "data" / "warehouse.db",
-        )
-        staged_path.replace(target_path)
+        dataframe.to_csv(staged_path, index=False, encoding="utf-8-sig")
+        if store is not None:
+            load_result = await run_in_threadpool(store.load_csv, staged_path)
+        else:
+            load_result = load_star_schema(
+                source_path=staged_path,
+                database_path=project_root / "data" / "warehouse.db",
+            )
+            staged_path.replace(WAREHOUSE_CSV)
     except Exception as exc:
-        staged_path.unlink(missing_ok=True)
+        if store is not None:
+            raise HTTPException(422, "Impor MongoDB gagal. Periksa data dan koneksi Atlas.") from None
         raise HTTPException(422, f"Dataset tidak dapat dimuat ke warehouse: {exc}") from exc
+    finally:
+        staged_path.unlink(missing_ok=True)
 
     return JSONResponse(
         {

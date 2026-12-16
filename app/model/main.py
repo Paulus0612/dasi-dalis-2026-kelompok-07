@@ -1,10 +1,11 @@
 from contextlib import asynccontextmanager
+import os
 from pathlib import Path
 from typing import Annotated
 
 import joblib
 import pandas as pd
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, HTTPException, Request
 from pydantic import BaseModel, ConfigDict, Field
 
 from app.preprocessing.uploads import router as uploads_router
@@ -102,7 +103,20 @@ async def lifespan(app: FastAPI):
     artifact, metrics = load_model_info()
     app.state.model_artifact = artifact
     app.state.model_metrics = metrics
-    yield
+    store = None
+    try:
+        if os.environ.get("WAREHOUSE_BACKEND") == "mongodb":
+            from app.mongo_warehouse import MongoWarehouse
+            try:
+                store = MongoWarehouse.from_env(Path(os.environ["WAREHOUSE_DB"]))
+                store.refresh()
+            except Exception as exc:
+                raise RuntimeError(f"MongoDB belum siap ({type(exc).__name__}).") from None
+        app.state.mongo = store
+        yield
+    finally:
+        if store is not None:
+            store.db.client.close()
 
 
 app = FastAPI(title="DA DS Model Service", version="0.1.0", lifespan=lifespan)
@@ -111,6 +125,18 @@ app.include_router(uploads_router)
 
 @app.get("/health")
 def health() -> dict[str, str]:
+    return {"status": "ok"}
+
+
+@app.post("/internal/warehouse/refresh", include_in_schema=False)
+def refresh_warehouse(request: Request):
+    store = request.app.state.mongo
+    if store is None:
+        raise HTTPException(404)
+    try:
+        store.refresh()
+    except Exception:
+        raise HTTPException(503, "Warehouse MongoDB tidak tersedia.") from None
     return {"status": "ok"}
 
 

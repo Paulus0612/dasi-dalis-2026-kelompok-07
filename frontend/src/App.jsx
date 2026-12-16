@@ -559,7 +559,7 @@ function App() {
             <span className="warning-dot" />
             <span role={loadError ? 'alert' : 'status'}>
               {loading
-                ? 'Membaca warehouse SQLite…'
+                ? 'Membaca data warehouse…'
                 : loadError
                   ? loadError
                   : <>
@@ -817,7 +817,7 @@ function App() {
       </div>
       <p>
         Dashboard mengambil data dari tabel fakta dan empat dimensi
-        warehouse SQLite melalui API Go.
+        di data warehouse melalui API Go.
       </p>
       <p>
         Status diare dibaca dari kolom Status Diare dengan nilai

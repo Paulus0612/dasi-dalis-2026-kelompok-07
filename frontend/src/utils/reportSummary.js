@@ -11,7 +11,7 @@ import { summarizeHygieneCombinations, hygieneCombinationInsight } from './hygie
 import { summarizeDiagnosisTrend, diagnosisTrendInsight } from './diagnosisTrend.js'
 import { summarizeReportEvidence, reportHighestText, formatReportGap, REPORT_FACTOR_NOTE } from './reportEvidence.js'
 
-export const REPORT_SOURCE = 'SQLite data warehouse'
+export const REPORT_SOURCE = 'Data warehouse Kelompok 07'
 export const REPORT_NOTE = 'Ringkasan deskriptif untuk penggunaan internal; bukan estimasi prevalensi, risiko populasi, atau hubungan sebab-akibat. Kelompok kecil dapat disembunyikan. Publikasi memerlukan peninjauan privasi tersendiri.'
 const small = (n, min) => n > 0 && n < min
 const share = (n, total) => total ? 100 * n / total : null
